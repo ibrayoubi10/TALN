@@ -1,9 +1,3 @@
-# 1000 exemples de relation sémantique Lien social (LS)
-
-
-*Structure : N1 de N2 où N1 tient un rôle social vis-à-vis de N2*
-
-## Famille et parenté (1-50)
 1. père de Lucie
 2. mère de Paul
 3. fils de Marie
@@ -54,8 +48,6 @@
 48. tante de Julien
 49. cousin de Anna
 50. cousine de Pierre
-
-## Éducation et école (51-100)
 51. professeur de classe
 52. professeure de cours
 53. maître d’université
@@ -106,8 +98,6 @@
 98. tuteur de collège
 99. formatrice de lycée
 100. formateur de faculté
-
-## Travail et hiérarchie (101-150)
 101. chef de équipe
 102. cheffe de projet
 103. directeur de service
@@ -158,8 +148,6 @@
 148. responsable de bureau
 149. collègue d’organisation
 150. employé d’association
-
-## Amitié et relations personnelles (151-200)
 151. ami d’enfance
 152. amie de travail
 153. compagnon d’université
@@ -210,8 +198,6 @@
 198. voisin de groupe
 199. voisine de réseau
 200. connaissance d’association
-
-## Politique et pouvoir (201-250)
 201. président de pays
 202. présidente de ville
 203. ministre de région
@@ -262,8 +248,6 @@
 248. maire d’assemblée
 249. mairesse de gouvernement
 250. gouverneur de sénat
-
-## Religion et spiritualité (251-300)
 251. prêtre de paroisse
 252. religieuse de église
 253. moine de mosquée
@@ -314,8 +298,6 @@
 298. fidèle de monastère
 299. croyant de synagogue
 300. prophète d’ordre
-
-## Justice et droit (301-350)
 301. avocat de prisonnier
 302. avocate d’accusé
 303. juge d’accusée
@@ -366,8 +348,6 @@
 348. inspectrice de détenu
 349. gardien de citoyen
 350. gardienne de citoyenne
-
-## Médecine et santé (351-400)
 351. médecin de patient
 352. doctoresse de patiente
 353. infirmier de blessé
@@ -418,8 +398,6 @@
 398. psychiatre d’homme
 399. sage-femme de sportif
 400. soignant de sportive
-
-## Culture et arts (401-450)
 401. artiste de film
 402. peintre de pièce
 403. acteur de roman
@@ -470,8 +448,6 @@
 448. écrivaine de galerie
 449. réalisateur de musée
 450. réalisatrice de festival
-
-## Sport et encadrement (451-500)
 451. entraîneur de équipe
 452. entraîneuse de club
 453. coach de match
@@ -522,8 +498,6 @@
 498. partenaire de groupe
 499. adversaire de rencontre
 500. supporter d’entraînement
-
-## Militaire et défense (501-550)
 501. soldat d’armée
 502. officier de compagnie
 503. commandant de bataillon
@@ -574,8 +548,6 @@
 548. gardien de base
 549. patrouilleur de brigade
 550. agent de mission
-
-## Vie associative (551-600)
 551. président d’association
 552. présidente de club
 553. secrétaire d’organisation
@@ -626,8 +598,6 @@
 598. adhérente d’union
 599. membre de collectif
 600. animateur de comité
-
-## Entreprise et économie (601-650)
 601. entrepreneur de société
 602. entrepreneuse de magasin
 603. investisseur d’entreprise
@@ -678,8 +648,6 @@
 648. vendeuse de marché
 649. banquier d’usine
 650. banquière de coopérative
-
-## Éducation et mentorat (651-700)
 651. mentor de stagiaire
 652. mentore de élève
 653. apprenti de étudiant
@@ -730,8 +698,6 @@
 698. enseignant de classe
 699. enseignante de promotion
 700. coach de équipe
-
-## Science et recherche (701-750)
 701. chercheur de doctorant
 702. chercheuse de doctorante
 703. directeur de thèse de étudiant
@@ -782,8 +748,6 @@
 748. encadrante de équipe
 749. superviseur de groupe
 750. superviseuse d’institut
-
-## Relations amoureuses (751-800)
 751. amant d’homme
 752. maîtresse de femme
 753. époux de compagne
@@ -834,8 +798,6 @@
 798. conjointe de petite amie
 799. partenaire de partenaire
 800. fiancé de fiancée
-
-## Vie sociale et réseau (801-850)
 801. ami de réseau social
 802. amie d’association
 803. contact de groupe
@@ -886,8 +848,6 @@
 848. suiveur de classe
 849. abonné de forum
 850. abonnée de collectif
-
-## Éducation religieuse (851-900)
 851. catéchiste d’enfant
 852. enseignant de élève
 853. enseignante de jeune
@@ -938,8 +898,6 @@
 898. éducateur de étudiant
 899. éducatrice de membre
 900. formateur de groupe
-
-## Loisirs et activités (901-950)
 901. organisateur d’atelier
 902. organisatrice de voyage
 903. animateur de sortie
@@ -990,8 +948,6 @@
 948. responsable de stage
 949. bénévole de événement
 950. coordinateur de fête
-
-## Vie publique et société (951-1000)
 951. citoyen de parti
 952. citoyenne d’association
 953. militant de groupe

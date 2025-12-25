@@ -1,9 +1,3 @@
-# 1000 exemples de relation sémantique Instrument (I)
-
-
-*Structure : N1 de N2 où N1 est l’instrument de l’action N2 ou de l’action que N2 subit*
-
-## Outils et métiers manuels (1-50)
 1. marteau de menuiserie
 2. tournevis de mécanicien
 3. pince de charpentier
@@ -54,8 +48,6 @@
 48. clé de électricien
 49. meule d’artisan
 50. perceuse d’ouvrier
-
-## Écriture et dessin (51-100)
 51. stylo de écriture
 52. crayon de dessin
 53. feutre de croquis
@@ -106,8 +98,6 @@
 98. gomme d’esquisse
 99. règle de plan
 100. compas de schéma
-
-## Cuisine et gastronomie (101-150)
 101. couteau de repas
 102. fourchette de préparation
 103. cuillère de cuisine
@@ -158,8 +148,6 @@
 148. poêle de pâtisserie
 149. casserole de sauce
 150. grille-pain de boisson
-
-## Musique et son (151-200)
 151. guitare de concert
 152. violon de représentation
 153. piano de musique
@@ -210,8 +198,6 @@
 198. haut-parleur de spectacle
 199. ampli d’enregistrement
 200. synthétiseur d’interprétation
-
-## Médecine et santé (201-250)
 201. seringue d’opération
 202. scalpel d’examen
 203. stéthoscope de consultation
@@ -262,8 +248,6 @@
 248. défibrillateur de transfusion
 249. aiguille de vaccination
 250. pince d’intervention
-
-## Construction et bâtiment (251-300)
 251. grue de chantier
 252. bétonnière de construction
 253. perceuse de réparation
@@ -314,8 +298,6 @@
 298. burin de fondation
 299. scie de mur
 300. truelle de toit
-
-## Transport et déplacement (301-350)
 301. voiture de voyage
 302. camion de transport
 303. bus de livraison
@@ -366,8 +348,6 @@
 348. vélo de départ
 349. trotinette d’arrivée
 350. tramway de course
-
-## Informatique et technologie (351-400)
 351. ordinateur de programmation
 352. clavier de rédaction
 353. souris de communication
@@ -418,8 +398,6 @@
 398. smartphone d’analyse
 399. tablette de simulation
 400. micro de dessin
-
-## Science et recherche (401-450)
 401. microscope d’expérience
 402. téléscope d’analyse
 403. centrifugeuse d’observation
@@ -470,8 +448,6 @@
 448. analyseur d’expérimentation
 449. lunette d’examen
 450. chromatographe de test
-
-## Agriculture et jardinage (451-500)
 451. râteau de récolte
 452. bêche de plantation
 453. pelle de labour
@@ -522,8 +498,6 @@
 498. charrue de cueillette
 499. pulvérisateur de culture
 500. houe de fertilisation
-
-## Sport et entraînement (501-550)
 501. raquette de match
 502. ballon de compétition
 503. batte de jeu
@@ -574,8 +548,6 @@
 548. pied de combat
 549. épée de rencontre
 550. arc d’activité physique
-
-## Arts et artisanat (551-600)
 551. pinceau de peinture
 552. ciseau de sculpture
 553. burin de gravure
@@ -626,8 +598,6 @@
 598. brosse de dessin
 599. plume de modélisation
 600. spatule de création
-
-## Bureau et administration (601-650)
 601. ordinateur de rédaction
 602. imprimante d’impression
 603. tampon de signature
@@ -678,8 +648,6 @@
 648. agenda de communication
 649. timbre de rapport
 650. enveloppe de contrat
-
-## Sécurité et défense (651-700)
 651. arme de protection
 652. pistolet d’attaque
 653. fusil d’arrestation
@@ -730,8 +698,6 @@
 698. grenade de garde
 699. caméra d’opération
 700. menotte de contrôle
-
-## Nettoyage et hygiène (701-750)
 701. balai de nettoyage
 702. aspirateur de désinfection
 703. chiffon de lavage
@@ -782,8 +748,6 @@
 748. raclette de décontamination
 749. pulvérisateur de désodorisation
 750. éponge de désinsectisation
-
-## Art et culture visuelle (751-800)
 751. caméra de photographie
 752. objectif de cinéma
 753. projecteur de projection
@@ -834,8 +798,6 @@
 798. drone de création
 799. trépied de présentation
 800. scanner de diffusion
-
-## Cuisine et pâtisserie (801-850)
 801. mixeur de pâte
 802. fouet de gâteau
 803. spatule de sauce
@@ -886,8 +848,6 @@
 848. poche de préparation
 849. planche de purée
 850. four de salade
-
-## Technologie et communication (851-900)
 851. téléphone d’appel
 852. micro de conférence
 853. ordinateur de émission
@@ -938,8 +898,6 @@
 898. haut-parleur de podcast
 899. routeur d’enregistrement
 900. satellite de discussion
-
-## Maintenance et réparation (901-950)
 901. clé de réparation
 902. tournevis d’entretien
 903. pince de montage
@@ -990,8 +948,6 @@
 948. colle de bricolage
 949. mastic de test
 950. lubrifiant de réglage
-
-## Musique et production sonore (951-1000)
 951. micro d’enregistrement
 952. casque de mixage
 953. ampli de composition

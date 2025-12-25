@@ -1,9 +1,3 @@
-# 1000 exemples de relation sémantique Patient (P)
-
-
-*Structure : N1 de N2 où N1 est la nominalisation d’une action que N2 subit*
-
-## Travail et production (1-50)
 1. fabrication de bois
 2. production de métal
 3. réparation de pierre
@@ -54,8 +48,6 @@
 48. usinage de cuir
 49. découpe de marbre
 50. construction de béton
-
-## Nettoyage et entretien (51-100)
 51. lavage de voiture
 52. nettoyage de vêtement
 53. brossage de sol
@@ -106,8 +98,6 @@
 98. stérilisation de machine
 99. épuration de moteur
 100. traitement de surface
-
-## Cuisine et alimentation (101-150)
 101. préparation de viande
 102. cuisson de légume
 103. décoration de fruit
@@ -158,8 +148,6 @@
 148. séchage de sauce
 149. broyage de gâteau
 150. fermentation de lait
-
-## Médecine et santé (151-200)
 151. opération de patient
 152. intervention de bras
 153. soin de jambe
@@ -210,8 +198,6 @@
 198. transfusion de œil
 199. amputation d’os
 200. greffe de main
-
-## Enseignement et évaluation (201-250)
 201. notation de copie
 202. évaluation de devoir
 203. correction d’examen
@@ -262,8 +248,6 @@
 248. contrôle de mémoire
 249. rédaction de test
 250. analyse de document
-
-## Justice et droit (251-300)
 251. jugement de suspect
 252. condamnation de criminel
 253. arrestation de coupable
@@ -314,8 +298,6 @@
 298. contrôle de étudiant
 299. audition de fonctionnaire
 300. procès de contrevenant
-
-## Communication et médias (301-350)
 301. interview d’auteur
 302. reportage d’artiste
 303. diffusion d’acteur
@@ -366,8 +348,6 @@
 348. présentation de œuvre
 349. commentaire de spectacle
 350. exposition de programme
-
-## Administration et gestion (351-400)
 351. inspection de dossier
 352. vérification de document
 353. audite de formulaire
@@ -418,8 +398,6 @@
 398. archivage de rapport
 399. rédaction de facture
 400. mise à jour de base de données
-
-## Art et culture (401-450)
 401. restauration de tableau
 402. reproduction de sculpture
 403. copie de photo
@@ -470,8 +448,6 @@
 448. édition de document
 449. reliure de plan
 450. encadrement de statue
-
-## Sport et compétition (451-500)
 451. entrainement de joueur
 452. test de équipe
 453. sélection d’athlète
@@ -522,8 +498,6 @@
 498. analyse de moteur
 499. suivi de patin
 500. récupération de raquette
-
-## Transport et logistique (501-550)
 501. livraison de colis
 502. transport de marchandise
 503. acheminement de produit
@@ -574,8 +548,6 @@
 548. distribution de caisse
 549. emballage de dossier
 550. stockage de véhicule
-
-## Éducation et apprentissage (551-600)
 551. enseignement de élève
 552. formation de étudiant
 553. lecture d’apprenant
@@ -626,8 +598,6 @@
 598. transmission d’enfant
 599. présentation de classe
 600. démonstration de groupe
-
-## Musique et spectacle (601-650)
 601. représentation de pièce
 602. concert de film
 603. interprétation de spectacle
@@ -678,8 +648,6 @@
 648. répétition de ballet
 649. adaptation d’opéra
 650. montage de programme
-
-## Agriculture et nature (651-700)
 651. récolte de fruit
 652. cueillette de fleur
 653. taille de plante
@@ -730,8 +698,6 @@
 698. traitement de verger
 699. semis de terrain
 700. labour de jardin
-
-## Ménage et vie domestique (701-750)
 701. lavage de linge
 702. repassage de vêtement
 703. pliage de table
@@ -782,8 +748,6 @@
 748. cuisson de fenêtre
 749. débarras de canapé
 750. vaisselle de moquette
-
-## Technologie et maintenance (751-800)
 751. réparation d’ordinateur
 752. mise à jour de logiciel
 753. nettoyage d’imprimante
@@ -834,8 +798,6 @@
 798. optimisation de routeur
 799. test de programme
 800. analyse de base de données
-
-## Industrie et fabrication (801-850)
 801. usinage de pièce
 802. moulage de métal
 803. perçage d’acier
@@ -886,8 +848,6 @@
 848. fabrication de tissu
 849. impression de câble
 850. laminage de pneu
-
-## Beauté et esthétique (851-900)
 851. maquillage de visage
 852. coiffure de cheveux
 853. soin de peau
@@ -938,8 +898,6 @@
 898. modelage de barbe
 899. rasage de cils
 900. nettoyage de teint
-
-## Sécurité et défense (901-950)
 901. contrôle de bâtiment
 902. inspection de site
 903. surveillance de personne
@@ -990,8 +948,6 @@
 948. évacuation de voiture
 949. patrouille de navire
 950. vérification d’aéronef
-
-## Science et recherche (951-1000)
 951. analyse de échantillon
 952. observation de cellule
 953. expérience de molécule

@@ -1,9 +1,3 @@
-# 1000 exemples de relation sémantique Quantification (Q)
-
-
-*Structure : N1 de N2 où N1 sert de mesure à N2*
-
-## Unité de longueur (1-50)
 1. mètre de route
 2. centimètre de mur
 3. millimètre de pièce
@@ -54,8 +48,6 @@
 48. brasse de bâtiment
 49. lieue de rivière
 50. coudée de pont
-
-## Unité de poids (51-100)
 51. gramme de pomme
 52. kilogramme de riz
 53. tonne de blé
@@ -106,8 +98,6 @@
 98. sac de farine
 99. charge de terre
 100. poids de sable
-
-## Unité de volume (101-150)
 101. litre d’eau
 102. millilitre de vin
 103. verre d’huile
@@ -158,8 +148,6 @@
 148. bol de soupe
 149. carafe de café
 150. flacon de thé
-
-## Unité de temps (151-200)
 151. seconde d’attente
 152. minute de réflexion
 153. heure de pause
@@ -210,8 +198,6 @@
 198. décennie de pluie
 199. siècle de réunion
 200. instant de voyage
-
-## Unité monétaire (201-250)
 201. euro d’achat
 202. centime de transaction
 203. dollar de dépense
@@ -262,8 +248,6 @@
 248. pièce de vente
 249. billet de don
 250. montant de taxe
-
-## Unité de surface (251-300)
 251. mètre carré de champ
 252. hectare de forêt
 253. centiare de jardin
@@ -314,8 +298,6 @@
 298. lot de rizière
 299. espace de propriété
 300. zone de parc
-
-## Unité de distance (301-350)
 301. mètre de voyage
 302. kilomètre de route
 303. centimètre de chemin
@@ -366,8 +348,6 @@
 348. section de sentier
 349. portion d’autoroute
 350. tracé de piste
-
-## Unité de quantité alimentaire (351-400)
 351. morceau de gâteau
 352. part de pain
 353. portion de viande
@@ -418,8 +398,6 @@
 398. tasse de pizza
 399. bol de chocolat
 400. assiette de poisson
-
-## Unité de collecte (401-450)
 401. bouquet de fleur
 402. brin d’herbe
 403. botte de blé
@@ -470,8 +448,6 @@
 448. amas de paille
 449. lot de graine
 450. groupe de fruit
-
-## Unité de données numériques (451-500)
 451. bit d’information
 452. octet de message
 453. kilooctet de donnée
@@ -522,8 +498,6 @@
 498. bloc de programme
 499. paquet de base
 500. flux de serveur
-
-## Unité d’énergie (501-550)
 501. joule de lumière
 502. calorie de chaleur
 503. kilowatt de électricité
@@ -574,8 +548,6 @@
 548. unité de courant
 549. charge de batterie
 550. dose de réacteur
-
-## Unité de population (551-600)
 551. personne de village
 552. habitant de ville
 553. famille de pays
@@ -626,8 +598,6 @@
 598. équipe de île
 599. classe de nation
 600. communauté de continent
-
-## Unité de produit (601-650)
 601. paquet de produit
 602. boîte d’article
 603. sac de boisson
@@ -678,8 +648,6 @@
 648. seau de médicament
 649. lot de fruit
 650. palette de vêtement
-
-## Unité de mesure informelle (651-700)
 651. poignée de sel
 652. pincée de sucre
 653. grain de poivre
@@ -730,8 +698,6 @@
 698. brin de café
 699. filet d’herbe
 700. parfum de vanille
-
-## Unité naturelle (701-750)
 701. rayon de lumière
 702. faisceau de neige
 703. flocon de pluie
@@ -782,8 +748,6 @@
 748. brin de son
 749. onde de énergie
 750. particule de chaleur
-
-## Unité de groupe humain (751-800)
 751. bataillon de soldat
 752. brigade de policier
 753. escouade de étudiant
@@ -834,8 +798,6 @@
 798. classe d’ouvrier
 799. équipe de touriste
 800. foule de citoyen
-
-## Unité de production (801-850)
 801. pièce de machine
 802. lot de fabrication
 803. série d’usine
@@ -886,8 +848,6 @@
 848. unité de chantier
 849. échantillon de laboratoire
 850. produit de ligne
-
-## Unité d’information (851-900)
 851. page de livre
 852. chapitre de roman
 853. article de manuel
@@ -938,8 +898,6 @@
 898. section de site
 899. figure de thèse
 900. table de brochure
-
-## Unité de déplacement (901-950)
 901. pas de promenade
 902. bond de randonnée
 903. saut de compétition
@@ -990,8 +948,6 @@
 948. marche de visite
 949. course de retour
 950. chemin d’ascension
-
-## Unité de consommation (951-1000)
 951. verre d’eau
 952. tasse de vin
 953. bouteille de bière

@@ -1,9 +1,3 @@
-# 1000 exemples de relation sémantique Agent (A)
-
-
-*Structure : N1 de N2 où N1 est la nominalisation d’une action dont l’acteur est N2*
-
-## Travail et production (1-50)
 1. construction d’ouvrier
 2. réalisation d’artisan
 3. création d’ingénieur
@@ -54,8 +48,6 @@
 48. composition de musicien
 49. invention d’inventeur
 50. production de producteur
-
-## Enseignement et apprentissage (51-100)
 51. cours de professeur
 52. leçon d’enseignant
 53. explication de formateur
@@ -106,8 +98,6 @@
 98. démonstration d’intervenant
 99. formation d’animateur
 100. exposé de coach
-
-## Science et recherche (101-150)
 101. découverte de chercheur
 102. analyse de scientifique
 103. expérience de biologiste
@@ -158,8 +148,6 @@
 148. modélisation de historien
 149. recherche de linguiste
 150. expérimentation de mathématicien
-
-## Arts et culture (151-200)
 151. peinture d’artiste
 152. sculpture de sculpteur
 153. photographie de photographe
@@ -210,8 +198,6 @@
 198. poème de poète
 199. chanson de chanteur
 200. dessin de dessinateur
-
-## Communication et médias (201-250)
 201. interview de journaliste
 202. article de présentateur
 203. reportage d’animateur
@@ -262,8 +248,6 @@
 248. annonce d’auteur
 249. conférence de éditeur
 250. communiqué de blogueur
-
-## Politique et administration (251-300)
 251. décision de président
 252. projet de ministre
 253. réforme de député
@@ -314,8 +298,6 @@
 298. négociation de responsable
 299. accord de fonctionnaire
 300. planification d’ambassadeur
-
-## Justice et droit (301-350)
 301. jugement de juge
 302. condamnation d’avocat
 303. procès de procureur
@@ -366,8 +348,6 @@
 348. enquête de notaire
 349. plainte de gardien
 350. sanction d’agent de sécurité
-
-## Médecine et santé (351-400)
 351. opération de médecin
 352. consultation de chirurgien
 353. diagnostic d’infirmier
@@ -418,8 +398,6 @@
 398. soin de neurologue
 399. analyse d’anesthésiste
 400. examen de kinésithérapeute
-
-## Sports et compétition (401-450)
 401. match de joueur
 402. course d’athlète
 403. victoire de coureur
@@ -470,8 +448,6 @@
 448. saut de gymnaste
 449. tir de cycliste
 450. lancer d’archer
-
-## Éducation et évaluation (451-500)
 451. correction de professeur
 452. notation d’enseignant
 453. évaluation d’examinateur
@@ -522,8 +498,6 @@
 498. lecture de tuteur
 499. annotation de maître
 500. questionnaire de correcteur
-
-## Cuisine et alimentation (501-550)
 501. préparation de cuisinier
 502. cuisson de chef
 503. décoration de pâtissier
@@ -574,8 +548,6 @@
 548. service d’apprenti
 549. création de restaurateur
 550. dégustation de commis
-
-## Informatique et technologie (551-600)
 551. programmation de programmeur
 552. développement d’informaticien
 553. conception d’ingénieur
@@ -626,8 +598,6 @@
 598. test d’administrateur
 599. installation d’architecte logiciel
 600. intégration de data scientist
-
-## Musique et spectacle (601-650)
 601. composition de musicien
 602. interprétation de chef d’orchestre
 603. concert de chanteur
@@ -678,8 +648,6 @@
 648. chorégraphie de producteur
 649. performance de chef de chœur
 650. mise en scène de comédien
-
-## Artisanat et fabrication (651-700)
 651. construction de menuisier
 652. réparation de plombier
 653. fabrication de électricien
@@ -730,8 +698,6 @@
 698. montage de ébéniste
 699. entretien d’orfèvre
 700. rénovation de forgeron
-
-## Économie et finance (701-750)
 701. investissement de banquier
 702. transaction de courtier
 703. négociation de commerçant
@@ -782,8 +748,6 @@
 748. importation de économiste
 749. exportation de trader
 750. gestion de comptable
-
-## Transport et logistique (751-800)
 751. conduite de chauffeur
 752. livraison de conducteur
 753. transport de livreur
@@ -834,8 +798,6 @@
 798. déchargement d’aiguilleur
 799. manœuvre de conducteur de train
 800. expédition de transporteur
-
-## Agriculture et nature (801-850)
 801. récolte d’agriculteur
 802. plantation de jardinier
 803. culture de vigneron
@@ -886,8 +848,6 @@
 848. semis de pépiniériste
 849. moisson de forestier
 850. entretien de cueilleur
-
-## Art et artisanat d’art (851-900)
 851. sculpture d’artiste
 852. gravure de sculpteur
 853. tissage de graveur
@@ -938,8 +898,6 @@
 898. décoration de mosaïste
 899. mosaïque d’orfèvre
 900. orfèvrerie d’artisan
-
-## Service et assistance (901-950)
 901. aide de technicien
 902. soutien de secouriste
 903. assistance d’assistant
@@ -990,8 +948,6 @@
 948. réparation de sauveteur
 949. sauvetage d’infirmier
 950. livraison de livreur
-
-## Administration et gestion (951-1000)
 951. direction de directeur
 952. organisation de chef
 953. gestion de responsable

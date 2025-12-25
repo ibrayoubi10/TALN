@@ -1,6 +1,4 @@
-# 1000 exemples - Relation Matière/Composition (M)
 
-## Métaux
 1. bague d'or
 2. épée de fer
 3. tuyau de cuivre
@@ -26,8 +24,6 @@
 23. fourchette d'argent
 24. couteau d'acier
 25. boucle de fer
-
-## Bois
 26. table de chêne
 27. coffre de pin
 28. porte d'acajou
@@ -53,8 +49,6 @@
 48. crosse de noyer
 49. canne de bambou
 50. cadre de pin
-
-## Pierre et minéraux
 51. mur de granit
 52. statue de marbre
 53. bijou de diamant
@@ -80,8 +74,6 @@
 73. tuile de terre cuite
 74. brique d'argile
 75. carreau de carrelage
-
-## Tissus et fibres
 76. robe de soie
 77. manteau de laine
 78. chemise de coton
@@ -107,8 +99,6 @@
 98. parasol de toile
 99. hamac de coton
 100. voile de lin
-
-## Verre et cristal
 101. verre de cristal
 102. miroir de verre
 103. vitre de plexiglas
@@ -129,8 +119,6 @@
 118. tube de verre
 119. ampoule de verre
 120. globe de cristal
-
-## Plastique et matières synthétiques
 121. jouet de plastique
 122. sac de polyéthylène
 123. chaise de polypropylène
@@ -151,8 +139,6 @@
 138. matelas de mousse
 139. isolant de polystyrène
 140. revêtement de vinyle
-
-## Papier et carton
 141. livre de papier
 142. boîte de carton
 143. carte de bristol
@@ -173,8 +159,6 @@
 158. fleur de papier
 159. origami de papier
 160. éventail de papier
-
-## Aliments et substances organiques
 161. miel d'abeille
 162. lait de vache
 163. fromage de lait
@@ -195,8 +179,6 @@
 178. yaourt de lait
 179. glace de crème
 180. sorbet de fruit
-
-## Matériaux de construction
 181. mur de béton
 182. toit d'ardoise
 183. fondation de béton
@@ -217,8 +199,6 @@
 198. pergola de bois
 199. abri de métal
 200. serre de verre
-
-## Métaux précieux et bijouterie
 201. couronne d'or
 202. sceptre d'argent
 203. tiare de platine
@@ -239,8 +219,6 @@
 218. sertissure d'or
 219. fermoir d'argent
 220. chaînette de platine
-
-## Cuir et peaux
 221. sac de cuir
 222. chaussure de cuir
 223. ceinture de cuir
@@ -261,8 +239,6 @@
 238. botte de cuir
 239. sandale de cuir
 240. mocassin de daim
-
-## Matières textiles spécialisées
 241. voile de coton
 242. bâche de toile
 243. tente de nylon
@@ -283,8 +259,6 @@
 258. parka de polyester
 259. doudoune de duvet
 260. imperméable de Gore-Tex
-
-## Matériaux composites et modernes
 261. planche de contreplaqué
 262. panneau d'aggloméré
 263. cloison de placoplâtre
@@ -305,8 +279,6 @@
 278. étanchéité bitume
 279. protection téflon
 280. revêtement céramique
-
-## Instruments et outils
 281. marteau d'acier
 282. scie de métal
 283. clou de fer
@@ -327,8 +299,6 @@
 298. équerre d'acier
 299. compas d'acier
 300. étau d'acier
-
-## Ustensiles de cuisine
 301. couteau d'acier
 302. fourchette d'inox
 303. cuillère d'argent
@@ -349,8 +319,6 @@
 318. chinois d'inox
 319. fouet d'inox
 320. rouleau de bois
-
-## Mobilier et ameublement
 321. chaise de rotin
 322. fauteuil de cuir
 323. canapé de tissu
@@ -371,8 +339,6 @@
 338. papier peint
 339. peinture acrylique
 340. lambris de bois
-
-## Véhicules et transport
 341. carrosserie d'acier
 342. châssis d'aluminium
 343. moteur de fonte
@@ -393,8 +359,6 @@
 358. batterie de plomb
 359. phare de verre
 360. calandre de chrome
-
-## Électronique et technologie
 361. circuit de silicium
 362. puce de silicium
 363. processeur de silicium
@@ -415,8 +379,6 @@
 378. résistance de carbone
 379. condensateur de céramique
 380. bobine de cuivre
-
-## Art et décoration
 381. sculpture de bronze
 382. peinture d'huile
 383. toile de lin
@@ -437,8 +399,6 @@
 398. sérigraphie d'encre
 399. collage de papier
 400. mobile de métal
-
-## Textiles d'ameublement
 401. housse de coton
 402. taie d'oreiller de soie
 403. drap de lin
@@ -459,8 +419,6 @@
 418. voilage de voile
 419. embrasse de soie
 420. galon de soie
-
-## Matériaux naturels divers
 421. vannerie d'osier
 422. panier de rotin
 423. natte de paille
@@ -481,8 +439,6 @@
 438. mohair de chèvre
 439. cachemire de chèvre
 440. alpaga de lama
-
-## Matériaux de conditionnement
 441. boîte de carton
 442. sac de papier
 443. sachet de plastique
@@ -503,8 +459,6 @@
 458. bocal de verre
 459. conserve de métal
 460. barquette d'aluminium
-
-## Produits de beauté et hygiène
 461. savon de glycérine
 462. shampoing de kératine
 463. crème de lanoline
@@ -525,8 +479,6 @@
 478. gel d'aloès
 479. huile d'argan
 480. baume de karité
-
-## Équipement sportif
 481. raquette de graphite
 482. balle de caoutchouc
 483. ballon de cuir
@@ -547,8 +499,6 @@
 498. masque de silicone
 499. palmes de caoutchouc
 500. tuba de plastique
-
-## Jardinage et agriculture
 501. bêche d'acier
 502. pioche d'acier
 503. houe d'acier
@@ -569,8 +519,6 @@
 518. herbicide de glyphosate
 519. semence de tournesol
 520. graine de lin
-
-## Matériel médical
 521. stéthoscope de métal
 522. seringue de plastique
 523. aiguille d'acier
@@ -591,8 +539,6 @@
 538. scalpel d'acier
 539. pince d'acier
 540. ciseaux d'acier
-
-## Énergie et combustibles
 541. charbon de bois
 542. bûche de chêne
 543. pellet de bois
@@ -613,8 +559,6 @@
 558. transformateur de fer
 559. câble d'aluminium
 560. isolateur de porcelaine
-
-## Optique et photographie
 561. lentille de verre
 562. objectif de verre
 563. miroir d'argent
@@ -635,8 +579,6 @@
 578. sangle de nylon
 579. trépied d'aluminium
 580. rotule d'acier
-
-## Chimie et laboratoire
 581. éprouvette de verre
 582. bécher de verre
 583. pipette de verre
@@ -657,8 +599,6 @@
 598. four de céramique
 599. centrifugeuse d'acier
 600. microscope de métal
-
-## Alimentation et boissons
 601. bouteille de verre
 602. bouchon de liège
 603. étiquette de papier
@@ -679,8 +619,6 @@
 618. nappe de papier
 619. set de table de carton
 620. plateau de carton
-
-## Construction navale
 621. coque d'acier
 622. pont de teck
 623. mât d'aluminium
@@ -701,8 +639,6 @@
 638. radeau de caoutchouc
 639. fusée de détresse
 640. compas de laiton
-
-## Aéronautique
 641. fuselage d'aluminium
 642. aile de carbone
 643. moteur de titane
@@ -723,8 +659,6 @@
 658. peinture de polyuréthane
 659. joint de caoutchouc
 660. rivet d'aluminium
-
-## Horlogerie et bijouterie
 661. boîtier d'or
 662. bracelet d'acier
 663. cadran de nacre
@@ -745,8 +679,6 @@
 678. pierre de rubis
 679. huile de synthèse
 680. boîte de montre
-
-## Matériel informatique
 681. processeur de silicium
 682. mémoire de silicium
 683. disque de métal
@@ -767,8 +699,6 @@
 698. résistance de carbone
 699. transistor de silicium
 700. diode de silicium
-
-## Matériel de bureau
 701. stylo de plastique
 702. crayon de bois
 703. gomme de caoutchouc
@@ -789,8 +719,6 @@
 718. papier de cellulose
 719. encre de carbone
 720. toner de carbone
-
-## Plomberie et chauffage
 721. tuyau de cuivre
 722. raccord de laiton
 723. robinet de bronze
@@ -811,8 +739,6 @@
 738. brûleur de fonte
 739. conduit d'acier
 740. ventouse d'inox
-
-## Électricité
 741. câble de cuivre
 742. gaine de plastique
 743. prise de plastique
@@ -833,8 +759,6 @@
 758. rail de cuivre
 759. borne de laiton
 760. domino de plastique
-
-## Maroquinerie
 761. sac de cuir
 762. valise de cuir
 763. mallette de cuir
@@ -855,8 +779,6 @@
 778. boucle de laiton
 779. rivet de laiton
 780. couture de fil
-
-## Jouets et loisirs
 781. poupée de plastique
 782. peluche de tissu
 783. balle de caoutchouc
@@ -877,8 +799,6 @@
 798. élastique de caoutchouc
 799. ressort d'acier
 800. aimant de fer
-
-## Cosmétiques et parfumerie
 801. rouge à lèvres de cire
 802. fond de teint de silicone
 803. poudre de talc
@@ -899,8 +819,6 @@
 818. démaquillant d'huile
 819. coton de cellulose
 820. lingette de viscose
-
-## Équipement de protection
 821. casque de plastique
 822. visière de plastique
 823. masque de caoutchouc
@@ -921,8 +839,6 @@
 838. huit de fer
 839. bloqueur d'aluminium
 840. poulie d'aluminium
-
-## Instruments de musique
 841. piano de bois
 842. violon d'épicéa
 843. guitare de palissandre
@@ -943,8 +859,6 @@
 858. cithare de bois
 859. banjo de bois
 860. mandoline de bois
-
-## Matériel de pêche
 861. canne de bambou
 862. moulinet d'aluminium
 863. ligne de nylon
@@ -965,8 +879,6 @@
 878. mouche de plume
 879. bas de ligne de fluorocarbone
 880. émerillon d'acier
-
-## Équipement de camping
 881. tente de nylon
 882. tapis de sol de mousse
 883. sac de couchage de duvet
@@ -987,8 +899,6 @@
 898. boussole de laiton
 899. sifflet de plastique
 900. trousse de toile
-
-## Matériel agricole
 901. charrue d'acier
 902. herse d'acier
 903. semoir d'acier
@@ -1009,8 +919,6 @@
 918. débroussailleuse d'acier
 919. tondeuse d'acier
 920. pulvérisateur de plastique
-
-## Équipement de laboratoire
 921. microscope de métal
 922. lentille de verre
 923. oculaire de verre
@@ -1031,8 +939,6 @@
 938. dessicateur de verre
 939. balance d'acier
 940. centrifugeuse d'acier
-
-## Matériel de couture
 941. aiguille d'acier
 942. épingle d'acier
 943. dé de métal
@@ -1053,8 +959,6 @@
 958. galon de soie
 959. dentelle de coton
 960. ruban de satin
-
-## Emballages alimentaires
 961. boîte de conserve d'acier
 962. canette d'aluminium
 963. bouteille de verre
@@ -1075,8 +979,6 @@
 978. serviette de papier
 979. nappe de papier
 980. set de plastique
-
-## Matériaux d'isolation
 981. laine de verre
 982. laine de roche
 983. polystyrène expansé

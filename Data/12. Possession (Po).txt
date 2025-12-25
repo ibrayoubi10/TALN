@@ -1,9 +1,3 @@
-# 1000 exemples de relation sémantique Possession (Po)
-
-
-*Structure : N1 de N2 où N1 est possédé par N2*
-
-## Objets personnels (1-50)
 1. voiture d’homme
 2. vélo de femme
 3. montre de étudiant
@@ -54,8 +48,6 @@
 48. stylo de policier
 49. veste de soldat
 50. lunettes de pilote
-
-## Animaux et propriétaires (51-100)
 51. chien d’agriculteur
 52. chat de famille
 53. cheval d’enfant
@@ -106,8 +98,6 @@
 98. perroquet de fille
 99. hamster de garçon
 100. âne de chasseur
-
-## Maison et mobilier (101-150)
 101. table de locataire
 102. chaise de propriétaire
 103. armoire de famille
@@ -158,8 +148,6 @@
 148. télévision d’artiste
 149. canapé d’habitant
 150. rideau de décorateur
-
-## Outils et travail (151-200)
 151. marteau d’ouvrier
 152. clé de mécanicien
 153. tournevis d’artisan
@@ -210,8 +198,6 @@
 198. chariot de jardinier
 199. machine de forgeron
 200. outil d’ingénieur
-
-## Armes et militaires (201-250)
 201. fusil de soldat
 202. pistolet d’officier
 203. épée de capitaine
@@ -262,8 +248,6 @@
 248. camion de gardien
 249. avion de sergent
 250. char de commandant
-
-## Musique et instruments (251-300)
 251. guitare de musicien
 252. piano d’artiste
 253. violon de chef d’orchestre
@@ -314,8 +298,6 @@
 298. harpe d’interprète
 299. saxophone d’organiste
 300. tambour de chef de fanfare
-
-## Livres et auteurs (301-350)
 301. roman de écrivain
 302. essai d’auteur
 303. poème de professeur
@@ -366,8 +348,6 @@
 348. traité de journaliste
 349. manuel de romancier
 350. discours de chercheur
-
-## Vêtements et personnes (351-400)
 351. robe d’homme
 352. chemise de femme
 353. manteau d’enfant
@@ -418,8 +398,6 @@
 398. chapeau de juge
 399. cravate de soldat
 400. uniforme d’acteur
-
-## Animaux et maîtres (401-450)
 401. chien de femme
 402. chat d’homme
 403. perroquet d’enfant
@@ -470,8 +448,6 @@
 448. chaton de voisin
 449. poule de gardien
 450. âne de propriétaire
-
-## Oeuvres et artistes (451-500)
 451. tableau de peintre
 452. sculpture d’artiste
 453. photo de sculpteur
@@ -522,8 +498,6 @@
 498. affiche d’illustrateur
 499. plan de étudiant
 500. maquette de collectionneur
-
-## Bijoux et accessoires (501-550)
 501. collier de femme
 502. bracelet d’homme
 503. bague de reine
@@ -574,8 +548,6 @@
 548. couronne de marchand
 549. pierre de bijoutier
 550. anneau d’artiste
-
-## Véhicules et conducteurs (551-600)
 551. voiture de chauffeur
 552. camion de conducteur
 553. bus de pilote
@@ -626,8 +598,6 @@
 598. avion de paysan
 599. taxi de touriste
 600. caravane de étudiant
-
-## Maisons et habitants (601-650)
 601. appartement de famille
 602. maison de couple
 603. villa d’homme
@@ -678,8 +648,6 @@
 648. bâtiment d’artiste
 649. ferme d’ouvrier
 650. manoir d’architecte
-
-## Objets religieux et fidèles (651-700)
 651. bible de prêtre
 652. croix de moine
 653. rosaire de fidèle
@@ -730,8 +698,6 @@
 698. autel d’abbé
 699. chapelet de diacre
 700. livre de prières de prophète
-
-## Outils numériques (701-750)
 701. ordinateur de étudiant
 702. tablette de programmeur
 703. téléphone de chercheur
@@ -782,8 +748,6 @@
 748. disque dur de professeur
 749. appareil photo d’utilisateur
 750. micro de secrétaire
-
-## Objets d’art (751-800)
 751. statue d’artiste
 752. peinture de peintre
 753. sculpture de musée
@@ -834,8 +798,6 @@
 798. vitrail de créateur
 799. fresque de curateur
 800. gravure de restaurateur
-
-## Documents et bureaux (801-850)
 801. dossier de secrétaire
 802. contrat d’employé
 803. rapport de directeur
@@ -886,8 +848,6 @@
 848. note de client
 849. facture de gestionnaire
 850. formulaire de fonctionnaire
-
-## Instruments et musiciens (851-900)
 851. violon de musicien
 852. piano de chef d’orchestre
 853. flûte de compositeur
@@ -938,8 +898,6 @@
 898. harpe d’organiste
 899. tambour d’interprète
 900. saxophone de soliste
-
-## Armes et forces (901-950)
 901. pistolet de soldat
 902. arme de guerrier
 903. lance de chasseur
@@ -990,8 +948,6 @@
 948. gourdin d’héros
 949. massue de criminel
 950. fusil de gardien
-
-## Objets quotidiens (951-1000)
 951. clé d’homme
 952. téléphone de femme
 953. montre de étudiant

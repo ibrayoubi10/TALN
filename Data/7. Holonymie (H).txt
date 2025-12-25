@@ -1,9 +1,3 @@
-# 1000 exemples de relation sémantique Holonymie (H)
-
-
-*Structure : N1 de N2 où N1 est une partie (composant/portion/élément) de N2*
-
-## Anatomie humaine (1-50)
 1. main de corps humain
 2. bras de squelette
 3. jambe de visage
@@ -54,8 +48,6 @@
 48. index de jambe droite
 49. poignet de jambe gauche
 50. cheville de torse
-
-## Anatomie animale (51-100)
 51. aile d’oiseau
 52. patte de poisson
 53. queue de requin
@@ -106,8 +98,6 @@
 98. plume d’abeille
 99. écaille de cheval
 100. carapace de lion
-
-## Arbre et plante (101-150)
 101. racine d’arbre
 102. tronc de chêne
 103. branche de pin
@@ -158,8 +148,6 @@
 148. tige de tournesol
 149. fleur de pommier
 150. pollen de vigne
-
-## Maison et bâtiment (151-200)
 151. toit de maison
 152. charpente d’immeuble
 153. tuile de bâtiment
@@ -210,8 +198,6 @@
 198. marche d’entrepôt
 199. rampe de école
 200. balcon de hôpital
-
-## Pièces d’un véhicule (201-250)
 201. roue de voiture
 202. jante de camion
 203. pneu de bus
@@ -262,8 +248,6 @@
 248. boîte de vitesses d’avion
 249. moteur de bateau
 250. bougie de fusée
-
-## Appareil électronique (251-300)
 251. écran d’ordinateur portable
 252. châssis d’ordinateur de bureau
 253. carte mère de smartphone
@@ -314,8 +298,6 @@
 298. capteur de moniteur
 299. microphone d’imprimante
 300. haut-parleur d’appareil photo
-
-## Mobilier (301-350)
 301. pied de table
 302. plateau de chaise
 303. tiroir de fauteuil
@@ -366,8 +348,6 @@
 348. charnière de étagère
 349. étagère de lit
 350. tablette de meuble TV
-
-## Vêtement et accessoire (351-400)
 351. manche de chemise
 352. col de veste
 353. poignet de manteau
@@ -418,8 +398,6 @@
 398. poche de chaussure
 399. doublure de sac
 400. ceinture de chapeau
-
-## Cuisine et ustensiles (401-450)
 401. lame de couteau
 402. manche de casserole
 403. denture de poêle
@@ -470,8 +448,6 @@
 448. anse de mixeur
 449. bec verseur de robot
 450. filtre de four
-
-## Instrument de musique (451-500)
 451. corde de guitare
 452. chevalet de violon
 453. touche de piano
@@ -522,8 +498,6 @@
 498. embouchure de batterie
 499. sourdine de harpe
 500. archet d’accordéon
-
-## Livre et document (501-550)
 501. page de livre
 502. feuillet de roman
 503. chapitre de manuel
@@ -574,8 +548,6 @@
 548. marge de catalogue
 549. index de magazine
 550. bibliographie de journal
-
-## Ville et réseau urbain (551-600)
 551. rue de ville
 552. avenue d’agglomération
 553. boulevard de métropole
@@ -626,8 +598,6 @@
 598. carrefour de réseau routier
 599. feu tricolore de réseau ferré
 600. trottoir de réseau de bus
-
-## Géographie (601-650)
 601. rivage de côte atlantique
 602. plage de mer Méditerranée
 603. falaise de fleuve
@@ -678,8 +648,6 @@
 648. source de montagne
 649. affluent de massif
 650. confluent d’archipel
-
-## Alimentation (651-700)
 651. croûte de pain
 652. mie de fromage
 653. pépin d’orange
@@ -730,8 +698,6 @@
 698. écorce de œuf
 699. graisse de chocolat
 700. morceau de gâteau
-
-## Chimie et matériaux (701-750)
 701. atome de matière
 702. molécule d’alliage
 703. liaison d’acier
@@ -782,8 +748,6 @@
 748. feuillet de verre
 749. plaquette de bois
 750. lamelle de plastique
-
-## Logiciel et données (751-800)
 751. module de programme
 752. fonction d’application
 753. classe de système
@@ -834,8 +798,6 @@
 798. service d’entrepôt de données
 799. microservice de pipeline
 800. composant de tableau de bord
-
-## Organisation et entreprise (801-850)
 801. département d’organisation
 802. équipe d’entreprise
 803. pôle de groupe
@@ -886,8 +848,6 @@
 848. direction d’université
 849. filiale de hôpital
 850. succursale de musée
-
-## Événement (851-900)
 851. session de événement
 852. séance de festival
 853. atelier de colloque
@@ -938,8 +898,6 @@
 898. keynote d’atelier professionnel
 899. clôture de compétition
 900. ouverture de tournoi
-
-## Système naturel (901-950)
 901. nuage de tempête
 902. goutte de pluie
 903. flocon de neige

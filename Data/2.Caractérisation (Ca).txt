@@ -1,8 +1,3 @@
-# 1000 exemples de relation sémantique Caractérisation (Ca)
-
-*Structure : N1 de N2 où N1 est une qualité, propriété ou caractéristique de N2*
-
-## Qualités morales et éthiques (1-50)
 1. sournoiserie du politicien
 2. sagesse du vieillard
 3. générosité du philanthrope
@@ -53,8 +48,6 @@
 48. rigidité du bureaucrate
 49. flexibilité de l'athlète
 50. obstination de l'entêté
-
-## Qualités intellectuelles et mentales (51-150)
 51. intelligence de l'étudiant
 52. bêtise de l'ignorant
 53. perspicacité de l'analyste
@@ -155,8 +148,6 @@
 148. trivialité du populaire
 149. raffinement du gourmet
 150. simplicité du paysan
-
-## Qualités physiques et sensorielles (151-250)
 151. beauté de la femme
 152. laideur du monstre
 153. charme de l'actrice
@@ -257,8 +248,6 @@
 248. putréfaction de la chair
 249. décomposition du cadavre
 250. oxydation du fer
-
-## Qualités esthétiques et artistiques (251-350)
 251. harmonie de la musique
 252. discordance des sons
 253. mélodie du chant
@@ -359,8 +348,6 @@
 348. dissimulation du fait
 349. manifestation de l'émotion
 350. secret de la pensée
-
-## Qualités professionnelles et techniques (351-450)
 351. compétence de l'expert
 352. incompétence du novice
 353. expertise du spécialiste
@@ -461,8 +448,6 @@
 448. polyvalence de l'agent
 449. spécialisation de l'expert
 450. généralisme du consultant
-
-## Qualités relationnelles et sociales (451-550)
 451. sociabilité de l'hôte
 452. sauvagerie de l'ermite
 453. convivialité de l'ami
@@ -563,8 +548,6 @@
 548. contestation de la preuve
 549. acceptation de la vérité
 550. refus de l'évidence
-
-## Qualités temporelles et spatiales (551-650)
 551. ancienneté de l'édifice
 552. nouveauté de la construction
 553. vétusté du bâtiment
@@ -665,8 +648,6 @@
 648. dispersion du pollen
 649. concentration de l'essence
 650. dilution de l'alcool
-
-## Qualités sensorielles et perceptuelles (651-750)
 651. douceur du velours
 652. rugosité de l'écorce
 653. lissé de la soie
@@ -767,8 +748,6 @@
 748. épicé du curry
 749. relevé de la moutarde
 750. insipidité du bouillon
-
-## Qualités émotionnelles et affectives (751-850)
 751. tendresse de la mère
 752. dureté du père
 753. affection de l'ami
@@ -869,8 +848,6 @@
 848. vitalité de l'organisme
 849. langueur de l'âme
 850. vigueur de la santé
-
-## Qualités comportementales et caractérielles (851-950)
 851. discipline du militaire
 852. anarchie de l'artiste
 853. méthode du scientifique
@@ -971,8 +948,6 @@
 948. substance de l'idée
 949. vacuité de l'esprit
 950. plénitude de l'âme
-
-## Qualités spirituelles et philosophiques (951-1000)
 951. spiritualité de l'âme
 952. matérialisme de l'époque
 953. mysticisme de l'extase

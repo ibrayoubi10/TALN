@@ -1,6 +1,3 @@
-# 1000 exemples - Relation Origine (O)
-
-## Vins et spiritueux par pays
 1. vin de France
 2. champagne de France
 3. bordeaux de France
@@ -31,8 +28,6 @@
 28. cachaça du Brésil
 29. pisco du Pérou
 30. raki de Turquie
-
-## Produits alimentaires par région
 31. café du Brésil
 32. café de Colombie
 33. café d'Éthiopie
@@ -63,8 +58,6 @@
 58. quinoa du Pérou
 59. amarante du Mexique
 60. riz de Thaïlande
-
-## Fromages par région
 61. roquefort de France
 62. camembert de Normandie
 63. brie de Meaux
@@ -90,8 +83,6 @@
 83. cabrales d'Espagne
 84. serra da Estrela du Portugal
 85. limburger de Belgique
-
-## Textiles et matériaux par origine
 86. soie de Chine
 87. soie de Lyon
 88. coton d'Égypte
@@ -112,8 +103,6 @@
 103. coton bio du Pérou
 104. bambou d'Asie
 105. kapok d'Indonésie
-
-## Produits de la mer par origine
 106. saumon d'Écosse
 107. saumon d'Alaska
 108. saumon de Norvège
@@ -144,8 +133,6 @@
 133. crevettes de Camargue
 134. gambas d'Espagne
 135. crabes de Bretagne
-
-## Fruits et légumes par région
 136. pommes de Normandie
 137. poires de Provence
 138. pêches du Languedoc
@@ -176,8 +163,6 @@
 163. amandes de Provence
 164. châtaignes d'Ardèche
 165. truffes du Périgord
-
-## Épices et condiments par origine
 166. moutarde de Dijon
 167. moutarde de Meaux
 168. vinaigre de Modène
@@ -203,8 +188,6 @@
 188. zaatar du Liban
 189. herbes de Provence
 190. fines herbes de France
-
-## Matériaux précieux par origine
 191. or d'Afrique du Sud
 192. or du Klondike
 193. argent du Mexique
@@ -225,8 +208,6 @@
 208. corail de Méditerranée
 209. nacre de Tahiti
 210. cristal de Bohème
-
-## Artisanat par région
 211. porcelaine de Chine
 212. porcelaine de Limoges
 213. porcelaine de Sèvres
@@ -252,8 +233,6 @@
 233. broderie de Madère
 234. broderie de Richelieu
 235. passementerie de Lyon
-
-## Instruments de musique par origine
 236. piano de Vienne
 237. violon de Crémone
 238. accordéon d'Italie
@@ -274,8 +253,6 @@
 253. bouzouki de Grèce
 254. mandoline d'Italie
 255. concertina d'Angleterre
-
-## Automobiles par origine
 256. Renault de France
 257. Peugeot de France
 258. Citroën de France
@@ -301,8 +278,6 @@
 278. Subaru du Japon
 279. Hyundai de Corée
 280. Tesla d'Amérique
-
-## Races d'animaux par origine
 281. berger allemand d'Allemagne
 282. berger belge de Belgique
 283. berger australien d'Australie
@@ -323,8 +298,6 @@
 298. basenji d'Afrique
 299. rhodesian ridgeback d'Afrique
 300. dogue du Tibet
-
-## Danses par origine
 301. flamenco d'Espagne
 302. fandango d'Espagne
 303. bolero d'Espagne
@@ -345,8 +318,6 @@
 318. salsa de Porto Rico
 319. reggae de Jamaïque
 320. calypso de Trinidad
-
-## Plats traditionnels par origine
 321. paella d'Espagne
 322. gazpacho d'Andalousie
 323. tortilla d'Espagne
@@ -372,8 +343,6 @@
 343. fondue de Suisse
 344. rösti de Suisse
 345. sauerbraten d'Allemagne
-
-## Bières par origine
 346. bière de Belgique
 347. lambic de Belgique
 348. gueuze de Belgique
@@ -394,8 +363,6 @@
 363. mild d'Angleterre
 364. brown ale d'Angleterre
 365. barley wine d'Angleterre
-
-## Parfums et cosmétiques par origine
 366. parfum de Grasse
 367. eau de Cologne de Cologne
 368. lavande de Provence
@@ -411,8 +378,6 @@
 378. civette d'Éthiopie
 379. castoreum du Canada
 380. bergamote de Calabre
-
-## Matériaux de construction par origine
 381. marbre de Carrare
 382. granit de Bretagne
 383. grès des Vosges
@@ -433,8 +398,6 @@
 398. plomb d'Australie
 399. étain de Malaisie
 400. tungstène de Chine
-
-## Fleurs par origine
 401. rose de France
 402. tulipe de Hollande
 403. orchidée de Thaïlande
@@ -455,8 +418,6 @@
 418. freesia d'Afrique du Sud
 419. lys du Japon
 420. iris de France
-
-## Bois exotiques par origine
 421. acajou d'Amérique
 422. palissandre du Brésil
 423. ébène d'Afrique
@@ -477,8 +438,6 @@
 438. sapelli d'Afrique
 439. iroko d'Afrique
 440. doussié d'Afrique
-
-## Pierres précieuses par origine
 441. opale d'Australie
 442. topaze du Brésil
 443. améthyste du Brésil
@@ -499,8 +458,6 @@
 458. cristal de roche du Brésil
 459. calcédoine d'Allemagne
 460. jaspe d'Allemagne
-
-## Papiers et cartons par origine
 461. papier du Japon
 462. papier de riz de Chine
 463. papyrus d'Égypte
@@ -516,8 +473,6 @@
 473. kraft de Suède
 474. journal de France
 475. magazine d'Amérique
-
-## Cuirs par origine
 476. cuir de Russie
 477. cuir de Cordoue
 478. cuir de Florence
@@ -533,8 +488,6 @@
 488. python d'Asie
 489. autruche d'Afrique
 490. requin du Groenland
-
-## Thés par région spécifique
 491. thé vert de Chine
 492. thé noir d'Inde
 493. oolong de Taïwan
@@ -555,8 +508,6 @@
 508. lady grey d'Angleterre
 509. lapsang souchong de Chine
 510. jasmin de Chine
-
-## Huiles essentielles par origine
 511. lavande de Provence
 512. romarin de Provence
 513. thym de Provence
@@ -577,8 +528,6 @@
 528. cyprès de Provence
 529. genévrier de Provence
 530. pin sylvestre d'Écosse
-
-## Épices rares par origine
 531. vanille de Tahiti
 532. vanille de Madagascar
 533. vanille des Comores
@@ -599,8 +548,6 @@
 548. za'atar du Liban
 549. harissa de Tunisie
 550. chermoula du Maroc
-
-## Pâtes par origine
 551. spaghetti d'Italie
 552. tagliatelle d'Italie
 553. linguine d'Italie
@@ -621,8 +568,6 @@
 568. bulgur de Turquie
 569. spätzle d'Allemagne
 570. pierogi de Pologne
-
-## Vins fins par appellation
 571. champagne de Reims
 572. chablis de Bourgogne
 573. sancerre de Loire
@@ -643,8 +588,6 @@
 588. valpolicella d'Italie
 589. douro du Portugal
 590. tokay de Hongrie
-
-## Liqueurs par origine
 591. amaretto d'Italie
 592. limoncello d'Italie
 593. sambuca d'Italie
@@ -665,8 +608,6 @@
 608. pastis de Provence
 609. absinthe de Suisse
 610. aquavit de Scandinavie
-
-## Chocolats fins par origine
 611. praline de Belgique
 612. truffe de France
 613. ganache de France
@@ -687,8 +628,6 @@
 628. fève de cacao de Côte d'Ivoire
 629. beurre de cacao du Brésil
 630. poudre de cacao de Hollande
-
-## Objets d'art par origine
 631. statue de Grèce
 632. vase de Chine
 633. bronze de France
@@ -709,8 +648,6 @@
 648. cristal de Venise
 649. verre de Murano
 650. bijou de l'Inde
-
-## Produits de beauté naturels
 651. henné du Maroc
 652. argile du Maroc
 653. eau de rose de Bulgarie
@@ -731,8 +668,6 @@
 668. pollen de France
 669. cire d'abeille de France
 670. lait d'ânesse de France
-
-## Légumes anciens par région
 671. artichaut de Bretagne
 672. topinambour de France
 673. panais de France
@@ -753,8 +688,6 @@
 688. dragon fruit du Vietnam
 689. fruit de la passion du Brésil
 690. grenade du Moyen-Orient
-
-## Condiments asiatiques
 691. miso du Japon
 692. tamari du Japon
 693. shoyu du Japon
@@ -775,8 +708,6 @@
 708. sriracha de Thaïlande
 709. sambal d'Indonésie
 710. rendang d'Indonésie
-
-## Produits laitiers par région
 711. beurre de Normandie
 712. crème de Normandie
 713. lait de Normandie
@@ -797,8 +728,6 @@
 728. provolone d'Italie
 729. scamorza d'Italie
 730. caciocavallo d'Italie
-
-## Huiles végétales par origine
 731. olive de Provence
 732. tournesol de France
 733. colza de France
@@ -819,8 +748,6 @@
 748. bourrache d'Europe
 749. rose musquée du Chili
 750. jojoba du Mexique
-
-## Alcools de fruits par région
 751. kirsch d'Alsace
 752. mirabelle de Lorraine
 753. quetsche d'Alsace
@@ -841,8 +768,6 @@
 768. macvin du Jura
 769. trousseau du Jura
 770. vin jaune du Jura
-
-## Spécialités sucrées par région
 771. nougat de Montélimar
 772. calisson d'Aix-en-Provence
 773. canelé de Bordeaux
@@ -863,8 +788,6 @@
 788. navette de Marseille
 789. canistrelli de Corse
 790. pastis landais des Landes
-
-## Artisanat traditionnel par région
 791. dentelle de Calais
 792. dentelle de Chantilly
 793. dentelle du Puy
@@ -885,8 +808,6 @@
 808. serape du Mexique
 809. kente du Ghana
 810. bogolan du Mali
-
-## Instruments traditionnels par région
 811. didgeridoo d'Australie
 812. djembé d'Afrique de l'Ouest
 813. tabla d'Inde
@@ -907,8 +828,6 @@
 828. bodhrán d'Irlande
 829. gaïda de Bulgarie
 830. kaval des Balkans
-
-## Races de chevaux par origine
 831. pur-sang anglais d'Angleterre
 832. arabe d'Arabie
 833. barbe du Maghreb
@@ -929,8 +848,6 @@
 848. quarter horse d'Amérique
 849. appaloosa d'Amérique
 850. paint horse d'Amérique
-
-## Poissons d'eau douce par région
 851. truite de montagne
 852. truite des Pyrénées
 853. saumon de Loire
@@ -951,8 +868,6 @@
 868. écrevisse de Bourgogne
 869. écrevisse d'Auvergne
 870. grenouille de Dombes
-
-## Plantes aromatiques par région
 871. basilic de Ligurie
 872. basilic thaï de Thaïlande
 873. coriandre du Maroc
@@ -973,8 +888,6 @@
 888. tilleul de France
 889. sureau de France
 890. aubépine de France
-
-## Champignons par région
 891. truffe du Périgord
 892. truffe de Provence
 893. cèpe de Bordeaux
@@ -995,8 +908,6 @@
 908. hydne de France
 909. polypore de France
 910. tramète de France
-
-## Miels par région et fleur
 911. miel d'acacia de France
 912. miel de châtaignier d'Ardèche
 913. miel de lavande de Provence
@@ -1017,8 +928,6 @@
 928. miel de manuka de Nouvelle-Zélande
 929. miel de tupelo d'Amérique
 930. miel de trèfle du Canada
-
-## Eaux minérales par source
 931. Évian de France
 932. Volvic de France
 933. Vittel de France
@@ -1039,8 +948,6 @@
 948. Tasmanian Rain de Tasmanie
 949. Isklar de Norvège
 950. Lauretana d'Italie
-
-## Sels par origine
 951. sel de Guérande
 952. sel de Camargue
 953. sel de l'île de Ré
@@ -1061,8 +968,6 @@
 968. sel à la truffe d'Italie
 969. sel aux herbes de Provence
 970. sel de céleri d'Amérique
-
-## Poivres par origine
 971. poivre noir de Malabar
 972. poivre blanc de Penja
 973. poivre rouge de Cambodge
@@ -1083,8 +988,6 @@
 988. poivre de Selim d'Afrique
 989. baies roses de La Réunion
 990. poivre Voatsiperifery de Madagascar
-
-## Dernières spécialités régionales
 991. olives de Kalamata de Grèce
 992. olives de Nyons de France
 993. olives de Lucques de France

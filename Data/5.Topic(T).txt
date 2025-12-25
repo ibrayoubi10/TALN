@@ -1,6 +1,3 @@
-# 1000 exemples de relation Topic (T) - Construction N-de-N
-
-## Alimentation et restauration (1-100)
 1. restaurant de sushis
 2. café de spécialité
 3. magasin de bonbons
@@ -101,8 +98,6 @@
 98. café de tisanes
 99. restaurant de cuisine cambodgienne
 100. boutique de pralines
-
-## Arts et culture (101-200)
 101. film d'horreur
 102. musée d'art moderne
 103. galerie de peintures
@@ -203,8 +198,6 @@
 198. film de gangsters
 199. musée textile
 200. galerie d'art interactif
-
-## Éducation et formation (201-300)
 201. cours de mathématiques
 202. école de commerce
 203. centre de formation
@@ -305,8 +298,6 @@
 298. école d'escalade
 299. centre de mentorat
 300. cours de pédagogie
-
-## Commerce et services (301-400)
 301. magasin de chaussures
 302. boutique de vêtements
 303. agence de voyages
@@ -407,8 +398,6 @@
 398. boutique de dentelles
 399. agence d'administration
 400. magasin de décorations
-
-## Santé et bien-être (401-500)
 401. centre de santé
 402. clinique de médecine générale
 403. cabinet de dentisterie
@@ -509,8 +498,6 @@
 498. clinique de chirurgie robotique
 499. cabinet de posturologie
 500. centre de prévention
-
-## Sports et loisirs (501-600)
 501. terrain de football
 502. salle de sport
 503. piscine de natation
@@ -611,8 +598,6 @@
 598. salle d'aérobic
 599. piscine de rééducation
 600. terrain de sport-boules
-
-## Technologie et numérique (601-700)
 601. site de e-commerce
 602. plateforme de streaming
 603. application de messagerie
@@ -713,8 +698,6 @@
 698. plateforme d'A/B testing
 699. application de veille
 700. site de dashboards
-
-## Nature et environnement (701-800)
 701. parc de loisirs
 702. jardin de plantes
 703. réserve naturelle
@@ -815,8 +798,6 @@
 798. jardin de succulentes
 799. réserve de fjord
 800. parc de landes
-
-## Transports et infrastructure (801-900)
 801. gare de trains
 802. aéroport international
 803. port de commerce
@@ -917,8 +898,6 @@
 898. point d'information
 899. wharf de déchargement
 900. réseau de desserte
-
-## Bâtiments et architecture (901-1000)
 901. tour de bureaux
 902. immeuble d'habitation
 903. bâtiment de stockage

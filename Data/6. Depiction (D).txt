@@ -1,9 +1,3 @@
-# 1000 exemples de relation sémantique Dépiction (D)
-
-
-*Structure : N1 de N2 où N1 est une représentation de N2*
-
-## Art classique (1-50)
 1. peinture de roi
 2. dessin de reine
 3. portrait de soldat
@@ -54,8 +48,6 @@
 48. aquarelle de saint
 49. illustration d’animal
 50. esquisse de paysan
-
-## Photographie et image (51-100)
 51. photo d’enfant
 52. photographie de famille
 53. portrait de mariage
@@ -106,8 +98,6 @@
 98. série de personne
 99. album de bâtiment
 100. reportage de événement
-
-## Sculpture et objet d’art (101-150)
 101. statue de roi
 102. buste de dieu
 103. relief de personnage
@@ -158,8 +148,6 @@
 148. reproduction de corps
 149. moulage d’homme
 150. installation de femme
-
-## Cinéma et télévision (151-200)
 151. film de guerre
 152. scène d’histoire
 153. court-métrage de ville
@@ -210,8 +198,6 @@
 198. épisode d’animal
 199. animation d’univers
 200. production de paysage
-
-## Illustration numérique (201-250)
 201. illustration de personnage
 202. dessin de robot
 203. concept art d’animal
@@ -262,8 +248,6 @@
 248. texture de bâtiment
 249. graphisme de vaisseau
 250. avatar de scène
-
-## Presse et médias (251-300)
 251. photo de président
 252. illustration de politicien
 253. caricature d’acteur
@@ -314,8 +298,6 @@
 298. portrait de manifestation
 299. reportage de concert
 300. graphique de groupe
-
-## Musées et expositions (301-350)
 301. tableau d’artiste
 302. photo de paysage
 303. sculpture de ville
@@ -366,8 +348,6 @@
 348. reproduction d’animal
 349. maquette de famille
 350. fresque de personnage
-
-## Histoire et religion (351-400)
 351. icône de saint
 352. peinture de dieu
 353. fresque d’ange
@@ -418,8 +398,6 @@
 398. illustration de roi
 399. mosaïque de pape
 400. statue de disciple
-
-## Publicité et affichage (401-450)
 401. affiche de produit
 402. panneau de voiture
 403. illustration de marque
@@ -470,8 +448,6 @@
 448. logo de magasin
 449. flyer d’entreprise
 450. affichette de festival
-
-## Bande dessinée et animation (451-500)
 451. case d’héros
 452. planche de méchant
 453. dessin d’animal
@@ -522,8 +498,6 @@
 498. histoire de fée
 499. image de chevalier
 500. animation de pirate
-
-## Jeux vidéo et univers virtuels (501-550)
 501. avatar d’héros
 502. personnage de joueur
 503. modèle 3D de monstre
@@ -574,8 +548,6 @@
 548. affiche de forêt
 549. image générée de champ de bataille
 550. écran d’univers
-
-## Science et éducation (551-600)
 551. schéma d’atome
 552. diagramme de molécule
 553. plan de système solaire
@@ -626,8 +598,6 @@
 598. graphique de montagne
 599. simulation de machine
 600. maquette de réseau
-
-## Culture et patrimoine (601-650)
 601. photo de monument
 602. film de musée
 603. reconstitution de village
@@ -678,8 +648,6 @@
 648. reportage de tradition
 649. documentaire de paysage
 650. affiche d’artisan
-
-## Mode et publicité (651-700)
 651. photo de mannequin
 652. portrait de vêtement
 653. affiche de bijou
@@ -730,8 +698,6 @@
 698. affichette de robe
 699. image de produit
 700. spot de modèle
-
-## Nature et environnement (701-750)
 701. photo de forêt
 702. dessin de rivière
 703. peinture de montagne
@@ -782,8 +748,6 @@
 748. illustration de plante
 749. vidéo de paysage
 750. documentaire de fleur
-
-## Architecture et urbanisme (751-800)
 751. maquette d’immeuble
 752. plan de ville
 753. dessin de bâtiment
@@ -834,8 +798,6 @@
 798. projection de parc
 799. vue de monument
 800. simulation de musée
-
-## Science-fiction et fantastique (801-850)
 801. affiche de vaisseau
 802. illustration de planète
 803. affiche de film de créature
@@ -886,8 +848,6 @@
 848. concept art de royaume
 849. animation de monstre
 850. visuel de galaxie
-
-## Presse et reportage (851-900)
 851. photo de manifestation
 852. image de guerre
 853. reportage de ville
@@ -938,8 +898,6 @@
 898. couverture de président
 899. portrait de musicien
 900. capture d’acteur
-
-## Outils numériques et IA (901-950)
 901. image générée de personne
 902. portrait numérique d’animal
 903. avatar de paysage
@@ -990,8 +948,6 @@
 948. simulation visuelle d’objet
 949. modèle virtuel de bâtiment
 950. capture d’écran de fleur
-
-## Culture populaire et médias modernes (951-1000)
 951. affiche de film
 952. mème de jeu
 953. image générée de série

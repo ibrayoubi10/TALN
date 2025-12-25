@@ -1,9 +1,3 @@
-f# 1000 exemples de relation sémantique Auteur / Créateur (AC)
-
-
-*Structure : N1 de N2 où N1 est produit ou créé par N2*
-
-## Art et peinture (1-50)
 1. tableau de Van Gogh
 2. peinture de Picasso
 3. fresque de Monet
@@ -55,7 +49,6 @@ f# 1000 exemples de relation sémantique Auteur / Créateur (AC)
 49. gravure de Cézanne
 50. esquisse de Rembrandt
 
-## Sculpture et artisanat (51-100)
 51. statue de Michel-Ange
 52. sculpture de Rodin
 53. buste de Donatello
@@ -106,8 +99,6 @@ f# 1000 exemples de relation sémantique Auteur / Créateur (AC)
 98. figure de Brancusi
 99. moulage de Bourdelle
 100. bibelot de Carpeaux
-
-## Littérature et écriture (101-150)
 101. roman de Victor Hugo
 102. poème de Balzac
 103. livre de Zola
@@ -158,8 +149,6 @@ f# 1000 exemples de relation sémantique Auteur / Créateur (AC)
 148. discours de Proust
 149. manuscrit de Flaubert
 150. histoire de Voltaire
-
-## Musique et composition (151-200)
 151. chanson de Mozart
 152. symphonie de Beethoven
 153. concerto de Bach
@@ -210,8 +199,6 @@ f# 1000 exemples de relation sémantique Auteur / Créateur (AC)
 198. sonate de Haendel
 199. ballet de Verdi
 200. partition de Schubert
-
-## Cinéma et film (201-250)
 201. film de Spielberg
 202. court-métrage de Tarantino
 203. documentaire de Kubrick
@@ -262,8 +249,6 @@ f# 1000 exemples de relation sémantique Auteur / Créateur (AC)
 248. vidéo de Lucas
 249. animation de Hitchcock
 250. fiction de Godard
-
-## Photographie et image (251-300)
 251. photo de Cartier-Bresson
 252. portrait de Newton
 253. reportage de Lindbergh
@@ -314,8 +299,6 @@ f# 1000 exemples de relation sémantique Auteur / Créateur (AC)
 298. panorama de Leibovitz
 299. diaporama de Reza
 300. collection de Capa
-
-## Architecture et bâtiment (301-350)
 301. cathédrale de Le Corbusier
 302. pont de Gaudí
 303. bâtiment de Eiffel
@@ -366,8 +349,6 @@ f# 1000 exemples de relation sémantique Auteur / Créateur (AC)
 348. tour de Hadid
 349. musée de Ming
 350. monument de Piano
-
-## Cuisine et gastronomie (351-400)
 351. plat de pâtissier
 352. gâteau de chef
 353. dessert de cuisinier
@@ -418,8 +399,6 @@ f# 1000 exemples de relation sémantique Auteur / Créateur (AC)
 398. sauce de restaurateur
 399. création d’apprenti
 400. mignardise de candidat
-
-## Mode et design (401-450)
 401. robe de Dior
 402. vêtement de Chanel
 403. collection de Gaultier
@@ -470,8 +449,6 @@ f# 1000 exemples de relation sémantique Auteur / Créateur (AC)
 448. costume de Vuitton
 449. ensemble de Armani
 450. bijou de Cardin
-
-## Technologie et invention (451-500)
 451. invention de Tesla
 452. machine de Edison
 453. prototype de Turing
@@ -522,8 +499,6 @@ f# 1000 exemples de relation sémantique Auteur / Créateur (AC)
 498. robot de Pasteur
 499. algorithme de Bell
 500. programme de Newton
-
-## Jeux et divertissements (501-550)
 501. jeu de Nintendo
 502. console de Sony
 503. application de Ubisoft
@@ -574,8 +549,6 @@ f# 1000 exemples de relation sémantique Auteur / Créateur (AC)
 548. personnage de Bethesda
 549. animation de Epic Games
 550. niveau de Square Enix
-
-## Peinture contemporaine (551-600)
 551. installation de Basquiat
 552. toile de Banksy
 553. composition de Warhol
@@ -626,8 +599,6 @@ f# 1000 exemples de relation sémantique Auteur / Créateur (AC)
 598. expression de Soulages
 599. œuvre de Kusama
 600. tableau de Rothko
-
-## Littérature contemporaine (601-650)
 601. roman de Murakami
 602. essai de Houellebecq
 603. nouvelle de Amélie Nothomb
@@ -678,8 +649,6 @@ f# 1000 exemples de relation sémantique Auteur / Créateur (AC)
 648. témoignage de Atwood
 649. texte de Carrère
 650. livre de Eco
-
-## Musique moderne (651-700)
 651. chanson de Beyoncé
 652. album de Stromae
 653. clip de Adele
@@ -730,8 +699,6 @@ f# 1000 exemples de relation sémantique Auteur / Créateur (AC)
 698. composition de Ed Sheeran
 699. production de Mylène Farmer
 700. interprétation de Angèle
-
-## Photographie moderne (701-750)
 701. photo de Testino
 702. portrait de Leibovitz
 703. série de Reza
@@ -782,8 +749,6 @@ f# 1000 exemples de relation sémantique Auteur / Créateur (AC)
 748. collage de Goldin
 749. reportage de McCurry
 750. image de Depardon
-
-## Architecture moderne (751-800)
 751. immeuble de Foster
 752. musée de Nouvel
 753. pont de Hadid
@@ -834,8 +799,6 @@ f# 1000 exemples de relation sémantique Auteur / Créateur (AC)
 798. tour de Calatrava
 799. bâtiment de Lacaton
 800. galerie de Vassal
-
-## Artisanat et objets (801-850)
 801. vase d’artisan
 802. meuble de ébéniste
 803. statue d’orfèvre
@@ -886,8 +849,6 @@ f# 1000 exemples de relation sémantique Auteur / Créateur (AC)
 848. céramique de bijoutier
 849. vitrail de forgeron
 850. verre de verrier
-
-## Illustration et graphisme (851-900)
 851. dessin de Hergé
 852. affiche de Uderzo
 853. logo de Mœbius
@@ -938,8 +899,6 @@ f# 1000 exemples de relation sémantique Auteur / Créateur (AC)
 898. animation de Peyo
 899. plan de Pratt
 900. maquette de Mandelbrot
-
-## Science et recherche (901-950)
 901. théorie de Einstein
 902. découverte de Curie
 903. invention de Newton
@@ -990,8 +949,6 @@ f# 1000 exemples de relation sémantique Auteur / Créateur (AC)
 948. concept de Feynman
 949. recherche de Copernic
 950. analyse de Kepler
-
-## Culture et édition (951-1000)
 951. livre de éditeur
 952. magazine de écrivaine
 953. revue de journaliste
