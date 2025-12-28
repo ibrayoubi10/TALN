@@ -1,0 +1,377 @@
+======================================================================
+VÉRIFICATION DES FORMES ACCEPTÉES DE 'DE'
+Formes acceptées: de, du, de la, de l', d'
+======================================================================
+
+📄 FICHIER: 1. Conséquence (Co)_JDM.txt
+   Total lignes: 1000
+   Forme acceptée: 978 (97.8%)
+   Forme non acceptée: 22
+   Formes trouvées:
+      d': 1
+      de: 733
+      du: 244
+   ⚠️  Lignes sans forme acceptée:
+      Ligne 406: 406. variations des cours | r_has_causatif
+      Ligne 408: 408. chutes des actions | r_has_causatif
+      Ligne 429: 429. redistributions des rôles | r_has_causatif
+      Ligne 430: 430. redéfinitions des postes | r_has_causatif
+      Ligne 432: 432. reclassements des employés | r_has_causatif
+      Ligne 433: 433. mutations des fonctionnaires | r_has_causatif
+      Ligne 434: 434. affectations des agents | r_has_causatif
+      Ligne 435: 435. nominations des cadres | r_has_causatif
+      Ligne 436: 436. désignations des responsables | r_has_causatif
+      Ligne 437: 437. élections des représentants | r_has_causatif
+      Ligne 438: 438. sélections des candidats | r_has_causatif
+      Ligne 445: 445. négociations des partenaires | r_has_causatif
+      Ligne 446: 446. discussions des parties | r_has_causatif
+      Ligne 537: 537. réclamations des employés | r_has_causatif
+      Ligne 538: 538. plaintes des usagers | r_has_causatif
+      Ligne 539: 539. doléances des citoyens | r_has_causatif
+      Ligne 789: 789. perceptions des sens | r_has_causatif
+      Ligne 879: 879. fédérations des États | r_has_causatif
+      Ligne 880: 880. confédérations des peuples | r_has_causatif
+      Ligne 881: 881. unions des nations | r_has_causatif
+      Ligne 882: 882. alliances des pays | r_has_causatif
+      Ligne 977: 977. appels au secours | r_has_causatif
+
+📄 FICHIER: 10. Patient (P)_JDM.txt
+   Total lignes: 1000
+   Forme acceptée: 1000 (100.0%)
+   Forme non acceptée: 0
+   Formes trouvées:
+      d': 125
+      de: 875
+
+📄 FICHIER: 11. Instrument (I)_JDM.txt
+   Total lignes: 1000
+   Forme acceptée: 1000 (100.0%)
+   Forme non acceptée: 0
+   Formes trouvées:
+      d': 185
+      de: 815
+
+📄 FICHIER: 12. Possession (Po)_JDM.txt
+   Total lignes: 1000
+   Forme acceptée: 1000 (100.0%)
+   Forme non acceptée: 0
+   Formes trouvées:
+      d': 255
+      de: 745
+
+📄 FICHIER: 13. Quantification (Q)_JDM.txt
+   Total lignes: 1000
+   Forme acceptée: 1000 (100.0%)
+   Forme non acceptée: 0
+   Formes trouvées:
+      d': 120
+      de: 880
+
+📄 FICHIER: 14. Lien social (LS)_JDM.txt
+   Total lignes: 1000
+   Forme acceptée: 1000 (100.0%)
+   Forme non acceptée: 0
+   Formes trouvées:
+      d': 185
+      de: 815
+
+📄 FICHIER: 15. Auteur-Creator (AC)_JDM.txt
+   Total lignes: 1000
+   Forme acceptée: 1000 (100.0%)
+   Forme non acceptée: 0
+   Formes trouvées:
+      d': 35
+      de: 965
+
+📄 FICHIER: 2.Caractérisation (Ca)_JDM.txt
+   Total lignes: 1000
+   Forme acceptée: 984 (98.4%)
+   Forme non acceptée: 16
+   Formes trouvées:
+      de: 562
+      du: 422
+   ⚠️  Lignes sans forme acceptée:
+      Ligne 157: 157. finesse des traits | r_has_property-1
+      Ligne 158: 158. grossièreté des formes | r_has_property-1
+      Ligne 252: 252. discordance des sons | r_has_property-1
+      Ligne 266: 266. disparité des éléments | r_has_property-1
+      Ligne 394: 394. contraction des affaires | r_has_property-1
+      Ligne 591: 591. scintillement des étoiles | r_has_property-1
+      Ligne 617: 617. multiplicité des cas | r_has_property-1
+      Ligne 619: 619. pluralité des voix | r_has_property-1
+      Ligne 621: 621. diversité des peuples | r_has_property-1
+      Ligne 623: 623. variété des espèces | r_has_property-1
+      Ligne 647: 647. accumulation des déchets | r_has_property-1
+      Ligne 690: 690. jaunissement des feuilles | r_has_property-1
+      Ligne 721: 721. bruissement des feuilles | r_has_property-1
+      Ligne 722: 722. clapotis des vagues | r_has_property-1
+      Ligne 928: 928. paix intérieure | r_has_property-1
+      Ligne 929: 929. guerre des sentiments | r_has_property-1
+
+📄 FICHIER: 3. Matièrecomposition (M)_JDM.txt
+   Total lignes: 1000
+   Forme acceptée: 976 (97.6%)
+   Forme non acceptée: 24
+   Formes trouvées:
+      d': 210
+      de: 766
+   ⚠️  Lignes sans forme acceptée:
+      Ligne 269: 269. résine époxy | r_objet>matière
+      Ligne 270: 270. mousse polyuréthane | r_objet>matière
+      Ligne 271: 271. film plastique | r_objet>matière
+      Ligne 272: 272. adhésif acrylique | r_objet>matière
+      Ligne 273: 273. peinture acrylique | r_objet>matière
+      Ligne 274: 274. vernis polyuréthane | r_objet>matière
+      Ligne 275: 275. colle époxy | r_objet>matière
+      Ligne 276: 276. mastic silicone | r_objet>matière
+      Ligne 277: 277. joint polyuréthane | r_objet>matière
+      Ligne 278: 278. étanchéité bitume | r_objet>matière
+      Ligne 279: 279. protection téflon | r_objet>matière
+      Ligne 280: 280. revêtement céramique | r_objet>matière
+      Ligne 338: 338. papier peint | r_objet>matière
+      Ligne 339: 339. peinture acrylique | r_objet>matière
+      Ligne 652: 652. masque à oxygène | r_objet>matière
+      Ligne 983: 983. polystyrène expansé | r_objet>matière
+      Ligne 984: 984. polyuréthane projeté | r_objet>matière
+      Ligne 987: 987. liège expansé | r_objet>matière
+      Ligne 988: 988. chanvre en vrac | r_objet>matière
+      Ligne 989: 989. lin en rouleaux | r_objet>matière
+      Ligne 992: 992. vermiculite expansée | r_objet>matière
+      Ligne 993: 993. perlite expansée | r_objet>matière
+      Ligne 994: 994. argile expansée | r_objet>matière
+      Ligne 995: 995. verre cellulaire | r_objet>matière
+
+📄 FICHIER: 4. Origine (O)_JDM.txt
+   Total lignes: 1000
+   Forme acceptée: 975 (97.5%)
+   Forme non acceptée: 25
+   Formes trouvées:
+      d': 312
+      de: 498
+      du: 165
+   ⚠️  Lignes sans forme acceptée:
+      Ligne 27: 27. rhum des Antilles | r_lieu>origine
+      Ligne 142: 142. framboises des Vosges | r_lieu>origine
+      Ligne 143: 143. myrtilles des Vosges | r_lieu>origine
+      Ligne 154: 154. bananes des Antilles | r_lieu>origine
+      Ligne 227: 227. tapisserie des Gobelins | r_lieu>origine
+      Ligne 372: 372. ylang-ylang des Comores | r_lieu>origine
+      Ligne 383: 383. grès des Vosges | r_lieu>origine
+      Ligne 520: 520. ylang-ylang des Comores | r_lieu>origine
+      Ligne 533: 533. vanille des Comores | r_lieu>origine
+      Ligne 681: 681. plantain des Antilles | r_lieu>origine
+      Ligne 741: 741. coco des Philippines | r_lieu>origine
+      Ligne 755: 755. framboise des Vosges | r_lieu>origine
+      Ligne 756: 756. myrtille des Vosges | r_lieu>origine
+      Ligne 758: 758. génépi des Alpes | r_lieu>origine
+      Ligne 766: 766. pineau des Charentes | r_lieu>origine
+      Ligne 790: 790. pastis landais des Landes | r_lieu>origine
+      Ligne 797: 797. tapisserie des Gobelins | r_lieu>origine
+      Ligne 830: 830. kaval des Balkans | r_lieu>origine
+      Ligne 834: 834. frison des Pays-Bas | r_lieu>origine
+      Ligne 839: 839. ardennais des Ardennes | r_lieu>origine
+      Ligne 852: 852. truite des Pyrénées | r_lieu>origine
+      Ligne 856: 856. perche des lacs | r_lieu>origine
+      Ligne 864: 864. omble chevalier des Alpes | r_lieu>origine
+      Ligne 895: 895. chanterelle des Vosges | r_lieu>origine
+      Ligne 941: 941. Fiji des îles Fidji | r_lieu>origine
+
+📄 FICHIER: 5.Topic(T)_JDM.txt
+   Total lignes: 1000
+   Forme acceptée: 850 (85.0%)
+   Forme non acceptée: 150
+   Formes trouvées:
+      d': 154
+      de: 693
+      du: 3
+   ⚠️  Lignes sans forme acceptée:
+      Ligne 129: 129. théâtre expérimental | r_topic
+      Ligne 133: 133. théâtre lyrique | r_topic
+      Ligne 159: 159. musée des beaux-arts | r_topic
+      Ligne 169: 169. théâtre musical | r_topic
+      Ligne 171: 171. musée des techniques | r_topic
+      Ligne 183: 183. musée des traditions | r_topic
+      Ligne 187: 187. musée maritime | r_topic
+      Ligne 191: 191. musée ferroviaire | r_topic
+      Ligne 195: 195. musée militaire | r_topic
+      Ligne 199: 199. musée textile | r_topic
+      Ligne 306: 306. agence immobilière | r_topic
+      Ligne 351: 351. agence bancaire | r_topic
+      Ligne 506: 506. piscine olympique | r_topic
+      Ligne 509: 509. piscine couverte | r_topic
+      Ligne 515: 515. piscine municipale | r_topic
+      Ligne 527: 527. parc aquatique | r_topic
+      Ligne 530: 530. centre aquatique | r_topic
+      Ligne 533: 533. complexe nautique | r_topic
+      Ligne 536: 536. bassin ludique | r_topic
+      Ligne 539: 539. piscine chauffée | r_topic
+      Ligne 554: 554. sauna finlandais | r_topic
+      Ligne 557: 557. bain turc | r_topic
+      Ligne 563: 563. bain à remous | r_topic
+      Ligne 566: 566. bassin nordique | r_topic
+      Ligne 569: 569. piscine thermale | r_topic
+      Ligne 578: 578. centre thermal | r_topic
+      Ligne 581: 581. station thermale | r_topic
+      Ligne 584: 584. source thermale | r_topic
+      Ligne 587: 587. cure thermale | r_topic
+      Ligne 590: 590. établissement thermal | r_topic
+      Ligne 593: 593. thermes romains | r_topic
+      Ligne 596: 596. bains publics | r_topic
+      Ligne 703: 703. réserve naturelle | r_topic
+      Ligne 705: 705. jardin botanique | r_topic
+      Ligne 706: 706. réserve ornithologique | r_topic
+      Ligne 707: 707. parc animalier | r_topic
+      Ligne 709: 709. réserve marine | r_topic
+      Ligne 710: 710. parc zoologique | r_topic
+      Ligne 711: 711. jardin exotique | r_topic
+      Ligne 712: 712. réserve forestière | r_topic
+      Ligne 713: 713. parc safari | r_topic
+      Ligne 714: 714. jardin aquatique | r_topic
+      Ligne 715: 715. réserve faunique | r_topic
+      Ligne 716: 716. parc ornithologique | r_topic
+      Ligne 718: 718. réserve biologique | r_topic
+      Ligne 719: 719. parc aquatique naturel | r_topic
+      Ligne 721: 721. réserve géologique | r_topic
+      Ligne 724: 724. réserve écologique | r_topic
+      Ligne 727: 727. réserve intégrale | r_topic
+      Ligne 728: 728. parc préhistorique | r_topic
+      Ligne 731: 731. parc marin | r_topic
+      Ligne 732: 732. jardin zen | r_topic
+      Ligne 733: 733. réserve cynégétique | r_topic
+      Ligne 734: 734. parc forestier | r_topic
+      Ligne 736: 736. réserve halieutique | r_topic
+      Ligne 737: 737. parc régional | r_topic
+      Ligne 738: 738. jardin médicinal | r_topic
+      Ligne 740: 740. parc national | r_topic
+      Ligne 741: 741. jardin potager | r_topic
+      Ligne 742: 742. réserve aquatique | r_topic
+      Ligne 743: 743. parc naturel | r_topic
+      Ligne 746: 746. parc écologique | r_topic
+      Ligne 747: 747. jardin à la française | r_topic
+      Ligne 748: 748. réserve ornementale | r_topic
+      Ligne 749: 749. parc géologique | r_topic
+      Ligne 750: 750. jardin à l'anglaise | r_topic
+      Ligne 751: 751. réserve botanique | r_topic
+      Ligne 752: 752. parc volcanique | r_topic
+      Ligne 753: 753. jardin japonais | r_topic
+      Ligne 754: 754. réserve horticole | r_topic
+      Ligne 755: 755. parc des glaciers | r_topic
+      Ligne 756: 756. jardin méditerranéen | r_topic
+      Ligne 757: 757. réserve arboricole | r_topic
+      Ligne 758: 758. parc côtier | r_topic
+      Ligne 759: 759. jardin tropical | r_topic
+      Ligne 760: 760. réserve florale | r_topic
+      Ligne 761: 761. parc montagnard | r_topic
+      Ligne 762: 762. jardin alpin | r_topic
+      Ligne 763: 763. réserve végétale | r_topic
+      Ligne 764: 764. parc lacustre | r_topic
+      Ligne 767: 767. parc fluvial | r_topic
+      Ligne 768: 768. jardin suspendu | r_topic
+      Ligne 770: 770. parc marécageux | r_topic
+      Ligne 773: 773. parc dunaire | r_topic
+      Ligne 776: 776. parc insulaire | r_topic
+      Ligne 802: 802. aéroport international | r_topic
+      Ligne 804: 804. gare routière | r_topic
+      Ligne 805: 805. aéroport régional | r_topic
+      Ligne 812: 812. port maritime | r_topic
+      Ligne 814: 814. base aérienne | r_topic
+      Ligne 815: 815. port fluvial | r_topic
+      Ligne 836: 836. chantier naval | r_topic
+      Ligne 839: 839. arsenal maritime | r_topic
+      Ligne 841: 841. plateforme logistique | r_topic
+      Ligne 845: 845. cale sèche | r_topic
+      Ligne 861: 861. plateforme multimodale | r_topic
+      Ligne 869: 869. rade foraine | r_topic
+      Ligne 870: 870. embranchement ferroviaire | r_topic
+      Ligne 906: 906. bâtiment industriel | r_topic
+      Ligne 909: 909. bâtiment commercial | r_topic
+      Ligne 912: 912. bâtiment administratif | r_topic
+      Ligne 914: 914. résidence étudiante | r_topic
+      Ligne 915: 915. bâtiment scolaire | r_topic
+      Ligne 917: 917. résidence pour seniors | r_topic
+      Ligne 918: 918. bâtiment universitaire | r_topic
+      Ligne 921: 921. bâtiment hospitalier | r_topic
+      Ligne 923: 923. résidence secondaire | r_topic
+      Ligne 924: 924. bâtiment culturel | r_topic
+      Ligne 926: 926. résidence principale | r_topic
+      Ligne 927: 927. bâtiment sportif | r_topic
+      Ligne 929: 929. résidence hôtelière | r_topic
+      Ligne 930: 930. bâtiment religieux | r_topic
+      Ligne 932: 932. résidence médicalisée | r_topic
+      Ligne 933: 933. bâtiment pénitentiaire | r_topic
+      Ligne 935: 935. résidence protégée | r_topic
+      Ligne 936: 936. bâtiment militaire | r_topic
+      Ligne 939: 939. bâtiment judiciaire | r_topic
+      Ligne 941: 941. résidence sociale | r_topic
+      Ligne 942: 942. bâtiment municipal | r_topic
+      Ligne 944: 944. résidence services | r_topic
+      Ligne 945: 945. bâtiment préfectoral | r_topic
+      Ligne 947: 947. résidence artistique | r_topic
+      Ligne 948: 948. bâtiment parlementaire | r_topic
+      Ligne 951: 951. bâtiment ministériel | r_topic
+      Ligne 952: 952. pylône électrique | r_topic
+      Ligne 953: 953. logement social | r_topic
+      Ligne 954: 954. bâtiment gouvernemental | r_topic
+      Ligne 956: 956. logement étudiant | r_topic
+      Ligne 957: 957. bâtiment diplomatique | r_topic
+      Ligne 959: 959. logement intermédiaire | r_topic
+      Ligne 960: 960. bâtiment consulaire | r_topic
+      Ligne 962: 962. logement communautaire | r_topic
+      Ligne 963: 963. bâtiment douanier | r_topic
+      Ligne 965: 965. logement collectif | r_topic
+      Ligne 966: 966. bâtiment postal | r_topic
+      Ligne 968: 968. logement individuel | r_topic
+      Ligne 969: 969. bâtiment ferroviaire | r_topic
+      Ligne 971: 971. logement groupé | r_topic
+      Ligne 972: 972. bâtiment portuaire | r_topic
+      Ligne 974: 974. logement mitoyen | r_topic
+      Ligne 975: 975. bâtiment aéroportuaire | r_topic
+      Ligne 977: 977. logement jumelé | r_topic
+      Ligne 980: 980. logement pavillonnaire | r_topic
+      Ligne 982: 982. tour hertzienne | r_topic
+      Ligne 983: 983. logement en duplex | r_topic
+      Ligne 986: 986. logement en triplex | r_topic
+      Ligne 991: 991. station relais | r_topic
+      Ligne 992: 992. logement en attique | r_topic
+      Ligne 995: 995. logement en combles | r_topic
+      Ligne 998: 998. logement en mezzanine | r_topic
+
+📄 FICHIER: 6. Depiction (D)_JDM.txt
+   Total lignes: 1000
+   Forme acceptée: 1000 (100.0%)
+   Forme non acceptée: 0
+   Formes trouvées:
+      d': 200
+      de: 800
+
+📄 FICHIER: 7. Holonymie (H)_JDM.txt
+   Total lignes: 950
+   Forme acceptée: 950 (100.0%)
+   Forme non acceptée: 0
+   Formes trouvées:
+      d': 164
+      de: 786
+
+📄 FICHIER: 8. Lieu (L)_JDM.txt
+   Total lignes: 1000
+   Forme acceptée: 1000 (100.0%)
+   Forme non acceptée: 0
+   Formes trouvées:
+      d': 180
+      de: 820
+
+📄 FICHIER: 9. Agent (A)_JDM.txt
+   Total lignes: 1000
+   Forme acceptée: 1000 (100.0%)
+   Forme non acceptée: 0
+   Formes trouvées:
+      d': 250
+      de: 750
+
+======================================================================
+RÉSUMÉ GLOBAL
+======================================================================
+Total fichiers analysés: 15
+Total lignes: 14950
+Avec forme acceptée: 14713 (98.4%)
+Sans forme acceptée: 237 (1.6%)

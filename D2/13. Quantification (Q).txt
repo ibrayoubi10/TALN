@@ -2,7 +2,7 @@
 2. centimètre de mur
 3. millimètre de pièce
 4. kilomètre de chambre
-5. pouce d’arbre
+5. pouce d'arbre
 6. pas de table
 7. toise de couloir
 8. brasse de bâtiment
@@ -12,7 +12,7 @@
 12. centimètre de mur
 13. millimètre de pièce
 14. kilomètre de chambre
-15. pouce d’arbre
+15. pouce d'arbre
 16. pas de table
 17. toise de couloir
 18. brasse de bâtiment
@@ -22,7 +22,7 @@
 22. centimètre de mur
 23. millimètre de pièce
 24. kilomètre de chambre
-25. pouce d’arbre
+25. pouce d'arbre
 26. pas de table
 27. toise de couloir
 28. brasse de bâtiment
@@ -32,7 +32,7 @@
 32. centimètre de mur
 33. millimètre de pièce
 34. kilomètre de chambre
-35. pouce d’arbre
+35. pouce d'arbre
 36. pas de table
 37. toise de couloir
 38. brasse de bâtiment
@@ -42,7 +42,7 @@
 42. centimètre de mur
 43. millimètre de pièce
 44. kilomètre de chambre
-45. pouce d’arbre
+45. pouce d'arbre
 46. pas de table
 47. toise de couloir
 48. brasse de bâtiment
@@ -98,9 +98,9 @@
 98. sac de farine
 99. charge de terre
 100. poids de sable
-101. litre d’eau
+101. litre d'eau
 102. millilitre de vin
-103. verre d’huile
+103. verre d'huile
 104. bouteille de lait
 105. seau de jus
 106. goutte de bière
@@ -108,9 +108,9 @@
 108. bol de soupe
 109. carafe de café
 110. flacon de thé
-111. litre d’eau
+111. litre d'eau
 112. millilitre de vin
-113. verre d’huile
+113. verre d'huile
 114. bouteille de lait
 115. seau de jus
 116. goutte de bière
@@ -118,9 +118,9 @@
 118. bol de soupe
 119. carafe de café
 120. flacon de thé
-121. litre d’eau
+121. litre d'eau
 122. millilitre de vin
-123. verre d’huile
+123. verre d'huile
 124. bouteille de lait
 125. seau de jus
 126. goutte de bière
@@ -128,9 +128,9 @@
 128. bol de soupe
 129. carafe de café
 130. flacon de thé
-131. litre d’eau
+131. litre d'eau
 132. millilitre de vin
-133. verre d’huile
+133. verre d'huile
 134. bouteille de lait
 135. seau de jus
 136. goutte de bière
@@ -138,9 +138,9 @@
 138. bol de soupe
 139. carafe de café
 140. flacon de thé
-141. litre d’eau
+141. litre d'eau
 142. millilitre de vin
-143. verre d’huile
+143. verre d'huile
 144. bouteille de lait
 145. seau de jus
 146. goutte de bière
@@ -148,7 +148,7 @@
 148. bol de soupe
 149. carafe de café
 150. flacon de thé
-151. seconde d’attente
+151. seconde d'attente
 152. minute de réflexion
 153. heure de pause
 154. jour de marche
@@ -158,7 +158,7 @@
 158. décennie de pluie
 159. siècle de réunion
 160. instant de voyage
-161. seconde d’attente
+161. seconde d'attente
 162. minute de réflexion
 163. heure de pause
 164. jour de marche
@@ -168,7 +168,7 @@
 168. décennie de pluie
 169. siècle de réunion
 170. instant de voyage
-171. seconde d’attente
+171. seconde d'attente
 172. minute de réflexion
 173. heure de pause
 174. jour de marche
@@ -178,7 +178,7 @@
 178. décennie de pluie
 179. siècle de réunion
 180. instant de voyage
-181. seconde d’attente
+181. seconde d'attente
 182. minute de réflexion
 183. heure de pause
 184. jour de marche
@@ -188,7 +188,7 @@
 188. décennie de pluie
 189. siècle de réunion
 190. instant de voyage
-191. seconde d’attente
+191. seconde d'attente
 192. minute de réflexion
 193. heure de pause
 194. jour de marche
@@ -198,7 +198,7 @@
 198. décennie de pluie
 199. siècle de réunion
 200. instant de voyage
-201. euro d’achat
+201. euro d'achat
 202. centime de transaction
 203. dollar de dépense
 204. yen de paiement
@@ -208,7 +208,7 @@
 208. pièce de vente
 209. billet de don
 210. montant de taxe
-211. euro d’achat
+211. euro d'achat
 212. centime de transaction
 213. dollar de dépense
 214. yen de paiement
@@ -218,7 +218,7 @@
 218. pièce de vente
 219. billet de don
 220. montant de taxe
-221. euro d’achat
+221. euro d'achat
 222. centime de transaction
 223. dollar de dépense
 224. yen de paiement
@@ -228,7 +228,7 @@
 228. pièce de vente
 229. billet de don
 230. montant de taxe
-231. euro d’achat
+231. euro d'achat
 232. centime de transaction
 233. dollar de dépense
 234. yen de paiement
@@ -238,7 +238,7 @@
 238. pièce de vente
 239. billet de don
 240. montant de taxe
-241. euro d’achat
+241. euro d'achat
 242. centime de transaction
 243. dollar de dépense
 244. yen de paiement
@@ -306,7 +306,7 @@
 306. parcours de marche
 307. étape de trajet
 308. section de sentier
-309. portion d’autoroute
+309. portion d'autoroute
 310. tracé de piste
 311. mètre de voyage
 312. kilomètre de route
@@ -316,7 +316,7 @@
 316. parcours de marche
 317. étape de trajet
 318. section de sentier
-319. portion d’autoroute
+319. portion d'autoroute
 320. tracé de piste
 321. mètre de voyage
 322. kilomètre de route
@@ -326,7 +326,7 @@
 326. parcours de marche
 327. étape de trajet
 328. section de sentier
-329. portion d’autoroute
+329. portion d'autoroute
 330. tracé de piste
 331. mètre de voyage
 332. kilomètre de route
@@ -336,7 +336,7 @@
 336. parcours de marche
 337. étape de trajet
 338. section de sentier
-339. portion d’autoroute
+339. portion d'autoroute
 340. tracé de piste
 341. mètre de voyage
 342. kilomètre de route
@@ -346,7 +346,7 @@
 346. parcours de marche
 347. étape de trajet
 348. section de sentier
-349. portion d’autoroute
+349. portion d'autoroute
 350. tracé de piste
 351. morceau de gâteau
 352. part de pain
@@ -399,7 +399,7 @@
 399. bol de chocolat
 400. assiette de poisson
 401. bouquet de fleur
-402. brin d’herbe
+402. brin d'herbe
 403. botte de blé
 404. gerbe de roseau
 405. fagot de branche
@@ -409,7 +409,7 @@
 409. lot de graine
 410. groupe de fruit
 411. bouquet de fleur
-412. brin d’herbe
+412. brin d'herbe
 413. botte de blé
 414. gerbe de roseau
 415. fagot de branche
@@ -419,7 +419,7 @@
 419. lot de graine
 420. groupe de fruit
 421. bouquet de fleur
-422. brin d’herbe
+422. brin d'herbe
 423. botte de blé
 424. gerbe de roseau
 425. fagot de branche
@@ -429,7 +429,7 @@
 429. lot de graine
 430. groupe de fruit
 431. bouquet de fleur
-432. brin d’herbe
+432. brin d'herbe
 433. botte de blé
 434. gerbe de roseau
 435. fagot de branche
@@ -439,7 +439,7 @@
 439. lot de graine
 440. groupe de fruit
 441. bouquet de fleur
-442. brin d’herbe
+442. brin d'herbe
 443. botte de blé
 444. gerbe de roseau
 445. fagot de branche
@@ -448,51 +448,51 @@
 448. amas de paille
 449. lot de graine
 450. groupe de fruit
-451. bit d’information
+451. bit d'information
 452. octet de message
 453. kilooctet de donnée
 454. mégaoctet de document
-455. gigaoctet d’image
+455. gigaoctet d'image
 456. teraoctet de vidéo
 457. fichier de texte
 458. bloc de programme
 459. paquet de base
 460. flux de serveur
-461. bit d’information
+461. bit d'information
 462. octet de message
 463. kilooctet de donnée
 464. mégaoctet de document
-465. gigaoctet d’image
+465. gigaoctet d'image
 466. teraoctet de vidéo
 467. fichier de texte
 468. bloc de programme
 469. paquet de base
 470. flux de serveur
-471. bit d’information
+471. bit d'information
 472. octet de message
 473. kilooctet de donnée
 474. mégaoctet de document
-475. gigaoctet d’image
+475. gigaoctet d'image
 476. teraoctet de vidéo
 477. fichier de texte
 478. bloc de programme
 479. paquet de base
 480. flux de serveur
-481. bit d’information
+481. bit d'information
 482. octet de message
 483. kilooctet de donnée
 484. mégaoctet de document
-485. gigaoctet d’image
+485. gigaoctet d'image
 486. teraoctet de vidéo
 487. fichier de texte
 488. bloc de programme
 489. paquet de base
 490. flux de serveur
-491. bit d’information
+491. bit d'information
 492. octet de message
 493. kilooctet de donnée
 494. mégaoctet de document
-495. gigaoctet d’image
+495. gigaoctet d'image
 496. teraoctet de vidéo
 497. fichier de texte
 498. bloc de programme
@@ -504,7 +504,7 @@
 504. volt de travail
 505. ampère de mouvement
 506. watt de énergie
-507. kilocalorie d’effort
+507. kilocalorie d'effort
 508. unité de courant
 509. charge de batterie
 510. dose de réacteur
@@ -514,7 +514,7 @@
 514. volt de travail
 515. ampère de mouvement
 516. watt de énergie
-517. kilocalorie d’effort
+517. kilocalorie d'effort
 518. unité de courant
 519. charge de batterie
 520. dose de réacteur
@@ -524,7 +524,7 @@
 524. volt de travail
 525. ampère de mouvement
 526. watt de énergie
-527. kilocalorie d’effort
+527. kilocalorie d'effort
 528. unité de courant
 529. charge de batterie
 530. dose de réacteur
@@ -534,7 +534,7 @@
 534. volt de travail
 535. ampère de mouvement
 536. watt de énergie
-537. kilocalorie d’effort
+537. kilocalorie d'effort
 538. unité de courant
 539. charge de batterie
 540. dose de réacteur
@@ -544,7 +544,7 @@
 544. volt de travail
 545. ampère de mouvement
 546. watt de énergie
-547. kilocalorie d’effort
+547. kilocalorie d'effort
 548. unité de courant
 549. charge de batterie
 550. dose de réacteur
@@ -599,51 +599,51 @@
 599. classe de nation
 600. communauté de continent
 601. paquet de produit
-602. boîte d’article
+602. boîte d'article
 603. sac de boisson
-604. flacon d’aliment
+604. flacon d'aliment
 605. bouteille de matière
-606. carton d’objet
+606. carton d'objet
 607. baril de marchandise
 608. seau de médicament
 609. lot de fruit
 610. palette de vêtement
 611. paquet de produit
-612. boîte d’article
+612. boîte d'article
 613. sac de boisson
-614. flacon d’aliment
+614. flacon d'aliment
 615. bouteille de matière
-616. carton d’objet
+616. carton d'objet
 617. baril de marchandise
 618. seau de médicament
 619. lot de fruit
 620. palette de vêtement
 621. paquet de produit
-622. boîte d’article
+622. boîte d'article
 623. sac de boisson
-624. flacon d’aliment
+624. flacon d'aliment
 625. bouteille de matière
-626. carton d’objet
+626. carton d'objet
 627. baril de marchandise
 628. seau de médicament
 629. lot de fruit
 630. palette de vêtement
 631. paquet de produit
-632. boîte d’article
+632. boîte d'article
 633. sac de boisson
-634. flacon d’aliment
+634. flacon d'aliment
 635. bouteille de matière
-636. carton d’objet
+636. carton d'objet
 637. baril de marchandise
 638. seau de médicament
 639. lot de fruit
 640. palette de vêtement
 641. paquet de produit
-642. boîte d’article
+642. boîte d'article
 643. sac de boisson
-644. flacon d’aliment
+644. flacon d'aliment
 645. bouteille de matière
-646. carton d’objet
+646. carton d'objet
 647. baril de marchandise
 648. seau de médicament
 649. lot de fruit
@@ -653,57 +653,57 @@
 653. grain de poivre
 654. goutte de piment
 655. nuage de épice
-656. trace d’huile
-657. zeste d’arôme
+656. trace d'huile
+657. zeste d'arôme
 658. brin de café
-659. filet d’herbe
+659. filet d'herbe
 660. parfum de vanille
 661. poignée de sel
 662. pincée de sucre
 663. grain de poivre
 664. goutte de piment
 665. nuage de épice
-666. trace d’huile
-667. zeste d’arôme
+666. trace d'huile
+667. zeste d'arôme
 668. brin de café
-669. filet d’herbe
+669. filet d'herbe
 670. parfum de vanille
 671. poignée de sel
 672. pincée de sucre
 673. grain de poivre
 674. goutte de piment
 675. nuage de épice
-676. trace d’huile
-677. zeste d’arôme
+676. trace d'huile
+677. zeste d'arôme
 678. brin de café
-679. filet d’herbe
+679. filet d'herbe
 680. parfum de vanille
 681. poignée de sel
 682. pincée de sucre
 683. grain de poivre
 684. goutte de piment
 685. nuage de épice
-686. trace d’huile
-687. zeste d’arôme
+686. trace d'huile
+687. zeste d'arôme
 688. brin de café
-689. filet d’herbe
+689. filet d'herbe
 690. parfum de vanille
 691. poignée de sel
 692. pincée de sucre
 693. grain de poivre
 694. goutte de piment
 695. nuage de épice
-696. trace d’huile
-697. zeste d’arôme
+696. trace d'huile
+697. zeste d'arôme
 698. brin de café
-699. filet d’herbe
+699. filet d'herbe
 700. parfum de vanille
 701. rayon de lumière
 702. faisceau de neige
 703. flocon de pluie
 704. goutte de poussière
 705. grain de vent
-706. bulle d’air
+706. bulle d'air
 707. feuille de vapeur
 708. brin de son
 709. onde de énergie
@@ -713,7 +713,7 @@
 713. flocon de pluie
 714. goutte de poussière
 715. grain de vent
-716. bulle d’air
+716. bulle d'air
 717. feuille de vapeur
 718. brin de son
 719. onde de énergie
@@ -723,7 +723,7 @@
 723. flocon de pluie
 724. goutte de poussière
 725. grain de vent
-726. bulle d’air
+726. bulle d'air
 727. feuille de vapeur
 728. brin de son
 729. onde de énergie
@@ -733,7 +733,7 @@
 733. flocon de pluie
 734. goutte de poussière
 735. grain de vent
-736. bulle d’air
+736. bulle d'air
 737. feuille de vapeur
 738. brin de son
 739. onde de énergie
@@ -743,7 +743,7 @@
 743. flocon de pluie
 744. goutte de poussière
 745. grain de vent
-746. bulle d’air
+746. bulle d'air
 747. feuille de vapeur
 748. brin de son
 749. onde de énergie
@@ -755,7 +755,7 @@
 755. délégation de spectateur
 756. groupe de manifestant
 757. famille de joueur
-758. classe d’ouvrier
+758. classe d'ouvrier
 759. équipe de touriste
 760. foule de citoyen
 761. bataillon de soldat
@@ -765,7 +765,7 @@
 765. délégation de spectateur
 766. groupe de manifestant
 767. famille de joueur
-768. classe d’ouvrier
+768. classe d'ouvrier
 769. équipe de touriste
 770. foule de citoyen
 771. bataillon de soldat
@@ -775,7 +775,7 @@
 775. délégation de spectateur
 776. groupe de manifestant
 777. famille de joueur
-778. classe d’ouvrier
+778. classe d'ouvrier
 779. équipe de touriste
 780. foule de citoyen
 781. bataillon de soldat
@@ -785,7 +785,7 @@
 785. délégation de spectateur
 786. groupe de manifestant
 787. famille de joueur
-788. classe d’ouvrier
+788. classe d'ouvrier
 789. équipe de touriste
 790. foule de citoyen
 791. bataillon de soldat
@@ -795,56 +795,56 @@
 795. délégation de spectateur
 796. groupe de manifestant
 797. famille de joueur
-798. classe d’ouvrier
+798. classe d'ouvrier
 799. équipe de touriste
 800. foule de citoyen
 801. pièce de machine
 802. lot de fabrication
-803. série d’usine
+803. série d'usine
 804. exemplaire de production
 805. modèle de commande
-806. article d’atelier
-807. prototype d’entreprise
+806. article d'atelier
+807. prototype d'entreprise
 808. unité de chantier
 809. échantillon de laboratoire
 810. produit de ligne
 811. pièce de machine
 812. lot de fabrication
-813. série d’usine
+813. série d'usine
 814. exemplaire de production
 815. modèle de commande
-816. article d’atelier
-817. prototype d’entreprise
+816. article d'atelier
+817. prototype d'entreprise
 818. unité de chantier
 819. échantillon de laboratoire
 820. produit de ligne
 821. pièce de machine
 822. lot de fabrication
-823. série d’usine
+823. série d'usine
 824. exemplaire de production
 825. modèle de commande
-826. article d’atelier
-827. prototype d’entreprise
+826. article d'atelier
+827. prototype d'entreprise
 828. unité de chantier
 829. échantillon de laboratoire
 830. produit de ligne
 831. pièce de machine
 832. lot de fabrication
-833. série d’usine
+833. série d'usine
 834. exemplaire de production
 835. modèle de commande
-836. article d’atelier
-837. prototype d’entreprise
+836. article d'atelier
+837. prototype d'entreprise
 838. unité de chantier
 839. échantillon de laboratoire
 840. produit de ligne
 841. pièce de machine
 842. lot de fabrication
-843. série d’usine
+843. série d'usine
 844. exemplaire de production
 845. modèle de commande
-846. article d’atelier
-847. prototype d’entreprise
+846. article d'atelier
+847. prototype d'entreprise
 848. unité de chantier
 849. échantillon de laboratoire
 850. produit de ligne
@@ -902,53 +902,53 @@
 902. bond de randonnée
 903. saut de compétition
 904. tour de déplacement
-905. périple d’aventure
+905. périple d'aventure
 906. voyage de fuite
 907. étape de chasse
 908. marche de visite
 909. course de retour
-910. chemin d’ascension
+910. chemin d'ascension
 911. pas de promenade
 912. bond de randonnée
 913. saut de compétition
 914. tour de déplacement
-915. périple d’aventure
+915. périple d'aventure
 916. voyage de fuite
 917. étape de chasse
 918. marche de visite
 919. course de retour
-920. chemin d’ascension
+920. chemin d'ascension
 921. pas de promenade
 922. bond de randonnée
 923. saut de compétition
 924. tour de déplacement
-925. périple d’aventure
+925. périple d'aventure
 926. voyage de fuite
 927. étape de chasse
 928. marche de visite
 929. course de retour
-930. chemin d’ascension
+930. chemin d'ascension
 931. pas de promenade
 932. bond de randonnée
 933. saut de compétition
 934. tour de déplacement
-935. périple d’aventure
+935. périple d'aventure
 936. voyage de fuite
 937. étape de chasse
 938. marche de visite
 939. course de retour
-940. chemin d’ascension
+940. chemin d'ascension
 941. pas de promenade
 942. bond de randonnée
 943. saut de compétition
 944. tour de déplacement
-945. périple d’aventure
+945. périple d'aventure
 946. voyage de fuite
 947. étape de chasse
 948. marche de visite
 949. course de retour
-950. chemin d’ascension
-951. verre d’eau
+950. chemin d'ascension
+951. verre d'eau
 952. tasse de vin
 953. bouteille de bière
 954. canette de jus
@@ -958,7 +958,7 @@
 958. flacon de café
 959. portion de liqueur
 960. assiette de soupe
-961. verre d’eau
+961. verre d'eau
 962. tasse de vin
 963. bouteille de bière
 964. canette de jus
@@ -968,7 +968,7 @@
 968. flacon de café
 969. portion de liqueur
 970. assiette de soupe
-971. verre d’eau
+971. verre d'eau
 972. tasse de vin
 973. bouteille de bière
 974. canette de jus
@@ -978,7 +978,7 @@
 978. flacon de café
 979. portion de liqueur
 980. assiette de soupe
-981. verre d’eau
+981. verre d'eau
 982. tasse de vin
 983. bouteille de bière
 984. canette de jus
@@ -988,7 +988,7 @@
 988. flacon de café
 989. portion de liqueur
 990. assiette de soupe
-991. verre d’eau
+991. verre d'eau
 992. tasse de vin
 993. bouteille de bière
 994. canette de jus

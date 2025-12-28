@@ -1,53 +1,53 @@
 1. montagne de France
-2. rivière d’Italie
-3. lac d’Espagne
-4. plage d’Afrique
-5. désert d’Asie
-6. forêt d’Amérique
-7. vallée d’Europe
+2. rivière d'Italie
+3. lac d'Espagne
+4. plage d'Afrique
+5. désert d'Asie
+6. forêt d'Amérique
+7. vallée d'Europe
 8. colline de Sahara
-9. île d’Amazonie
-10. volcan d’Alpes
+9. île d'Amazonie
+10. volcan d'Alpes
 11. montagne de France
-12. rivière d’Italie
-13. lac d’Espagne
-14. plage d’Afrique
-15. désert d’Asie
-16. forêt d’Amérique
-17. vallée d’Europe
+12. rivière d'Italie
+13. lac d'Espagne
+14. plage d'Afrique
+15. désert d'Asie
+16. forêt d'Amérique
+17. vallée d'Europe
 18. colline de Sahara
-19. île d’Amazonie
-20. volcan d’Alpes
+19. île d'Amazonie
+20. volcan d'Alpes
 21. montagne de France
-22. rivière d’Italie
-23. lac d’Espagne
-24. plage d’Afrique
-25. désert d’Asie
-26. forêt d’Amérique
-27. vallée d’Europe
+22. rivière d'Italie
+23. lac d'Espagne
+24. plage d'Afrique
+25. désert d'Asie
+26. forêt d'Amérique
+27. vallée d'Europe
 28. colline de Sahara
-29. île d’Amazonie
-30. volcan d’Alpes
+29. île d'Amazonie
+30. volcan d'Alpes
 31. montagne de France
-32. rivière d’Italie
-33. lac d’Espagne
-34. plage d’Afrique
-35. désert d’Asie
-36. forêt d’Amérique
-37. vallée d’Europe
+32. rivière d'Italie
+33. lac d'Espagne
+34. plage d'Afrique
+35. désert d'Asie
+36. forêt d'Amérique
+37. vallée d'Europe
 38. colline de Sahara
-39. île d’Amazonie
-40. volcan d’Alpes
+39. île d'Amazonie
+40. volcan d'Alpes
 41. montagne de France
-42. rivière d’Italie
-43. lac d’Espagne
-44. plage d’Afrique
-45. désert d’Asie
-46. forêt d’Amérique
-47. vallée d’Europe
+42. rivière d'Italie
+43. lac d'Espagne
+44. plage d'Afrique
+45. désert d'Asie
+46. forêt d'Amérique
+47. vallée d'Europe
 48. colline de Sahara
-49. île d’Amazonie
-50. volcan d’Alpes
+49. île d'Amazonie
+50. volcan d'Alpes
 51. tour de Paris
 52. pont de Rome
 53. statue de Londres
@@ -55,7 +55,7 @@
 55. bâtiment de Berlin
 56. cathédrale de New York
 57. palais de Tokyo
-58. château d’Istanbul
+58. château d'Istanbul
 59. musée de Pékin
 60. hôtel de Moscou
 61. tour de Paris
@@ -65,7 +65,7 @@
 65. bâtiment de Berlin
 66. cathédrale de New York
 67. palais de Tokyo
-68. château d’Istanbul
+68. château d'Istanbul
 69. musée de Pékin
 70. hôtel de Moscou
 71. tour de Paris
@@ -75,7 +75,7 @@
 75. bâtiment de Berlin
 76. cathédrale de New York
 77. palais de Tokyo
-78. château d’Istanbul
+78. château d'Istanbul
 79. musée de Pékin
 80. hôtel de Moscou
 81. tour de Paris
@@ -85,7 +85,7 @@
 85. bâtiment de Berlin
 86. cathédrale de New York
 87. palais de Tokyo
-88. château d’Istanbul
+88. château d'Istanbul
 89. musée de Pékin
 90. hôtel de Moscou
 91. tour de Paris
@@ -95,7 +95,7 @@
 95. bâtiment de Berlin
 96. cathédrale de New York
 97. palais de Tokyo
-98. château d’Istanbul
+98. château d'Istanbul
 99. musée de Pékin
 100. hôtel de Moscou
 101. restaurant de ville
@@ -105,7 +105,7 @@
 105. hôpital de banlieue
 106. banque de village
 107. école de station
-108. bibliothèque d’avenue
+108. bibliothèque d'avenue
 109. cinéma de zone commerciale
 110. hôtel de port
 111. restaurant de ville
@@ -115,7 +115,7 @@
 115. hôpital de banlieue
 116. banque de village
 117. école de station
-118. bibliothèque d’avenue
+118. bibliothèque d'avenue
 119. cinéma de zone commerciale
 120. hôtel de port
 121. restaurant de ville
@@ -125,7 +125,7 @@
 125. hôpital de banlieue
 126. banque de village
 127. école de station
-128. bibliothèque d’avenue
+128. bibliothèque d'avenue
 129. cinéma de zone commerciale
 130. hôtel de port
 131. restaurant de ville
@@ -135,7 +135,7 @@
 135. hôpital de banlieue
 136. banque de village
 137. école de station
-138. bibliothèque d’avenue
+138. bibliothèque d'avenue
 139. cinéma de zone commerciale
 140. hôtel de port
 141. restaurant de ville
@@ -145,56 +145,56 @@
 145. hôpital de banlieue
 146. banque de village
 147. école de station
-148. bibliothèque d’avenue
+148. bibliothèque d'avenue
 149. cinéma de zone commerciale
 150. hôtel de port
 151. temple de Grèce
 152. pagode de Égypte
-153. mosquée d’Inde
+153. mosquée d'Inde
 154. synagogue de Chine
 155. église de Mexique
 156. sanctuaire de Pérou
-157. monument d’Italie
+157. monument d'Italie
 158. site de Cambodge
 159. ruine de Japon
 160. forteresse de Turquie
 161. temple de Grèce
 162. pagode de Égypte
-163. mosquée d’Inde
+163. mosquée d'Inde
 164. synagogue de Chine
 165. église de Mexique
 166. sanctuaire de Pérou
-167. monument d’Italie
+167. monument d'Italie
 168. site de Cambodge
 169. ruine de Japon
 170. forteresse de Turquie
 171. temple de Grèce
 172. pagode de Égypte
-173. mosquée d’Inde
+173. mosquée d'Inde
 174. synagogue de Chine
 175. église de Mexique
 176. sanctuaire de Pérou
-177. monument d’Italie
+177. monument d'Italie
 178. site de Cambodge
 179. ruine de Japon
 180. forteresse de Turquie
 181. temple de Grèce
 182. pagode de Égypte
-183. mosquée d’Inde
+183. mosquée d'Inde
 184. synagogue de Chine
 185. église de Mexique
 186. sanctuaire de Pérou
-187. monument d’Italie
+187. monument d'Italie
 188. site de Cambodge
 189. ruine de Japon
 190. forteresse de Turquie
 191. temple de Grèce
 192. pagode de Égypte
-193. mosquée d’Inde
+193. mosquée d'Inde
 194. synagogue de Chine
 195. église de Mexique
 196. sanctuaire de Pérou
-197. monument d’Italie
+197. monument d'Italie
 198. site de Cambodge
 199. ruine de Japon
 200. forteresse de Turquie
@@ -252,7 +252,7 @@
 252. livre de tiroir
 253. stylo de boîte
 254. document de coffre
-255. pièce d’armoire
+255. pièce d'armoire
 256. outil de valise
 257. bijou de poche
 258. photo de coffret
@@ -262,7 +262,7 @@
 262. livre de tiroir
 263. stylo de boîte
 264. document de coffre
-265. pièce d’armoire
+265. pièce d'armoire
 266. outil de valise
 267. bijou de poche
 268. photo de coffret
@@ -272,7 +272,7 @@
 272. livre de tiroir
 273. stylo de boîte
 274. document de coffre
-275. pièce d’armoire
+275. pièce d'armoire
 276. outil de valise
 277. bijou de poche
 278. photo de coffret
@@ -282,7 +282,7 @@
 282. livre de tiroir
 283. stylo de boîte
 284. document de coffre
-285. pièce d’armoire
+285. pièce d'armoire
 286. outil de valise
 287. bijou de poche
 288. photo de coffret
@@ -292,7 +292,7 @@
 292. livre de tiroir
 293. stylo de boîte
 294. document de coffre
-295. pièce d’armoire
+295. pièce d'armoire
 296. outil de valise
 297. bijou de poche
 298. photo de coffret
@@ -305,7 +305,7 @@
 305. ours de plaine
 306. renard de rivière
 307. loup de lac
-308. cerf d’océan
+308. cerf d'océan
 309. aigle de mer
 310. poisson de désert
 311. lion de forêt
@@ -315,7 +315,7 @@
 315. ours de plaine
 316. renard de rivière
 317. loup de lac
-318. cerf d’océan
+318. cerf d'océan
 319. aigle de mer
 320. poisson de désert
 321. lion de forêt
@@ -325,7 +325,7 @@
 325. ours de plaine
 326. renard de rivière
 327. loup de lac
-328. cerf d’océan
+328. cerf d'océan
 329. aigle de mer
 330. poisson de désert
 331. lion de forêt
@@ -335,7 +335,7 @@
 335. ours de plaine
 336. renard de rivière
 337. loup de lac
-338. cerf d’océan
+338. cerf d'océan
 339. aigle de mer
 340. poisson de désert
 341. lion de forêt
@@ -345,7 +345,7 @@
 345. ours de plaine
 346. renard de rivière
 347. loup de lac
-348. cerf d’océan
+348. cerf d'océan
 349. aigle de mer
 350. poisson de désert
 351. rose de jardin
@@ -401,57 +401,57 @@
 401. concert de théâtre
 402. festival de stade
 403. conférence de salle
-404. réunion d’auditorium
+404. réunion d'auditorium
 405. salon de parc
 406. manifestation de palais des congrès
 407. mariage de place publique
 408. cérémonie de rue
-409. défilé d’église
+409. défilé d'église
 410. match de plage
 411. concert de théâtre
 412. festival de stade
 413. conférence de salle
-414. réunion d’auditorium
+414. réunion d'auditorium
 415. salon de parc
 416. manifestation de palais des congrès
 417. mariage de place publique
 418. cérémonie de rue
-419. défilé d’église
+419. défilé d'église
 420. match de plage
 421. concert de théâtre
 422. festival de stade
 423. conférence de salle
-424. réunion d’auditorium
+424. réunion d'auditorium
 425. salon de parc
 426. manifestation de palais des congrès
 427. mariage de place publique
 428. cérémonie de rue
-429. défilé d’église
+429. défilé d'église
 430. match de plage
 431. concert de théâtre
 432. festival de stade
 433. conférence de salle
-434. réunion d’auditorium
+434. réunion d'auditorium
 435. salon de parc
 436. manifestation de palais des congrès
 437. mariage de place publique
 438. cérémonie de rue
-439. défilé d’église
+439. défilé d'église
 440. match de plage
 441. concert de théâtre
 442. festival de stade
 443. conférence de salle
-444. réunion d’auditorium
+444. réunion d'auditorium
 445. salon de parc
 446. manifestation de palais des congrès
 447. mariage de place publique
 448. cérémonie de rue
-449. défilé d’église
+449. défilé d'église
 450. match de plage
 451. voiture de rue
 452. bus de place
 453. vélo de boulevard
-454. train d’avenue
+454. train d'avenue
 455. banc de parc
 456. panneau de square
 457. fontaine de trottoir
@@ -461,7 +461,7 @@
 461. voiture de rue
 462. bus de place
 463. vélo de boulevard
-464. train d’avenue
+464. train d'avenue
 465. banc de parc
 466. panneau de square
 467. fontaine de trottoir
@@ -471,7 +471,7 @@
 471. voiture de rue
 472. bus de place
 473. vélo de boulevard
-474. train d’avenue
+474. train d'avenue
 475. banc de parc
 476. panneau de square
 477. fontaine de trottoir
@@ -481,7 +481,7 @@
 481. voiture de rue
 482. bus de place
 483. vélo de boulevard
-484. train d’avenue
+484. train d'avenue
 485. banc de parc
 486. panneau de square
 487. fontaine de trottoir
@@ -491,7 +491,7 @@
 491. voiture de rue
 492. bus de place
 493. vélo de boulevard
-494. train d’avenue
+494. train d'avenue
 495. banc de parc
 496. panneau de square
 497. fontaine de trottoir
@@ -506,7 +506,7 @@
 506. université de quartier
 507. hôpital de campus
 508. musée de bâtiment
-509. ambassade d’immeuble
+509. ambassade d'immeuble
 510. tribunal de tour
 511. gouvernement de capitale
 512. ministère de ville
@@ -516,7 +516,7 @@
 516. université de quartier
 517. hôpital de campus
 518. musée de bâtiment
-519. ambassade d’immeuble
+519. ambassade d'immeuble
 520. tribunal de tour
 521. gouvernement de capitale
 522. ministère de ville
@@ -526,7 +526,7 @@
 526. université de quartier
 527. hôpital de campus
 528. musée de bâtiment
-529. ambassade d’immeuble
+529. ambassade d'immeuble
 530. tribunal de tour
 531. gouvernement de capitale
 532. ministère de ville
@@ -536,7 +536,7 @@
 536. université de quartier
 537. hôpital de campus
 538. musée de bâtiment
-539. ambassade d’immeuble
+539. ambassade d'immeuble
 540. tribunal de tour
 541. gouvernement de capitale
 542. ministère de ville
@@ -546,54 +546,54 @@
 546. université de quartier
 547. hôpital de campus
 548. musée de bâtiment
-549. ambassade d’immeuble
+549. ambassade d'immeuble
 550. tribunal de tour
 551. cours de bureau
-552. réunion d’usine
-553. expérience d’atelier
+552. réunion d'usine
+553. expérience d'atelier
 554. formation de laboratoire
 555. stage de chantier
-556. mission d’école
+556. mission d'école
 557. chantier de salle
 558. spectacle de studio
 559. exposition de plateau
 560. travail de théâtre
 561. cours de bureau
-562. réunion d’usine
-563. expérience d’atelier
+562. réunion d'usine
+563. expérience d'atelier
 564. formation de laboratoire
 565. stage de chantier
-566. mission d’école
+566. mission d'école
 567. chantier de salle
 568. spectacle de studio
 569. exposition de plateau
 570. travail de théâtre
 571. cours de bureau
-572. réunion d’usine
-573. expérience d’atelier
+572. réunion d'usine
+573. expérience d'atelier
 574. formation de laboratoire
 575. stage de chantier
-576. mission d’école
+576. mission d'école
 577. chantier de salle
 578. spectacle de studio
 579. exposition de plateau
 580. travail de théâtre
 581. cours de bureau
-582. réunion d’usine
-583. expérience d’atelier
+582. réunion d'usine
+583. expérience d'atelier
 584. formation de laboratoire
 585. stage de chantier
-586. mission d’école
+586. mission d'école
 587. chantier de salle
 588. spectacle de studio
 589. exposition de plateau
 590. travail de théâtre
 591. cours de bureau
-592. réunion d’usine
-593. expérience d’atelier
+592. réunion d'usine
+593. expérience d'atelier
 594. formation de laboratoire
 595. stage de chantier
-596. mission d’école
+596. mission d'école
 597. chantier de salle
 598. spectacle de studio
 599. exposition de plateau
@@ -649,105 +649,105 @@
 649. football de mer
 650. tennis de plage
 651. train de gare
-652. avion d’aéroport
+652. avion d'aéroport
 653. bateau de port
 654. voiture de station
 655. bus de parking
 656. métro de route
-657. tramway d’autoroute
+657. tramway d'autoroute
 658. vélo de voie ferrée
-659. camion d’hangar
+659. camion d'hangar
 660. taxi de dépôt
 661. train de gare
-662. avion d’aéroport
+662. avion d'aéroport
 663. bateau de port
 664. voiture de station
 665. bus de parking
 666. métro de route
-667. tramway d’autoroute
+667. tramway d'autoroute
 668. vélo de voie ferrée
-669. camion d’hangar
+669. camion d'hangar
 670. taxi de dépôt
 671. train de gare
-672. avion d’aéroport
+672. avion d'aéroport
 673. bateau de port
 674. voiture de station
 675. bus de parking
 676. métro de route
-677. tramway d’autoroute
+677. tramway d'autoroute
 678. vélo de voie ferrée
-679. camion d’hangar
+679. camion d'hangar
 680. taxi de dépôt
 681. train de gare
-682. avion d’aéroport
+682. avion d'aéroport
 683. bateau de port
 684. voiture de station
 685. bus de parking
 686. métro de route
-687. tramway d’autoroute
+687. tramway d'autoroute
 688. vélo de voie ferrée
-689. camion d’hangar
+689. camion d'hangar
 690. taxi de dépôt
 691. train de gare
-692. avion d’aéroport
+692. avion d'aéroport
 693. bateau de port
 694. voiture de station
 695. bus de parking
 696. métro de route
-697. tramway d’autoroute
+697. tramway d'autoroute
 698. vélo de voie ferrée
-699. camion d’hangar
+699. camion d'hangar
 700. taxi de dépôt
 701. tableau de musée
 702. sculpture de galerie
-703. photographie d’exposition
+703. photographie d'exposition
 704. film de salle
-705. pièce d’atelier
+705. pièce d'atelier
 706. installation de cinéma
 707. fresque de théâtre
 708. maquette de festival
 709. dessin de palais
-710. affiche d’université
+710. affiche d'université
 711. tableau de musée
 712. sculpture de galerie
-713. photographie d’exposition
+713. photographie d'exposition
 714. film de salle
-715. pièce d’atelier
+715. pièce d'atelier
 716. installation de cinéma
 717. fresque de théâtre
 718. maquette de festival
 719. dessin de palais
-720. affiche d’université
+720. affiche d'université
 721. tableau de musée
 722. sculpture de galerie
-723. photographie d’exposition
+723. photographie d'exposition
 724. film de salle
-725. pièce d’atelier
+725. pièce d'atelier
 726. installation de cinéma
 727. fresque de théâtre
 728. maquette de festival
 729. dessin de palais
-730. affiche d’université
+730. affiche d'université
 731. tableau de musée
 732. sculpture de galerie
-733. photographie d’exposition
+733. photographie d'exposition
 734. film de salle
-735. pièce d’atelier
+735. pièce d'atelier
 736. installation de cinéma
 737. fresque de théâtre
 738. maquette de festival
 739. dessin de palais
-740. affiche d’université
+740. affiche d'université
 741. tableau de musée
 742. sculpture de galerie
-743. photographie d’exposition
+743. photographie d'exposition
 744. film de salle
-745. pièce d’atelier
+745. pièce d'atelier
 746. installation de cinéma
 747. fresque de théâtre
 748. maquette de festival
 749. dessin de palais
-750. affiche d’université
+750. affiche d'université
 751. cratère de Terre
 752. lave de Mars
 753. roche de Lune
@@ -756,7 +756,7 @@
 756. éruption de Soleil
 757. nuage de système solaire
 758. comète de galaxie
-759. étoile d’univers
+759. étoile d'univers
 760. planète de ciel
 761. cratère de Terre
 762. lave de Mars
@@ -766,7 +766,7 @@
 766. éruption de Soleil
 767. nuage de système solaire
 768. comète de galaxie
-769. étoile d’univers
+769. étoile d'univers
 770. planète de ciel
 771. cratère de Terre
 772. lave de Mars
@@ -776,7 +776,7 @@
 776. éruption de Soleil
 777. nuage de système solaire
 778. comète de galaxie
-779. étoile d’univers
+779. étoile d'univers
 780. planète de ciel
 781. cratère de Terre
 782. lave de Mars
@@ -786,7 +786,7 @@
 786. éruption de Soleil
 787. nuage de système solaire
 788. comète de galaxie
-789. étoile d’univers
+789. étoile d'univers
 790. planète de ciel
 791. cratère de Terre
 792. lave de Mars
@@ -796,53 +796,53 @@
 796. éruption de Soleil
 797. nuage de système solaire
 798. comète de galaxie
-799. étoile d’univers
+799. étoile d'univers
 800. planète de ciel
 801. citoyen de France
-802. habitant d’Italie
-803. étudiant d’Espagne
+802. habitant d'Italie
+803. étudiant d'Espagne
 804. touriste de Chine
-805. chercheur d’Inde
+805. chercheur d'Inde
 806. artiste de Japon
 807. écrivain de Canada
 808. soldat de Brésil
 809. ouvrier de Maroc
 810. immigrant de Sénégal
 811. citoyen de France
-812. habitant d’Italie
-813. étudiant d’Espagne
+812. habitant d'Italie
+813. étudiant d'Espagne
 814. touriste de Chine
-815. chercheur d’Inde
+815. chercheur d'Inde
 816. artiste de Japon
 817. écrivain de Canada
 818. soldat de Brésil
 819. ouvrier de Maroc
 820. immigrant de Sénégal
 821. citoyen de France
-822. habitant d’Italie
-823. étudiant d’Espagne
+822. habitant d'Italie
+823. étudiant d'Espagne
 824. touriste de Chine
-825. chercheur d’Inde
+825. chercheur d'Inde
 826. artiste de Japon
 827. écrivain de Canada
 828. soldat de Brésil
 829. ouvrier de Maroc
 830. immigrant de Sénégal
 831. citoyen de France
-832. habitant d’Italie
-833. étudiant d’Espagne
+832. habitant d'Italie
+833. étudiant d'Espagne
 834. touriste de Chine
-835. chercheur d’Inde
+835. chercheur d'Inde
 836. artiste de Japon
 837. écrivain de Canada
 838. soldat de Brésil
 839. ouvrier de Maroc
 840. immigrant de Sénégal
 841. citoyen de France
-842. habitant d’Italie
-843. étudiant d’Espagne
+842. habitant d'Italie
+843. étudiant d'Espagne
 844. touriste de Chine
-845. chercheur d’Inde
+845. chercheur d'Inde
 846. artiste de Japon
 847. écrivain de Canada
 848. soldat de Brésil
@@ -853,7 +853,7 @@
 853. signature de Londres
 854. traité de Rome
 855. manifestation de Moscou
-856. découverte d’Athènes
+856. découverte d'Athènes
 857. accident de New York
 858. incendie de Pékin
 859. crise de Vienne
@@ -863,7 +863,7 @@
 863. signature de Londres
 864. traité de Rome
 865. manifestation de Moscou
-866. découverte d’Athènes
+866. découverte d'Athènes
 867. accident de New York
 868. incendie de Pékin
 869. crise de Vienne
@@ -873,7 +873,7 @@
 873. signature de Londres
 874. traité de Rome
 875. manifestation de Moscou
-876. découverte d’Athènes
+876. découverte d'Athènes
 877. accident de New York
 878. incendie de Pékin
 879. crise de Vienne
@@ -883,7 +883,7 @@
 883. signature de Londres
 884. traité de Rome
 885. manifestation de Moscou
-886. découverte d’Athènes
+886. découverte d'Athènes
 887. accident de New York
 888. incendie de Pékin
 889. crise de Vienne
@@ -893,59 +893,59 @@
 893. signature de Londres
 894. traité de Rome
 895. manifestation de Moscou
-896. découverte d’Athènes
+896. découverte d'Athènes
 897. accident de New York
 898. incendie de Pékin
 899. crise de Vienne
 900. invasion de Varsovie
-901. poisson d’océan
+901. poisson d'océan
 902. corail de mer
 903. algue de récif
 904. requin de lagon
 905. baleine de golfe
 906. crabe de baie
 907. méduse de côte
-908. tortue d’estuaire
+908. tortue d'estuaire
 909. dauphin de rivage
 910. plankton de profondeur
-911. poisson d’océan
+911. poisson d'océan
 912. corail de mer
 913. algue de récif
 914. requin de lagon
 915. baleine de golfe
 916. crabe de baie
 917. méduse de côte
-918. tortue d’estuaire
+918. tortue d'estuaire
 919. dauphin de rivage
 920. plankton de profondeur
-921. poisson d’océan
+921. poisson d'océan
 922. corail de mer
 923. algue de récif
 924. requin de lagon
 925. baleine de golfe
 926. crabe de baie
 927. méduse de côte
-928. tortue d’estuaire
+928. tortue d'estuaire
 929. dauphin de rivage
 930. plankton de profondeur
-931. poisson d’océan
+931. poisson d'océan
 932. corail de mer
 933. algue de récif
 934. requin de lagon
 935. baleine de golfe
 936. crabe de baie
 937. méduse de côte
-938. tortue d’estuaire
+938. tortue d'estuaire
 939. dauphin de rivage
 940. plankton de profondeur
-941. poisson d’océan
+941. poisson d'océan
 942. corail de mer
 943. algue de récif
 944. requin de lagon
 945. baleine de golfe
 946. crabe de baie
 947. méduse de côte
-948. tortue d’estuaire
+948. tortue d'estuaire
 949. dauphin de rivage
 950. plankton de profondeur
 951. ordinateur de bureau
@@ -953,48 +953,48 @@
 953. télévision de chambre
 954. téléphone de cuisine
 955. radio de garage
-956. horloge d’atelier
+956. horloge d'atelier
 957. four de classe
 958. machine à laver de laboratoire
 959. aspirateur de studio
-960. miroir d’appartement
+960. miroir d'appartement
 961. ordinateur de bureau
 962. lampe de salon
 963. télévision de chambre
 964. téléphone de cuisine
 965. radio de garage
-966. horloge d’atelier
+966. horloge d'atelier
 967. four de classe
 968. machine à laver de laboratoire
 969. aspirateur de studio
-970. miroir d’appartement
+970. miroir d'appartement
 971. ordinateur de bureau
 972. lampe de salon
 973. télévision de chambre
 974. téléphone de cuisine
 975. radio de garage
-976. horloge d’atelier
+976. horloge d'atelier
 977. four de classe
 978. machine à laver de laboratoire
 979. aspirateur de studio
-980. miroir d’appartement
+980. miroir d'appartement
 981. ordinateur de bureau
 982. lampe de salon
 983. télévision de chambre
 984. téléphone de cuisine
 985. radio de garage
-986. horloge d’atelier
+986. horloge d'atelier
 987. four de classe
 988. machine à laver de laboratoire
 989. aspirateur de studio
-990. miroir d’appartement
+990. miroir d'appartement
 991. ordinateur de bureau
 992. lampe de salon
 993. télévision de chambre
 994. téléphone de cuisine
 995. radio de garage
-996. horloge d’atelier
+996. horloge d'atelier
 997. four de classe
 998. machine à laver de laboratoire
 999. aspirateur de studio
-1000. miroir d’appartement
+1000. miroir d'appartement

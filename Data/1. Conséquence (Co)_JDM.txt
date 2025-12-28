@@ -1,0 +1,1000 @@
+1. dégâts de la tempête | r_has_causatif
+2. ravages du cyclone | r_has_causatif
+3. destructions de l'ouragan | r_has_causatif
+4. inondations de la crue | r_has_causatif
+5. effondrements du tremblement de terre | r_has_causatif
+6. brûlures du soleil | r_has_causatif
+7. gelées de l'hiver | r_has_causatif
+8. sécheresse de la canicule | r_has_causatif
+9. avalanches de la neige | r_has_causatif
+10. érosion de la pluie | r_has_causatif
+11. fissures du gel | r_has_causatif
+12. déformations de la chaleur | r_has_causatif
+13. coulées de la fonte | r_has_causatif
+14. débordements de l'orage | r_has_causatif
+15. chutes de la grêle | r_has_causatif
+16. tourbillons du vent | r_has_causatif
+17. affaissements de l'érosion | r_has_causatif
+18. craquelures de la sécheresse | r_has_causatif
+19. submersions de la marée | r_has_causatif
+20. glissements de terrain | r_has_causatif
+21. ruptures de la digue | r_has_causatif
+22. embâcles de la glace | r_has_causatif
+23. déracinements du vent | r_has_causatif
+24. éboulements de la pluie | r_has_causatif
+25. fractures du froid | r_has_causatif
+26. dilatations de la chaleur | r_has_causatif
+27. condensations de l'humidité | r_has_causatif
+28. cristallisations du gel | r_has_causatif
+29. évaporations du soleil | r_has_causatif
+30. précipitations du nuage | r_has_causatif
+31. formations de l'orage | r_has_causatif
+32. accumulations de la neige | r_has_causatif
+33. stagnations de l'eau | r_has_causatif
+34. écoulements de la pluie | r_has_causatif
+35. infiltrations de l'humidité | r_has_causatif
+36. saturations de l'eau | r_has_causatif
+37. dessèchements de la chaleur | r_has_causatif
+38. durcissements du froid | r_has_causatif
+39. ramollissements de la chaleur | r_has_causatif
+40. oxydations de l'air | r_has_causatif
+41. corrosions de l'humidité | r_has_causatif
+42. altérations du temps | r_has_causatif
+43. dégradations du climat | r_has_causatif
+44. modifications de la température | r_has_causatif
+45. transformations du gel | r_has_causatif
+46. mutations de la météo | r_has_causatif
+47. évolutions du temps | r_has_causatif
+48. changements de saison | r_has_causatif
+49. variations de température | r_has_causatif
+50. fluctuations du climat | r_has_causatif
+51. blessures de l'accident | r_has_causatif
+52. fractures de la chute | r_has_causatif
+53. brûlures de l'explosion | r_has_causatif
+54. coupures du verre | r_has_causatif
+55. égratignures de la ronce | r_has_causatif
+56. ecchymoses du choc | r_has_causatif
+57. traumatismes du crash | r_has_causatif
+58. séquelles de l'opération | r_has_causatif
+59. cicatrices de l'accident | r_has_causatif
+60. handicap de la maladie | r_has_causatif
+61. paralysie de l'attaque | r_has_causatif
+62. amnésie du traumatisme | r_has_causatif
+63. troubles de l'accident | r_has_causatif
+64. complications de l'intervention | r_has_causatif
+65. rechutes de la maladie | r_has_causatif
+66. aggravations du traitement | r_has_causatif
+67. effets de la médication | r_has_causatif
+68. réactions du médicament | r_has_causatif
+69. allergies du produit | r_has_causatif
+70. intoxications du poison | r_has_causatif
+71. empoisonnements de la substance | r_has_causatif
+72. contaminations de la pollution | r_has_causatif
+73. infections du virus | r_has_causatif
+74. contagions de la maladie | r_has_causatif
+75. épidémies du germe | r_has_causatif
+76. propagations du virus | r_has_causatif
+77. transmissions de la maladie | r_has_causatif
+78. diffusions de l'infection | r_has_causatif
+79. extensions de l'épidémie | r_has_causatif
+80. développements de la maladie | r_has_causatif
+81. progressions du mal | r_has_causatif
+82. évolutions de la pathologie | r_has_causatif
+83. dégénérescences de l'âge | r_has_causatif
+84. détériorations de la santé | r_has_causatif
+85. affaiblissements de l'âge | r_has_causatif
+86. vieillissements du temps | r_has_causatif
+87. usures de l'âge | r_has_causatif
+88. fatigues du travail | r_has_causatif
+89. épuisements de l'effort | r_has_causatif
+90. surmenages du stress | r_has_causatif
+91. dépressions de l'échec | r_has_causatif
+92. angoisses de l'attente | r_has_causatif
+93. phobies du trauma | r_has_causatif
+94. névroses de l'enfance | r_has_causatif
+95. psychoses de la drogue | r_has_causatif
+96. addictions de l'alcool | r_has_causatif
+97. dépendances de la drogue | r_has_causatif
+98. accoutumances du produit | r_has_causatif
+99. tolerances de l'usage | r_has_causatif
+100. sevrages de l'arrêt | r_has_causatif
+101. fatigue du travail | r_has_causatif
+102. courbatures de l'exercice | r_has_causatif
+103. sueurs de l'effort | r_has_causatif
+104. essoufflement de la course | r_has_causatif
+105. crampes de l'entraînement | r_has_causatif
+106. douleurs de la gymnastique | r_has_causatif
+107. tensions de l'étude | r_has_causatif
+108. maux de tête du stress | r_has_causatif
+109. insomnies de l'anxiété | r_has_causatif
+110. cauchemars de la peur | r_has_causatif
+111. réussites du travail | r_has_causatif
+112. échecs de la paresse | r_has_causatif
+113. promotions du mérite | r_has_causatif
+114. licenciements de la crise | r_has_causatif
+115. chômage de la récession | r_has_causatif
+116. faillites de la gestion | r_has_causatif
+117. bénéfices de l'investissement | r_has_causatif
+118. pertes de la spéculation | r_has_causatif
+119. profits de la vente | r_has_causatif
+120. déficits de la dépense | r_has_causatif
+121. dettes de l'emprunt | r_has_causatif
+122. créances de la vente | r_has_causatif
+123. intérêts du placement | r_has_causatif
+124. dividendes de l'action | r_has_causatif
+125. plus-values de la vente | r_has_causatif
+126. moins-values de la perte | r_has_causatif
+127. amortissements du temps | r_has_causatif
+128. dépréciations de l'usage | r_has_causatif
+129. obsolescences de l'évolution | r_has_causatif
+130. renouvellements de la mode | r_has_causatif
+131. innovations de la recherche | r_has_causatif
+132. découvertes de la science | r_has_causatif
+133. inventions de l'imagination | r_has_causatif
+134. créations de l'art | r_has_causatif
+135. productions de l'industrie | r_has_causatif
+136. fabrications de l'usine | r_has_causatif
+137. manufactures de l'atelier | r_has_causatif
+138. confections de l'artisan | r_has_causatif
+139. réalisations de l'architecte | r_has_causatif
+140. constructions de l'entrepreneur | r_has_causatif
+141. édifications du maçon | r_has_causatif
+142. installations de l'électricien | r_has_causatif
+143. réparations du mécanicien | r_has_causatif
+144. maintenances du technicien | r_has_causatif
+145. entretiens du jardinier | r_has_causatif
+146. nettoyages de la femme de ménage | r_has_causatif
+147. cuisines du chef | r_has_causatif
+148. préparations du cuisinier | r_has_causatif
+149. services du serveur | r_has_causatif
+150. ventes du vendeur | r_has_causatif
+151. achats de l'acheteur | r_has_causatif
+152. négociations du commercial | r_has_causatif
+153. contrats du représentant | r_has_causatif
+154. accords du négociateur | r_has_causatif
+155. signatures du directeur | r_has_causatif
+156. décisions du patron | r_has_causatif
+157. ordres du chef | r_has_causatif
+158. instructions du supérieur | r_has_causatif
+159. consignes du responsable | r_has_causatif
+160. directives de la direction | r_has_causatif
+161. recommandations du conseil | r_has_causatif
+162. conseils de l'expert | r_has_causatif
+163. expertises du spécialiste | r_has_causatif
+164. diagnostics du médecin | r_has_causatif
+165. prescriptions du docteur | r_has_causatif
+166. traitements du thérapeute | r_has_causatif
+167. soins de l'infirmière | r_has_causatif
+168. guérisons du remède | r_has_causatif
+169. récupérations du repos | r_has_causatif
+170. rétablissements du traitement | r_has_causatif
+171. améliorations de l'exercice | r_has_causatif
+172. progressions de l'entraînement | r_has_causatif
+173. perfectionnements de la pratique | r_has_causatif
+174. maîtrises de l'apprentissage | r_has_causatif
+175. acquisitions de l'étude | r_has_causatif
+176. apprentissages de l'école | r_has_causatif
+177. formations de l'université | r_has_causatif
+178. éducations de l'enseignement | r_has_causatif
+179. instructions du professeur | r_has_causatif
+180. leçons du maître | r_has_causatif
+181. cours de l'instituteur | r_has_causatif
+182. enseignements du formateur | r_has_causatif
+183. transmissions du savoir | r_has_causatif
+184. diffusions de la connaissance | r_has_causatif
+185. propagations de l'information | r_has_causatif
+186. communications du message | r_has_causatif
+187. informations de la presse | r_has_causatif
+188. nouvelles du journal | r_has_causatif
+189. annonces de la radio | r_has_causatif
+190. émissions de la télévision | r_has_causatif
+191. programmes de la chaîne | r_has_causatif
+192. spectacles du théâtre | r_has_causatif
+193. représentations de la troupe | r_has_causatif
+194. concerts de l'orchestre | r_has_causatif
+195. exhibitions de l'artiste | r_has_causatif
+196. démonstrations du spécialiste | r_has_causatif
+197. présentations du conférencier | r_has_causatif
+198. expositions du musée | r_has_causatif
+199. collections du collectionneur | r_has_causatif
+200. accumulations du temps | r_has_causatif
+201. joie de la victoire | r_has_causatif
+202. tristesse de l'échec | r_has_causatif
+203. colère de l'injustice | r_has_causatif
+204. rage de la frustration | r_has_causatif
+205. fureur de la trahison | r_has_causatif
+206. irritation de l'attente | r_has_causatif
+207. agacement du retard | r_has_causatif
+208. exaspération de la répétition | r_has_causatif
+209. énervement du bruit | r_has_causatif
+210. stress de l'examen | r_has_causatif
+211. angoisse de l'inconnu | r_has_causatif
+212. inquiétude de l'absence | r_has_causatif
+213. soucis de l'argent | r_has_causatif
+214. préoccupations de l'avenir | r_has_causatif
+215. tracas du quotidien | r_has_causatif
+216. embarras de la situation | r_has_causatif
+217. gêne du regard | r_has_causatif
+218. honte de l'erreur | r_has_causatif
+219. confusion de la surprise | r_has_causatif
+220. trouble de la nouveauté | r_has_causatif
+221. émoi de la rencontre | r_has_causatif
+222. émotion de la découverte | r_has_causatif
+223. enthousiasme de la passion | r_has_causatif
+224. excitation de l'attente | r_has_causatif
+225. impatience du désir | r_has_causatif
+226. hâte de partir | r_has_causatif
+227. empressement de l'urgence | r_has_causatif
+228. précipitation de la panique | r_has_causatif
+229. affolement de la peur | r_has_causatif
+230. terreur de l'inconnu | r_has_causatif
+231. effroi du danger | r_has_causatif
+232. épouvante de l'horreur | r_has_causatif
+233. frayeur du bruit | r_has_causatif
+234. crainte du risque | r_has_causatif
+235. appréhension de l'examen | r_has_causatif
+236. méfiance de l'expérience | r_has_causatif
+237. suspicion du doute | r_has_causatif
+238. jalousie de l'amour | r_has_causatif
+239. envie du succès | r_has_causatif
+240. ressentiment de l'injustice | r_has_causatif
+241. rancune de l'offense | r_has_causatif
+242. amertume de la déception | r_has_causatif
+243. déception de l'espoir | r_has_causatif
+244. désillusion de la réalité | r_has_causatif
+245. découragement de l'échec | r_has_causatif
+246. démotivation de la routine | r_has_causatif
+247. lassitude de la répétition | r_has_causatif
+248. ennui de l'inactivité | r_has_causatif
+249. monotonie de la routine | r_has_causatif
+250. nostalgie du passé | r_has_causatif
+251. mélancolie de l'automne | r_has_causatif
+252. spleen de l'hiver | r_has_causatif
+253. cafard de la pluie | r_has_causatif
+254. déprime du dimanche | r_has_causatif
+255. solitude de l'isolement | r_has_causatif
+256. abandon de la séparation | r_has_causatif
+257. détresse de la perte | r_has_causatif
+258. chagrin de la mort | r_has_causatif
+259. deuil de la disparition | r_has_causatif
+260. pleurs de la douleur | r_has_causatif
+261. larmes de l'émotion | r_has_causatif
+262. sanglots du désespoir | r_has_causatif
+263. gémissements de la souffrance | r_has_causatif
+264. plaintes de la douleur | r_has_causatif
+265. cris de la peur | r_has_causatif
+266. hurlements de la rage | r_has_causatif
+267. vociférations de la colère | r_has_causatif
+268. exclamations de la surprise | r_has_causatif
+269. soupirs de la fatigue | r_has_causatif
+270. halètements de l'effort | r_has_causatif
+271. suffocations de l'émotion | r_has_causatif
+272. palpitations du stress | r_has_causatif
+273. tremblements de la peur | r_has_causatif
+274. frissons du froid | r_has_causatif
+275. sueurs de l'angoisse | r_has_causatif
+276. rougeurs de la honte | r_has_causatif
+277. pâleurs de l'émotion | r_has_causatif
+278. blêmissements de la peur | r_has_causatif
+279. évanouissements du choc | r_has_causatif
+280. syncopes de l'émotion | r_has_causatif
+281. malaises de la chaleur | r_has_causatif
+282. vertiges de la hauteur | r_has_causatif
+283. nausées de la maladie | r_has_causatif
+284. vomissements de l'intoxication | r_has_causatif
+285. hoquets de l'émotion | r_has_causatif
+286. éternuements de l'allergie | r_has_causatif
+287. toux de la grippe | r_has_causatif
+288. rhumes de l'hiver | r_has_causatif
+289. fièvres de l'infection | r_has_causatif
+290. courbatures de la maladie | r_has_causatif
+291. maux de l'âge | r_has_causatif
+292. douleurs de la vieillesse | r_has_causatif
+293. raideurs du froid | r_has_causatif
+294. engourdissements de l'immobilité | r_has_causatif
+295. fourmillements de la position | r_has_causatif
+296. picotements de la circulation | r_has_causatif
+297. démangeaisons de l'allergie | r_has_causatif
+298. irritations du produit | r_has_causatif
+299. inflammations de l'infection | r_has_causatif
+300. gonflements du traumatisme | r_has_causatif
+301. rouille de l'humidité | r_has_causatif
+302. moisissures de l'humidité | r_has_causatif
+303. pourriture de l'eau | r_has_causatif
+304. décompositions du temps | r_has_causatif
+305. fermentations de la chaleur | r_has_causatif
+306. putréfactions de l'abandon | r_has_causatif
+307. altérations de l'air | r_has_causatif
+308. oxydations de l'oxygène | r_has_causatif
+309. corrosions de l'acide | r_has_causatif
+310. érosions du temps | r_has_causatif
+311. usures du frottement | r_has_causatif
+312. abrasions du contact | r_has_causatif
+313. rayures du frottement | r_has_causatif
+314. griffures de l'usage | r_has_causatif
+315. entailles du couteau | r_has_causatif
+316. perforations du clou | r_has_causatif
+317. trouées de la vrille | r_has_causatif
+318. déchirures de la force | r_has_causatif
+319. ruptures de la tension | r_has_causatif
+320. cassures du choc | r_has_causatif
+321. brisures de l'impact | r_has_causatif
+322. fractures du poids | r_has_causatif
+323. fêlures du gel | r_has_causatif
+324. lézardes du temps | r_has_causatif
+325. crevasses de la sécheresse | r_has_causatif
+326. failles du mouvement | r_has_causatif
+327. ouvertures de la pression | r_has_causatif
+328. béances de l'écartement | r_has_causatif
+329. distensions de la force | r_has_causatif
+330. élargissements de l'usage | r_has_causatif
+331. agrandissements de l'extension | r_has_causatif
+332. extensions de la croissance | r_has_causatif
+333. développements du temps | r_has_causatif
+334. croissances de la nutrition | r_has_causatif
+335. pousses du printemps | r_has_causatif
+336. germinations de la graine | r_has_causatif
+337. éclosions de l'œuf | r_has_causatif
+338. naissances de la vie | r_has_causatif
+339. formations de la nature | r_has_causatif
+340. créations de l'évolution | r_has_causatif
+341. transformations du temps | r_has_causatif
+342. métamorphoses de la croissance | r_has_causatif
+343. mutations de l'adaptation | r_has_causatif
+344. évolutions de l'espèce | r_has_causatif
+345. adaptations de l'environnement | r_has_causatif
+346. sélections de la survie | r_has_causatif
+347. survivances de l'adaptation | r_has_causatif
+348. persistances de la résistance | r_has_causatif
+349. résistances de l'habitude | r_has_causatif
+350. endurances de l'entraînement | r_has_causatif
+351. accoutumances de la répétition | r_has_causatif
+352. habitudes de l'usage | r_has_causatif
+353. automatismes de l'entraînement | r_has_causatif
+354. réflexes de l'instinct | r_has_causatif
+355. instincts de la nature | r_has_causatif
+356. naturels de la naissance | r_has_causatif
+357. innés de la génétique | r_has_causatif
+358. héréditaires de l'hérédité | r_has_causatif
+359. transmissions de la génération | r_has_causatif
+360. successions de l'héritage | r_has_causatif
+361. héritages de la famille | r_has_causatif
+362. patrimoines de l'ancêtre | r_has_causatif
+363. legs du testateur | r_has_causatif
+364. donations du bienfaiteur | r_has_causatif
+365. cadeaux de la générosité | r_has_causatif
+366. présents de l'affection | r_has_causatif
+367. offrandes de la dévotion | r_has_causatif
+368. sacrifices de l'amour | r_has_causatif
+369. renoncements de la sagesse | r_has_causatif
+370. abandons de la lassitude | r_has_causatif
+371. désistements de l'échec | r_has_causatif
+372. démissions de la fatigue | r_has_causatif
+373. retraites de l'âge | r_has_causatif
+374. repos de la fatigue | r_has_causatif
+375. sommeils de l'épuisement | r_has_causatif
+376. rêves de la nuit | r_has_causatif
+377. cauchemars de l'angoisse | r_has_causatif
+378. réveils du bruit | r_has_causatif
+379. sursauts de la peur | r_has_causatif
+380. sobresauts de la surprise | r_has_causatif
+381. soubresauts de l'émotion | r_has_causatif
+382. tressaillements de l'effroi | r_has_causatif
+383. saisissements de la peur | r_has_causatif
+384. stupéfactions de la nouvelle | r_has_causatif
+385. émerveillements de la beauté | r_has_causatif
+386. enchantements de la découverte | r_has_causatif
+387. ravissements de l'art | r_has_causatif
+388. extases de l'amour | r_has_causatif
+389. jouissances du plaisir | r_has_causatif
+390. délices de la volupté | r_has_causatif
+391. bonheurs de la réussite | r_has_causatif
+392. félicités de l'amour | r_has_causatif
+393. béatitudes de la paix | r_has_causatif
+394. sérénités de la sagesse | r_has_causatif
+395. quiétudes de la nature | r_has_causatif
+396. tranquillités du soir | r_has_causatif
+397. calmes de la méditation | r_has_causatif
+398. silences de la concentration | r_has_causatif
+399. recueillements de la prière | r_has_causatif
+400. contemplations de la beauté | r_has_causatif
+401. inflation de la demande | r_has_causatif
+402. déflation de la récession | r_has_causatif
+403. dévaluations de la crise | r_has_causatif
+404. réévaluations de la croissance | r_has_causatif
+405. fluctuations du marché | r_has_causatif
+406. variations des cours | r_has_causatif
+407. oscillations de la bourse | r_has_causatif
+408. chutes des actions | r_has_causatif
+409. effondrement du marché | r_has_causatif
+410. krach de la spéculation | r_has_causatif
+411. bulles de l'euphorie | r_has_causatif
+412. corrections du marché | r_has_causatif
+413. ajustements de l'économie | r_has_causatif
+414. régulations de l'État | r_has_causatif
+415. interventions du gouvernement | r_has_causatif
+416. mesures de la politique | r_has_causatif
+417. décisions du ministre | r_has_causatif
+418. réformes du président | r_has_causatif
+419. changements de la loi | r_has_causatif
+420. modifications du règlement | r_has_causatif
+421. amendements de la constitution | r_has_causatif
+422. révisions du code | r_has_causatif
+423. actualisations de la norme | r_has_causatif
+424. mises à jour du système | r_has_causatif
+425. modernisations de l'organisation | r_has_causatif
+426. rénovations de l'entreprise | r_has_causatif
+427. restructurations de la société | r_has_causatif
+428. réorganisations du service | r_has_causatif
+429. redistributions des rôles | r_has_causatif
+430. redéfinitions des postes | r_has_causatif
+431. redéploiements du personnel | r_has_causatif
+432. reclassements des employés | r_has_causatif
+433. mutations des fonctionnaires | r_has_causatif
+434. affectations des agents | r_has_causatif
+435. nominations des cadres | r_has_causatif
+436. désignations des responsables | r_has_causatif
+437. élections des représentants | r_has_causatif
+438. sélections des candidats | r_has_causatif
+439. recrutements de l'entreprise | r_has_causatif
+440. embauches du directeur | r_has_causatif
+441. engagements du patron | r_has_causatif
+442. contrats de l'employeur | r_has_causatif
+443. accords du syndicat | r_has_causatif
+444. conventions de la profession | r_has_causatif
+445. négociations des partenaires | r_has_causatif
+446. discussions des parties | r_has_causatif
+447. débats de l'assemblée | r_has_causatif
+448. délibérations du conseil | r_has_causatif
+449. consultations de la commission | r_has_causatif
+450. expertises du comité | r_has_causatif
+451. études du bureau | r_has_causatif
+452. recherches du laboratoire | r_has_causatif
+453. investigations de l'enquêteur | r_has_causatif
+454. vérifications de l'inspecteur | r_has_causatif
+455. contrôles de l'auditeur | r_has_causatif
+456. audits de la société | r_has_causatif
+457. bilans de l'exercice | r_has_causatif
+458. comptes de l'entreprise | r_has_causatif
+459. résultats de l'activité | r_has_causatif
+460. performances de l'équipe | r_has_causatif
+461. réalisations du groupe | r_has_causatif
+462. accomplissements de l'individu | r_has_causatif
+463. exploits du champion | r_has_causatif
+464. prouesses de l'athlète | r_has_causatif
+465. records du sportif | r_has_causatif
+466. victoires de l'équipe | r_has_causatif
+467. triomphes du héros | r_has_causatif
+468. succès de l'artiste | r_has_causatif
+469. gloires de l'acteur | r_has_causatif
+470. célébrités de la star | r_has_causatif
+471. renommées du maître | r_has_causatif
+472. réputations de l'expert | r_has_causatif
+473. notoriétés du spécialiste | r_has_causatif
+474. popularités de l'animateur | r_has_causatif
+475. audiences de l'émission | r_has_causatif
+476. écoutes de la radio | r_has_causatif
+477. ventes du livre | r_has_causatif
+478. tirages du journal | r_has_causatif
+479. diffusions de l'information | r_has_causatif
+480. propagations de la nouvelle | r_has_causatif
+481. transmissions du message | r_has_causatif
+482. communications de l'entreprise | r_has_causatif
+483. publicités de la marque | r_has_causatif
+484. promotions du produit | r_has_causatif
+485. lancements de la campagne | r_has_causatif
+486. annonces de la publicité | r_has_causatif
+487. spots de la télévision | r_has_causatif
+488. affiches de la réclame | r_has_causatif
+489. prospectus de la promotion | r_has_causatif
+490. catalogues de la vente | r_has_causatif
+491. brochures de l'information | r_has_causatif
+492. dépliants de la présentation | r_has_causatif
+493. flyers de l'événement | r_has_causatif
+494. invitations de la fête | r_has_causatif
+495. convocations de la réunion | r_has_causatif
+496. citations du tribunal | r_has_causatif
+497. assignations de la justice | r_has_causatif
+498. notifications de l'huissier | r_has_causatif
+499. significations de l'avocat | r_has_causatif
+500. jugements du tribunal | r_has_causatif
+501. traditions de l'histoire | r_has_causatif
+502. coutumes du peuple | r_has_causatif
+503. habitudes de la culture | r_has_causatif
+504. mœurs de la société | r_has_causatif
+505. usages de la communauté | r_has_causatif
+506. pratiques du groupe | r_has_causatif
+507. rituels de la religion | r_has_causatif
+508. cérémonies du culte | r_has_causatif
+509. célébrations de la fête | r_has_causatif
+510. commémorations de l'événement | r_has_causatif
+511. anniversaires de la naissance | r_has_causatif
+512. jubilés de l'institution | r_has_causatif
+513. centenaires de la fondation | r_has_causatif
+514. bicentenaires de la révolution | r_has_causatif
+515. millénaires de l'histoire | r_has_causatif
+516. héritages du passé | r_has_causatif
+517. legs de l'ancêtre | r_has_causatif
+518. transmissions de la génération | r_has_causatif
+519. successions de la famille | r_has_causatif
+520. continuités de la tradition | r_has_causatif
+521. perpétuations de l'usage | r_has_causatif
+522. conservations de la coutume | r_has_causatif
+523. préservations du patrimoine | r_has_causatif
+524. sauvegardes de la culture | r_has_causatif
+525. protections de l'identité | r_has_causatif
+526. défenses de la langue | r_has_causatif
+527. résistances de l'oppression | r_has_causatif
+528. oppositions du régime | r_has_causatif
+529. révoltes de l'injustice | r_has_causatif
+530. révolutions de l'histoire | r_has_causatif
+531. soulèvements du peuple | r_has_causatif
+532. insurrections de la misère | r_has_causatif
+533. émeutes de la colère | r_has_causatif
+534. manifestations du mécontentement | r_has_causatif
+535. protestations de l'indignation | r_has_causatif
+536. revendications du syndicat | r_has_causatif
+537. réclamations des employés | r_has_causatif
+538. plaintes des usagers | r_has_causatif
+539. doléances des citoyens | r_has_causatif
+540. griefs de la population | r_has_causatif
+541. reproches de la critique | r_has_causatif
+542. blâmes de l'autorité | r_has_causatif
+543. réprimandes du chef | r_has_causatif
+544. sanctions de la direction | r_has_causatif
+545. punitions du règlement | r_has_causatif
+546. pénalités de la loi | r_has_causatif
+547. amendes de l'infraction | r_has_causatif
+548. condamnations du tribunal | r_has_causatif
+549. sentences du juge | r_has_causatif
+550. verdicts du jury | r_has_causatif
+551. acquittements de l'innocence | r_has_causatif
+552. relaxes du doute | r_has_causatif
+553. libérations de la prison | r_has_causatif
+554. élargissements de la détention | r_has_causatif
+555. sorties de la captivité | r_has_causatif
+556. évasions de l'enfermement | r_has_causatif
+557. fuites de la poursuite | r_has_causatif
+558. échappées de la surveillance | r_has_causatif
+559. esquives du contrôle | r_has_causatif
+560. évitements du danger | r_has_causatif
+561. préventions du risque | r_has_causatif
+562. précautions de la prudence | r_has_causatif
+563. protections de la sécurité | r_has_causatif
+564. défenses de l'attaque | r_has_causatif
+565. résistances de l'agression | r_has_causatif
+566. ripostes de l'offense | r_has_causatif
+567. vengeances de l'affront | r_has_causatif
+568. représailles de l'injure | r_has_causatif
+569. rétorsions de l'hostilité | r_has_causatif
+570. réactions de l'provocation | r_has_causatif
+571. réponses de la question | r_has_causatif
+572. solutions du problème | r_has_causatif
+573. résolutions de la difficulté | r_has_causatif
+574. dénoûments de l'intrigue | r_has_causatif
+575. conclusions de l'enquête | r_has_causatif
+576. fins de l'histoire | r_has_causatif
+577. termes de la période | r_has_causatif
+578. échéances du délai | r_has_causatif
+579. expiration du contrat | r_has_causatif
+580. cessations de l'activité | r_has_causatif
+581. arrêts de la production | r_has_causatif
+582. suspensions du travail | r_has_causatif
+583. interruptions de la tâche | r_has_causatif
+584. pauses de l'effort | r_has_causatif
+585. repos de la fatigue | r_has_causatif
+586. détentes de la tension | r_has_causatif
+587. relaxations du stress | r_has_causatif
+588. décompressions de la pression | r_has_causatif
+589. soulagements de la douleur | r_has_causatif
+590. apaisements de l'inquiétude | r_has_causatif
+591. calmements de l'agitation | r_has_causatif
+592. pacifications de la guerre | r_has_causatif
+593. réconciliations de la dispute | r_has_causatif
+594. pardons de l'offense | r_has_causatif
+595. excuses de l'erreur | r_has_causatif
+596. regrets de la faute | r_has_causatif
+597. repentirs de la faute | r_has_causatif
+598. remords du crime | r_has_causatif
+599. contritions du péché | r_has_causatif
+600. pénitences de la confession | r_has_causatif
+601. découvertes de la recherche | r_has_causatif
+602. inventions de la science | r_has_causatif
+603. innovations de la technologie | r_has_causatif
+604. créations de l'ingénierie | r_has_causatif
+605. développements de l'industrie | r_has_causatif
+606. progressions de la technique | r_has_causatif
+607. avancées de la médecine | r_has_causatif
+608. percées de la physique | r_has_causatif
+609. révélations de l'astronomie | r_has_causatif
+610. observations de l'microscope | r_has_causatif
+611. analyses du laboratoire | r_has_causatif
+612. expériences du chercheur | r_has_causatif
+613. tests de l'ingénieur | r_has_causatif
+614. essais du prototype | r_has_causatif
+615. vérifications de l'hypothèse | r_has_causatif
+616. confirmations de la théorie | r_has_causatif
+617. validations de l'expérience | r_has_causatif
+618. démonstrations de l'épreuve | r_has_causatif
+619. preuves de l'expérimentation | r_has_causatif
+620. évidences de l'observation | r_has_causatif
+621. indices de l'analyse | r_has_causatif
+622. traces de l'enquête | r_has_causatif
+623. vestiges de l'archéologie | r_has_causatif
+624. restes de la fouille | r_has_causatif
+625. débris de l'explosion | r_has_causatif
+626. fragments de la destruction | r_has_causatif
+627. morceaux de la cassure | r_has_causatif
+628. éclats de l'éclatement | r_has_causatif
+629. parcelles de la division | r_has_causatif
+630. particules de la désintégration | r_has_causatif
+631. atomes de la matière | r_has_causatif
+632. molécules de la substance | r_has_causatif
+633. composés de la chimie | r_has_causatif
+634. éléments de la nature | r_has_causatif
+635. corps de la physique | r_has_causatif
+636. matières de l'univers | r_has_causatif
+637. substances de la réalité | r_has_causatif
+638. essences de l'existence | r_has_causatif
+639. natures de l'être | r_has_causatif
+640. caractères de l'individu | r_has_causatif
+641. traits de la personnalité | r_has_causatif
+642. aspects de l'apparence | r_has_causatif
+643. facettes de la réalité | r_has_causatif
+644. faces de la vérité | r_has_causatif
+645. côtés de la question | r_has_causatif
+646. angles de l'approche | r_has_causatif
+647. perspectives de l'analyse | r_has_causatif
+648. points de vue de l'observateur | r_has_causatif
+649. opinions de l'expert | r_has_causatif
+650. jugements du critique | r_has_causatif
+651. appréciations de l'esthète | r_has_causatif
+652. évaluations de l'évaluateur | r_has_causatif
+653. estimations de l'expert | r_has_causatif
+654. calculs du mathématicien | r_has_causatif
+655. comptes de l'comptable | r_has_causatif
+656. bilans de la gestion | r_has_causatif
+657. résultats de l'opération | r_has_causatif
+658. produits de l'multiplication | r_has_causatif
+659. sommes de l'addition | r_has_causatif
+660. différences de la soustraction | r_has_causatif
+661. quotients de la division | r_has_causatif
+662. restes de la division | r_has_causatif
+663. résidus de l'opération | r_has_causatif
+664. déchets de la production | r_has_causatif
+665. rebuts de la fabrication | r_has_causatif
+666. chutes de la découpe | r_has_causatif
+667. rognures de la taille | r_has_causatif
+668. copeaux du rabotage | r_has_causatif
+669. sciures du sciage | r_has_causatif
+670. poussières du ponçage | r_has_causatif
+671. limailles du limage | r_has_causatif
+672. éclats de la taille | r_has_causatif
+673. bavures de l'usinage | r_has_causatif
+674. traces de l'outil | r_has_causatif
+675. marques de l'instrument | r_has_causatif
+676. empreintes du moule | r_has_causatif
+677. impressions de la presse | r_has_causatif
+678. gravures de la plaque | r_has_causatif
+679. sculptures de l'artiste | r_has_causatif
+680. modelages du sculpteur | r_has_causatif
+681. façonnages de l'artisan | r_has_causatif
+682. ouvrages de l'ouvrier | r_has_causatif
+683. travaux de l'entrepreneur | r_has_causatif
+684. réalisations de l'architecte | r_has_causatif
+685. constructions du maçon | r_has_causatif
+686. bâtiments de l'constructeur | r_has_causatif
+687. édifices de l'époque | r_has_causatif
+688. monuments de l'histoire | r_has_causatif
+689. vestiges du passé | r_has_causatif
+690. ruines de la civilisation | r_has_causatif
+691. débris de l'ancien temps | r_has_causatif
+692. restes de l'antiquité | r_has_causatif
+693. traces de l'histoire | r_has_causatif
+694. témoignages de l'époque | r_has_causatif
+695. signes du temps | r_has_causatif
+696. indices de l'évolution | r_has_causatif
+697. preuves du changement | r_has_causatif
+698. marques de l'transformation | r_has_causatif
+699. stigmates de l'épreuve | r_has_causatif
+700. cicatrices de l'expérience | r_has_causatif
+701. mutations de l'évolution | r_has_causatif
+702. adaptations de l'environnement | r_has_causatif
+703. sélections de la nature | r_has_causatif
+704. survivances de l'espèce | r_has_causatif
+705. résistances de l'organisme | r_has_causatif
+706. immunités de la vaccination | r_has_causatif
+707. anticorps de l'infection | r_has_causatif
+708. défenses du corps | r_has_causatif
+709. réactions de l'organisme | r_has_causatif
+710. réponses du système | r_has_causatif
+711. fonctionnements de l'organe | r_has_causatif
+712. activités du cerveau | r_has_causatif
+713. pensées de l'esprit | r_has_causatif
+714. réflexions de l'intelligence | r_has_causatif
+715. méditations de la conscience | r_has_causatif
+716. concentrations de l'attention | r_has_causatif
+717. focalisations de l'effort | r_has_causatif
+718. tensions de la volonté | r_has_causatif
+719. efforts de la détermination | r_has_causatif
+720. persévérances de la ténacité | r_has_causatif
+721. persistances de l'obstination | r_has_causatif
+722. entêtements de l'orgueil | r_has_causatif
+723. fierté de l'amour-propre | r_has_causatif
+724. dignités de l'honneur | r_has_causatif
+725. noblesses de l'âme | r_has_causatif
+726. grandeurs de l'esprit | r_has_causatif
+727. élévations de la pensée | r_has_causatif
+728. sublimations de l'art | r_has_causatif
+729. idéalisations de l'amour | r_has_causatif
+730. spiritualisations de la foi | r_has_causatif
+731. purifications de l'âme | r_has_causatif
+732. sanctifications de la grâce | r_has_causatif
+733. bénédictions de la Providence | r_has_causatif
+734. grâces de la bonté | r_has_causatif
+735. faveurs de la générosité | r_has_causatif
+736. bienfaits de la charité | r_has_causatif
+737. bonnes actions de l'altruisme | r_has_causatif
+738. services de l'amitié | r_has_causatif
+739. aides de la solidarité | r_has_causatif
+740. secours de la fraternité | r_has_causatif
+741. assistances de l'humanité | r_has_causatif
+742. protections de l'amour | r_has_causatif
+743. soins de l'affection | r_has_causatif
+744. attentions de la tendresse | r_has_causatif
+745. délicatesses de la sensibilité | r_has_causatif
+746. raffinements de la culture | r_has_causatif
+747. sophistications de l'éducation | r_has_causatif
+748. perfectionnements de l'art | r_has_causatif
+749. améliorations de la technique | r_has_causatif
+750. optimisations de la méthode | r_has_causatif
+751. efficacités de l'organisation | r_has_causatif
+752. performances du système | r_has_causatif
+753. rendements de la machine | r_has_causatif
+754. productivités de l'usine | r_has_causatif
+755. productions de l'industrie | r_has_causatif
+756. fabrications de l'atelier | r_has_causatif
+757. confections de l'artisan | r_has_causatif
+758. créations de l'artiste | r_has_causatif
+759. œuvres du créateur | r_has_causatif
+760. chefs-d'œuvre du maître | r_has_causatif
+761. merveilles de l'art | r_has_causatif
+762. beautés de la nature | r_has_causatif
+763. splendeurs du paysage | r_has_causatif
+764. magnificences du spectacle | r_has_causatif
+765. grandiosités du panorama | r_has_causatif
+766. majesté de la montagne | r_has_causatif
+767. sublimités de l'océan | r_has_causatif
+768. immensités de l'espace | r_has_causatif
+769. infinités de l'univers | r_has_causatif
+770. éternités du temps | r_has_causatif
+771. perpétuités de l'existence | r_has_causatif
+772. immortalités de l'âme | r_has_causatif
+773. survivances de l'esprit | r_has_causatif
+774. permanences de l'essence | r_has_causatif
+775. constances de la nature | r_has_causatif
+776. stabilités de l'équilibre | r_has_causatif
+777. équilibres de la balance | r_has_causatif
+778. harmonies de l'ensemble | r_has_causatif
+779. accordements de l'union | r_has_causatif
+780. ententes de l'alliance | r_has_causatif
+781. alliances de l'amour | r_has_causatif
+782. unions du mariage | r_has_causatif
+783. mariages de l'amour | r_has_causatif
+784. amours de la passion | r_has_causatif
+785. passions du cœur | r_has_causatif
+786. émotions de l'âme | r_has_causatif
+787. sentiments de l'esprit | r_has_causatif
+788. sensations du corps | r_has_causatif
+789. perceptions des sens | r_has_causatif
+790. impressions de l'expérience | r_has_causatif
+791. souvenirs de la mémoire | r_has_causatif
+792. réminiscences du passé | r_has_causatif
+793. évocations de l'histoire | r_has_causatif
+794. rappels du temps | r_has_causatif
+795. retours de la nostalgie | r_has_causatif
+796. revivals de la mode | r_has_causatif
+797. renaissances de l'art | r_has_causatif
+798. résurrections de l'espoir | r_has_causatif
+799. réveils de la conscience | r_has_causatif
+800. éveils de l'intelligence | r_has_causatif
+801. compréhensions de l'explication | r_has_causatif
+802. éclaircissements de l'analyse | r_has_causatif
+803. élucidations de l'enquête | r_has_causatif
+804. révélations de l'investigation | r_has_causatif
+805. découvertes de la recherche | r_has_causatif
+806. trouvailles de la fouille | r_has_causatif
+807. inventions de l'imagination | r_has_causatif
+808. créations de la fantaisie | r_has_causatif
+809. innovations de l'originalité | r_has_causatif
+810. nouveautés de la mode | r_has_causatif
+811. changements de l'époque | r_has_causatif
+812. transformations du temps | r_has_causatif
+813. évolutions de l'histoire | r_has_causatif
+814. progressions de la civilisation | r_has_causatif
+815. développements de la culture | r_has_causatif
+816. croissances de la société | r_has_causatif
+817. expansions de l'économie | r_has_causatif
+818. extensions du territoire | r_has_causatif
+819. agrandissements de la ville | r_has_causatif
+820. élargissements de la route | r_has_causatif
+821. prolongements de la ligne | r_has_causatif
+822. continuations du projet | r_has_causatif
+823. poursuites de l'objectif | r_has_causatif
+824. persévérances de l'effort | r_has_causatif
+825. obstinations de la volonté | r_has_causatif
+826. déterminations du caractère | r_has_causatif
+827. résolutions de l'esprit | r_has_causatif
+828. décisions de la raison | r_has_causatif
+829. choix de la réflexion | r_has_causatif
+830. sélections du jugement | r_has_causatif
+831. préférences du goût | r_has_causatif
+832. inclinations de la nature | r_has_causatif
+833. penchants de l'instinct | r_has_causatif
+834. tendances de l'époque | r_has_causatif
+835. orientations de la politique | r_has_causatif
+836. directions du gouvernement | r_has_causatif
+837. conduites de l'administration | r_has_causatif
+838. gestions de l'entreprise | r_has_causatif
+839. managements de l'équipe | r_has_causatif
+840. leaderships du chef | r_has_causatif
+841. commandements de l'autorité | r_has_causatif
+842. dominations du pouvoir | r_has_causatif
+843. contrôles de la force | r_has_causatif
+844. maîtrises de la technique | r_has_causatif
+845. expertises de l'expérience | r_has_causatif
+846. compétences de la formation | r_has_causatif
+847. qualifications de l'étude | r_has_causatif
+848. diplômes de l'université | r_has_causatif
+849. certificats de l'école | r_has_causatif
+850. brevets de l'invention | r_has_causatif
+851. licences de l'autorisation | r_has_causatif
+852. permis de la loi | r_has_causatif
+853. autorisations du règlement | r_has_causatif
+854. accords de la négociation | r_has_causatif
+855. contrats de l'engagement | r_has_causatif
+856. conventions de l'alliance | r_has_causatif
+857. traités de la diplomatie | r_has_causatif
+858. pactes de l'union | r_has_causatif
+859. alliances de l'intérêt | r_has_causatif
+860. associations de l'avantage | r_has_causatif
+861. partenariats de la coopération | r_has_causatif
+862. collaborations du travail | r_has_causatif
+863. participations de l'effort | r_has_causatif
+864. contributions de l'aide | r_has_causatif
+865. apports de la richesse | r_has_causatif
+866. investissements de l'argent | r_has_causatif
+867. placements du capital | r_has_causatif
+868. épargnes de l'économie | r_has_causatif
+869. réserves de la prudence | r_has_causatif
+870. provisions de la précaution | r_has_causatif
+871. stocks de la prévision | r_has_causatif
+872. accumulations du temps | r_has_causatif
+873. collections de la passion | r_has_causatif
+874. rassemblements de l'effort | r_has_causatif
+875. regroupements de l'organisation | r_has_causatif
+876. concentrations de la stratégie | r_has_causatif
+877. centralisations du pouvoir | r_has_causatif
+878. unifications de l'empire | r_has_causatif
+879. fédérations des États | r_has_causatif
+880. confédérations des peuples | r_has_causatif
+881. unions des nations | r_has_causatif
+882. alliances des pays | r_has_causatif
+883. coalitions de la guerre | r_has_causatif
+884. ligues de la défense | r_has_causatif
+885. associations de la protection | r_has_causatif
+886. syndicats de la profession | r_has_causatif
+887. corporations du métier | r_has_causatif
+888. guildes de l'artisanat | r_has_causatif
+889. confréries de la tradition | r_has_causatif
+890. ordres de la chevalerie | r_has_causatif
+891. sociétés de l'élite | r_has_causatif
+892. clubs de la bourgeoisie | r_has_causatif
+893. cercles de l'aristocratie | r_has_causatif
+894. salons de la culture | r_has_causatif
+895. académies de la science | r_has_causatif
+896. instituts de la recherche | r_has_causatif
+897. laboratoires de l'expérience | r_has_causatif
+898. observatoires de l'astronomie | r_has_causatif
+899. bibliothèques du savoir | r_has_causatif
+900. musées de l'art | r_has_causatif
+901. expressions de la pensée | r_has_causatif
+902. formulations de l'idée | r_has_causatif
+903. articulations du concept | r_has_causatif
+904. énonciations de la proposition | r_has_causatif
+905. déclarations de l'opinion | r_has_causatif
+906. affirmations de la conviction | r_has_causatif
+907. assertions de la certitude | r_has_causatif
+908. confirmations de la vérité | r_has_causatif
+909. attestations du témoignage | r_has_causatif
+910. témoignages de l'expérience | r_has_causatif
+911. récits de l'aventure | r_has_causatif
+912. narrations de l'histoire | r_has_causatif
+913. descriptions du paysage | r_has_causatif
+914. peintures de la scène | r_has_causatif
+915. portraits du personnage | r_has_causatif
+916. évocations du souvenir | r_has_causatif
+917. rappels de la mémoire | r_has_causatif
+918. réminiscences du passé | r_has_causatif
+919. nostalgie de l'enfance | r_has_causatif
+920. regrets de la jeunesse | r_has_causatif
+921. remords de l'acte | r_has_causatif
+922. repentirs de la faute | r_has_causatif
+923. contritions du péché | r_has_causatif
+924. confessions de l'aveu | r_has_causatif
+925. révélations du secret | r_has_causatif
+926. dévoilements de la vérité | r_has_causatif
+927. découvertes du mystère | r_has_causatif
+928. élucidations de l'énigme | r_has_causatif
+929. résolutions du problème | r_has_causatif
+930. solutions de l'équation | r_has_causatif
+931. réponses de la question | r_has_causatif
+932. explications du phénomène | r_has_causatif
+933. interprétations du signe | r_has_causatif
+934. traductions du texte | r_has_causatif
+935. versions de l'original | r_has_causatif
+936. adaptations de l'œuvre | r_has_causatif
+937. transpositions du roman | r_has_causatif
+938. arrangements de la mélodie | r_has_causatif
+939. orchestrations de la partition | r_has_causatif
+940. harmonisations de la musique | r_has_causatif
+941. compositions du musicien | r_has_causatif
+942. créations de l'artiste | r_has_causatif
+943. inventions du génie | r_has_causatif
+944. innovations de l'esprit | r_has_causatif
+945. originalités de l'auteur | r_has_causatif
+946. nouveautés de l'écrivain | r_has_causatif
+947. modernités du poète | r_has_causatif
+948. contemporanéités de l'époque | r_has_causatif
+949. actualités du moment | r_has_causatif
+950. nouvelles du jour | r_has_causatif
+951. informations de la presse | r_has_causatif
+952. annonces de la radio | r_has_causatif
+953. émissions de la télévision | r_has_causatif
+954. programmes de la chaîne | r_has_causatif
+955. diffusions du réseau | r_has_causatif
+956. transmissions de l'antenne | r_has_causatif
+957. communications du satellite | r_has_causatif
+958. connexions de l'internet | r_has_causatif
+959. liaisons du réseau | r_has_causatif
+960. contacts de la relation | r_has_causatif
+961. rapports de l'enquête | r_has_causatif
+962. bilans de l'analyse | r_has_causatif
+963. synthèses de l'étude | r_has_causatif
+964. résumés du document | r_has_causatif
+965. abrégés du texte | r_has_causatif
+966. condensés de l'ouvrage | r_has_causatif
+967. extraits du livre | r_has_causatif
+968. citations de l'auteur | r_has_causatif
+969. références de la source | r_has_causatif
+970. mentions de l'origine | r_has_causatif
+971. indications de la provenance | r_has_causatif
+972. signalements de la découverte | r_has_causatif
+973. notifications de l'événement | r_has_causatif
+974. avertissements du danger | r_has_causatif
+975. alertes de l'alarme | r_has_causatif
+976. signaux de l'urgence | r_has_causatif
+977. appels au secours | r_has_causatif
+978. cris de détresse | r_has_causatif
+979. plaintes de la douleur | r_has_causatif
+980. gémissements de la souffrance | r_has_causatif
+981. lamentations du malheur | r_has_causatif
+982. déplorations de la perte | r_has_causatif
+983. regrets de l'absence | r_has_causatif
+984. manques de la séparation | r_has_causatif
+985. vides de l'éloignement | r_has_causatif
+986. distances de l'espace | r_has_causatif
+987. éloignements du temps | r_has_causatif
+988. séparations de la guerre | r_has_causatif
+989. divisions du conflit | r_has_causatif
+990. ruptures de la dispute | r_has_causatif
+991. cassures de la relation | r_has_causatif
+992. brisures du lien | r_has_causatif
+993. déchirures de l'amour | r_has_causatif
+994. fractures de l'amitié | r_has_causatif
+995. fêlures de la confiance | r_has_causatif
+996. lézardes de l'alliance | r_has_causatif
+997. crevasses de l'union | r_has_causatif
+998. failles du système | r_has_causatif
+999. défauts de la méthode | r_has_causatif
+1000. imperfections de l'œuvre | r_has_causatif

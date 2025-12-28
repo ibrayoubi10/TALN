@@ -357,7 +357,7 @@
 356. pain de chocolatier
 357. entrée de gastronome
 358. sauce de restaurateur
-359. création d’apprenti
+359. création d'apprenti
 360. mignardise de candidat
 361. plat de pâtissier
 362. gâteau de chef
@@ -367,7 +367,7 @@
 366. pain de chocolatier
 367. entrée de gastronome
 368. sauce de restaurateur
-369. création d’apprenti
+369. création d'apprenti
 370. mignardise de candidat
 371. plat de pâtissier
 372. gâteau de chef
@@ -377,7 +377,7 @@
 376. pain de chocolatier
 377. entrée de gastronome
 378. sauce de restaurateur
-379. création d’apprenti
+379. création d'apprenti
 380. mignardise de candidat
 381. plat de pâtissier
 382. gâteau de chef
@@ -387,7 +387,7 @@
 386. pain de chocolatier
 387. entrée de gastronome
 388. sauce de restaurateur
-389. création d’apprenti
+389. création d'apprenti
 390. mignardise de candidat
 391. plat de pâtissier
 392. gâteau de chef
@@ -397,7 +397,7 @@
 396. pain de chocolatier
 397. entrée de gastronome
 398. sauce de restaurateur
-399. création d’apprenti
+399. création d'apprenti
 400. mignardise de candidat
 401. robe de Dior
 402. vêtement de Chanel
@@ -799,53 +799,53 @@
 798. tour de Calatrava
 799. bâtiment de Lacaton
 800. galerie de Vassal
-801. vase d’artisan
+801. vase d'artisan
 802. meuble de ébéniste
-803. statue d’orfèvre
+803. statue d'orfèvre
 804. bijou de céramiste
 805. tapisserie de créateur
 806. horloge de sculpteur
-807. instrument d’artiste
+807. instrument d'artiste
 808. céramique de bijoutier
 809. vitrail de forgeron
 810. verre de verrier
-811. vase d’artisan
+811. vase d'artisan
 812. meuble de ébéniste
-813. statue d’orfèvre
+813. statue d'orfèvre
 814. bijou de céramiste
 815. tapisserie de créateur
 816. horloge de sculpteur
-817. instrument d’artiste
+817. instrument d'artiste
 818. céramique de bijoutier
 819. vitrail de forgeron
 820. verre de verrier
-821. vase d’artisan
+821. vase d'artisan
 822. meuble de ébéniste
-823. statue d’orfèvre
+823. statue d'orfèvre
 824. bijou de céramiste
 825. tapisserie de créateur
 826. horloge de sculpteur
-827. instrument d’artiste
+827. instrument d'artiste
 828. céramique de bijoutier
 829. vitrail de forgeron
 830. verre de verrier
-831. vase d’artisan
+831. vase d'artisan
 832. meuble de ébéniste
-833. statue d’orfèvre
+833. statue d'orfèvre
 834. bijou de céramiste
 835. tapisserie de créateur
 836. horloge de sculpteur
-837. instrument d’artiste
+837. instrument d'artiste
 838. céramique de bijoutier
 839. vitrail de forgeron
 840. verre de verrier
-841. vase d’artisan
+841. vase d'artisan
 842. meuble de ébéniste
-843. statue d’orfèvre
+843. statue d'orfèvre
 844. bijou de céramiste
 845. tapisserie de créateur
 846. horloge de sculpteur
-847. instrument d’artiste
+847. instrument d'artiste
 848. céramique de bijoutier
 849. vitrail de forgeron
 850. verre de verrier
@@ -954,9 +954,9 @@
 953. revue de journaliste
 954. journal de rédacteur
 955. article de rédactrice
-956. numéro d’illustrateur
-957. édition d’imprimeur
-958. publication d’auteur
+956. numéro d'illustrateur
+957. édition d'imprimeur
+958. publication d'auteur
 959. bande dessinée de poète
 960. manuscrit de romancière
 961. livre de éditeur
@@ -964,9 +964,9 @@
 963. revue de journaliste
 964. journal de rédacteur
 965. article de rédactrice
-966. numéro d’illustrateur
-967. édition d’imprimeur
-968. publication d’auteur
+966. numéro d'illustrateur
+967. édition d'imprimeur
+968. publication d'auteur
 969. bande dessinée de poète
 970. manuscrit de romancière
 971. livre de éditeur
@@ -974,9 +974,9 @@
 973. revue de journaliste
 974. journal de rédacteur
 975. article de rédactrice
-976. numéro d’illustrateur
-977. édition d’imprimeur
-978. publication d’auteur
+976. numéro d'illustrateur
+977. édition d'imprimeur
+978. publication d'auteur
 979. bande dessinée de poète
 980. manuscrit de romancière
 981. livre de éditeur
@@ -984,9 +984,9 @@
 983. revue de journaliste
 984. journal de rédacteur
 985. article de rédactrice
-986. numéro d’illustrateur
-987. édition d’imprimeur
-988. publication d’auteur
+986. numéro d'illustrateur
+987. édition d'imprimeur
+988. publication d'auteur
 989. bande dessinée de poète
 990. manuscrit de romancière
 991. livre de éditeur
@@ -994,8 +994,8 @@
 993. revue de journaliste
 994. journal de rédacteur
 995. article de rédactrice
-996. numéro d’illustrateur
-997. édition d’imprimeur
-998. publication d’auteur
+996. numéro d'illustrateur
+997. édition d'imprimeur
+998. publication d'auteur
 999. bande dessinée de poète
 1000. manuscrit de romancière

@@ -1,0 +1,1284 @@
+================================================================================
+RAPPORT COMPLET DES CONSTRUCTIONS AVEC 'DE'
+================================================================================
+
+📄 FICHIER: 1. Conséquence (Co)_JDM.txt (JDM)
+   Total lignes: 1000
+   Avec 0 'de': 1 (0.1%)
+   Avec 1 'de': 994 (99.4%)
+   Avec 2+ 'de': 5 (0.5%)
+
+   EXEMPLES AVEC 2+ 'DE':
+   - Ligne 5: 5. effondrements du tremblement de terre | r_has_causatif
+     → 2 'de': du, de
+     → Phrase: 5. effondrements du tremblement de terre
+
+   - Ligne 108: 108. maux de tête du stress | r_has_causatif
+     → 2 'de': de, du
+     → Phrase: 108. maux de tête du stress
+
+   - Ligne 146: 146. nettoyages de la femme de ménage | r_has_causatif
+     → 2 'de': de, de
+     → Phrase: 146. nettoyages de la femme de ménage
+
+   - Ligne 648: 648. points de vue de l'observateur | r_has_causatif
+     → 2 'de': de, de
+     → Phrase: 648. points de vue de l'observateur
+
+   - Ligne 760: 760. chefs-d'œuvre du maître | r_has_causatif
+     → 2 'de': d', du
+     → Phrase: 760. chefs-d'œuvre du maître
+
+
+--------------------------------------------------------------------------------
+
+📄 FICHIER: 10. Patient (P)_JDM.txt (JDM)
+   Total lignes: 1000
+   Avec 0 'de': 0 (0.0%)
+   Avec 1 'de': 985 (98.5%)
+   Avec 2+ 'de': 15 (1.5%)
+
+   EXEMPLES AVEC 2+ 'DE':
+   - Ligne 104: 104. assaisonnement de pomme de terre | r_processus_patient
+     → 2 'de': de, de
+     → Phrase: 104. assaisonnement de pomme de terre
+
+   - Ligne 114: 114. assaisonnement de pomme de terre | r_processus_patient
+     → 2 'de': de, de
+     → Phrase: 114. assaisonnement de pomme de terre
+
+   - Ligne 124: 124. assaisonnement de pomme de terre | r_processus_patient
+     → 2 'de': de, de
+     → Phrase: 124. assaisonnement de pomme de terre
+
+   - Ligne 134: 134. assaisonnement de pomme de terre | r_processus_patient
+     → 2 'de': de, de
+     → Phrase: 134. assaisonnement de pomme de terre
+
+   - Ligne 144: 144. assaisonnement de pomme de terre | r_processus_patient
+     → 2 'de': de, de
+     → Phrase: 144. assaisonnement de pomme de terre
+
+   - Ligne 360: 360. mise à jour de base de données | r_processus_patient
+     → 2 'de': de, de
+     → Phrase: 360. mise à jour de base de données
+
+   - Ligne 370: 370. mise à jour de base de données | r_processus_patient
+     → 2 'de': de, de
+     → Phrase: 370. mise à jour de base de données
+
+   - Ligne 380: 380. mise à jour de base de données | r_processus_patient
+     → 2 'de': de, de
+     → Phrase: 380. mise à jour de base de données
+
+   - Ligne 390: 390. mise à jour de base de données | r_processus_patient
+     → 2 'de': de, de
+     → Phrase: 390. mise à jour de base de données
+
+   - Ligne 400: 400. mise à jour de base de données | r_processus_patient
+     → 2 'de': de, de
+     → Phrase: 400. mise à jour de base de données
+
+   - Ligne 760: 760. analyse de base de données | r_processus_patient
+     → 2 'de': de, de
+     → Phrase: 760. analyse de base de données
+
+   - Ligne 770: 770. analyse de base de données | r_processus_patient
+     → 2 'de': de, de
+     → Phrase: 770. analyse de base de données
+
+   - Ligne 780: 780. analyse de base de données | r_processus_patient
+     → 2 'de': de, de
+     → Phrase: 780. analyse de base de données
+
+   - Ligne 790: 790. analyse de base de données | r_processus_patient
+     → 2 'de': de, de
+     → Phrase: 790. analyse de base de données
+
+   - Ligne 800: 800. analyse de base de données | r_processus_patient
+     → 2 'de': de, de
+     → Phrase: 800. analyse de base de données
+
+
+--------------------------------------------------------------------------------
+
+📄 FICHIER: 11. Instrument (I)_JDM.txt (JDM)
+   Total lignes: 1000
+   Avec 0 'de': 0 (0.0%)
+   Avec 1 'de': 995 (99.5%)
+   Avec 2+ 'de': 5 (0.5%)
+
+   EXEMPLES AVEC 2+ 'DE':
+   - Ligne 958: 958. table de mixage de podcast | r_processus>instr-1
+     → 2 'de': de, de
+     → Phrase: 958. table de mixage de podcast
+
+   - Ligne 968: 968. table de mixage de podcast | r_processus>instr-1
+     → 2 'de': de, de
+     → Phrase: 968. table de mixage de podcast
+
+   - Ligne 978: 978. table de mixage de podcast | r_processus>instr-1
+     → 2 'de': de, de
+     → Phrase: 978. table de mixage de podcast
+
+   - Ligne 988: 988. table de mixage de podcast | r_processus>instr-1
+     → 2 'de': de, de
+     → Phrase: 988. table de mixage de podcast
+
+   - Ligne 998: 998. table de mixage de podcast | r_processus>instr-1
+     → 2 'de': de, de
+     → Phrase: 998. table de mixage de podcast
+
+
+--------------------------------------------------------------------------------
+
+📄 FICHIER: 12. Possession (Po)_JDM.txt (JDM)
+   Total lignes: 1000
+   Avec 0 'de': 0 (0.0%)
+   Avec 1 'de': 970 (97.0%)
+   Avec 2+ 'de': 30 (3.0%)
+
+   EXEMPLES AVEC 2+ 'DE':
+   - Ligne 253: 253. violon de chef d'orchestre | r_own-1
+     → 2 'de': de, d'
+     → Phrase: 253. violon de chef d'orchestre
+
+   - Ligne 260: 260. tambour de chef de fanfare | r_own-1
+     → 2 'de': de, de
+     → Phrase: 260. tambour de chef de fanfare
+
+   - Ligne 263: 263. violon de chef d'orchestre | r_own-1
+     → 2 'de': de, d'
+     → Phrase: 263. violon de chef d'orchestre
+
+   - Ligne 270: 270. tambour de chef de fanfare | r_own-1
+     → 2 'de': de, de
+     → Phrase: 270. tambour de chef de fanfare
+
+   - Ligne 273: 273. violon de chef d'orchestre | r_own-1
+     → 2 'de': de, d'
+     → Phrase: 273. violon de chef d'orchestre
+
+   - Ligne 280: 280. tambour de chef de fanfare | r_own-1
+     → 2 'de': de, de
+     → Phrase: 280. tambour de chef de fanfare
+
+   - Ligne 283: 283. violon de chef d'orchestre | r_own-1
+     → 2 'de': de, d'
+     → Phrase: 283. violon de chef d'orchestre
+
+   - Ligne 290: 290. tambour de chef de fanfare | r_own-1
+     → 2 'de': de, de
+     → Phrase: 290. tambour de chef de fanfare
+
+   - Ligne 293: 293. violon de chef d'orchestre | r_own-1
+     → 2 'de': de, d'
+     → Phrase: 293. violon de chef d'orchestre
+
+   - Ligne 300: 300. tambour de chef de fanfare | r_own-1
+     → 2 'de': de, de
+     → Phrase: 300. tambour de chef de fanfare
+
+   - Ligne 407: 407. chien de garde de éleveur | r_own-1
+     → 2 'de': de, de
+     → Phrase: 407. chien de garde de éleveur
+
+   - Ligne 417: 417. chien de garde de éleveur | r_own-1
+     → 2 'de': de, de
+     → Phrase: 417. chien de garde de éleveur
+
+   - Ligne 427: 427. chien de garde de éleveur | r_own-1
+     → 2 'de': de, de
+     → Phrase: 427. chien de garde de éleveur
+
+   - Ligne 437: 437. chien de garde de éleveur | r_own-1
+     → 2 'de': de, de
+     → Phrase: 437. chien de garde de éleveur
+
+   - Ligne 447: 447. chien de garde de éleveur | r_own-1
+     → 2 'de': de, de
+     → Phrase: 447. chien de garde de éleveur
+
+   - Ligne 504: 504. boucle d'oreille de roi | r_own-1
+     → 2 'de': d', de
+     → Phrase: 504. boucle d'oreille de roi
+
+   - Ligne 514: 514. boucle d'oreille de roi | r_own-1
+     → 2 'de': d', de
+     → Phrase: 514. boucle d'oreille de roi
+
+   - Ligne 524: 524. boucle d'oreille de roi | r_own-1
+     → 2 'de': d', de
+     → Phrase: 524. boucle d'oreille de roi
+
+   - Ligne 534: 534. boucle d'oreille de roi | r_own-1
+     → 2 'de': d', de
+     → Phrase: 534. boucle d'oreille de roi
+
+   - Ligne 544: 544. boucle d'oreille de roi | r_own-1
+     → 2 'de': d', de
+     → Phrase: 544. boucle d'oreille de roi
+
+   - Ligne 660: 660. livre de prières de prophète | r_own-1
+     → 2 'de': de, de
+     → Phrase: 660. livre de prières de prophète
+
+   - Ligne 670: 670. livre de prières de prophète | r_own-1
+     → 2 'de': de, de
+     → Phrase: 670. livre de prières de prophète
+
+   - Ligne 680: 680. livre de prières de prophète | r_own-1
+     → 2 'de': de, de
+     → Phrase: 680. livre de prières de prophète
+
+   - Ligne 690: 690. livre de prières de prophète | r_own-1
+     → 2 'de': de, de
+     → Phrase: 690. livre de prières de prophète
+
+   - Ligne 700: 700. livre de prières de prophète | r_own-1
+     → 2 'de': de, de
+     → Phrase: 700. livre de prières de prophète
+
+   - Ligne 852: 852. piano de chef d'orchestre | r_own-1
+     → 2 'de': de, d'
+     → Phrase: 852. piano de chef d'orchestre
+
+   - Ligne 862: 862. piano de chef d'orchestre | r_own-1
+     → 2 'de': de, d'
+     → Phrase: 862. piano de chef d'orchestre
+
+   - Ligne 872: 872. piano de chef d'orchestre | r_own-1
+     → 2 'de': de, d'
+     → Phrase: 872. piano de chef d'orchestre
+
+   - Ligne 882: 882. piano de chef d'orchestre | r_own-1
+     → 2 'de': de, d'
+     → Phrase: 882. piano de chef d'orchestre
+
+   - Ligne 892: 892. piano de chef d'orchestre | r_own-1
+     → 2 'de': de, d'
+     → Phrase: 892. piano de chef d'orchestre
+
+
+--------------------------------------------------------------------------------
+
+📄 FICHIER: 13. Quantification (Q)_JDM.txt (JDM)
+   Total lignes: 1000
+   Avec 0 'de': 0 (0.0%)
+   Avec 1 'de': 1000 (100.0%)
+   Avec 2+ 'de': 0 (0.0%)
+
+--------------------------------------------------------------------------------
+
+📄 FICHIER: 14. Lien social (LS)_JDM.txt (JDM)
+   Total lignes: 1000
+   Avec 0 'de': 0 (0.0%)
+   Avec 1 'de': 990 (99.0%)
+   Avec 2+ 'de': 10 (1.0%)
+
+   EXEMPLES AVEC 2+ 'DE':
+   - Ligne 703: 703. directeur de thèse de étudiant | r_social_tie
+     → 2 'de': de, de
+     → Phrase: 703. directeur de thèse de étudiant
+
+   - Ligne 704: 704. directrice de thèse de étudiante | r_social_tie
+     → 2 'de': de, de
+     → Phrase: 704. directrice de thèse de étudiante
+
+   - Ligne 713: 713. directeur de thèse de étudiant | r_social_tie
+     → 2 'de': de, de
+     → Phrase: 713. directeur de thèse de étudiant
+
+   - Ligne 714: 714. directrice de thèse de étudiante | r_social_tie
+     → 2 'de': de, de
+     → Phrase: 714. directrice de thèse de étudiante
+
+   - Ligne 723: 723. directeur de thèse de étudiant | r_social_tie
+     → 2 'de': de, de
+     → Phrase: 723. directeur de thèse de étudiant
+
+   - Ligne 724: 724. directrice de thèse de étudiante | r_social_tie
+     → 2 'de': de, de
+     → Phrase: 724. directrice de thèse de étudiante
+
+   - Ligne 733: 733. directeur de thèse de étudiant | r_social_tie
+     → 2 'de': de, de
+     → Phrase: 733. directeur de thèse de étudiant
+
+   - Ligne 734: 734. directrice de thèse de étudiante | r_social_tie
+     → 2 'de': de, de
+     → Phrase: 734. directrice de thèse de étudiante
+
+   - Ligne 743: 743. directeur de thèse de étudiant | r_social_tie
+     → 2 'de': de, de
+     → Phrase: 743. directeur de thèse de étudiant
+
+   - Ligne 744: 744. directrice de thèse de étudiante | r_social_tie
+     → 2 'de': de, de
+     → Phrase: 744. directrice de thèse de étudiante
+
+
+--------------------------------------------------------------------------------
+
+📄 FICHIER: 15. Auteur-Creator (AC)_JDM.txt (JDM)
+   Total lignes: 1000
+   Avec 0 'de': 0 (0.0%)
+   Avec 1 'de': 995 (99.5%)
+   Avec 2+ 'de': 5 (0.5%)
+
+   EXEMPLES AVEC 2+ 'DE':
+   - Ligne 4: 4. dessin de Léonard de Vinci | r_product_of
+     → 2 'de': de, de
+     → Phrase: 4. dessin de Léonard de Vinci
+
+   - Ligne 14: 14. dessin de Léonard de Vinci | r_product_of
+     → 2 'de': de, de
+     → Phrase: 14. dessin de Léonard de Vinci
+
+   - Ligne 24: 24. dessin de Léonard de Vinci | r_product_of
+     → 2 'de': de, de
+     → Phrase: 24. dessin de Léonard de Vinci
+
+   - Ligne 34: 34. dessin de Léonard de Vinci | r_product_of
+     → 2 'de': de, de
+     → Phrase: 34. dessin de Léonard de Vinci
+
+   - Ligne 44: 44. dessin de Léonard de Vinci | r_product_of
+     → 2 'de': de, de
+     → Phrase: 44. dessin de Léonard de Vinci
+
+
+--------------------------------------------------------------------------------
+
+📄 FICHIER: 2.Caractérisation (Ca)_JDM.txt (JDM)
+   Total lignes: 1000
+   Avec 0 'de': 1 (0.1%)
+   Avec 1 'de': 998 (99.8%)
+   Avec 2+ 'de': 1 (0.1%)
+
+   EXEMPLES AVEC 2+ 'DE':
+   - Ligne 295: 295. perfection du chef-d'œuvre | r_has_property-1
+     → 2 'de': du, d'
+     → Phrase: 295. perfection du chef-d'œuvre
+
+
+--------------------------------------------------------------------------------
+
+📄 FICHIER: 3. Matièrecomposition (M)_JDM.txt (JDM)
+   Total lignes: 1000
+   Avec 0 'de': 24 (2.4%)
+   Avec 1 'de': 953 (95.3%)
+   Avec 2+ 'de': 23 (2.3%)
+
+   EXEMPLES AVEC 2+ 'DE':
+   - Ligne 137: 137. joint d'étanchéité de silicone | r_objet>matière
+     → 2 'de': d', de
+     → Phrase: 137. joint d'étanchéité de silicone
+
+   - Ligne 244: 244. sac de couchage de duvet | r_objet>matière
+     → 2 'de': de, de
+     → Phrase: 244. sac de couchage de duvet
+
+   - Ligne 402: 402. taie d'oreiller de soie | r_objet>matière
+     → 2 'de': d', de
+     → Phrase: 402. taie d'oreiller de soie
+
+   - Ligne 409: 409. set de table de lin | r_objet>matière
+     → 2 'de': de, de
+     → Phrase: 409. set de table de lin
+
+   - Ligne 412: 412. gant de toilette d'éponge | r_objet>matière
+     → 2 'de': de, d'
+     → Phrase: 412. gant de toilette d'éponge
+
+   - Ligne 414: 414. serviette de bain d'éponge | r_objet>matière
+     → 2 'de': de, d'
+     → Phrase: 414. serviette de bain d'éponge
+
+   - Ligne 415: 415. tapis de bain de coton | r_objet>matière
+     → 2 'de': de, de
+     → Phrase: 415. tapis de bain de coton
+
+   - Ligne 416: 416. rideau de douche de plastique | r_objet>matière
+     → 2 'de': de, de
+     → Phrase: 416. rideau de douche de plastique
+
+   - Ligne 469: 469. fond de teint de silicone | r_objet>matière
+     → 2 'de': de, de
+     → Phrase: 469. fond de teint de silicone
+
+   - Ligne 619: 619. set de table de carton | r_objet>matière
+     → 2 'de': de, de
+     → Phrase: 619. set de table de carton
+
+   - Ligne 634: 634. bitte d'amarrage de fer | r_objet>matière
+     → 2 'de': d', de
+     → Phrase: 634. bitte d'amarrage de fer
+
+   - Ligne 637: 637. gilet de sauvetage de kapok | r_objet>matière
+     → 2 'de': de, de
+     → Phrase: 637. gilet de sauvetage de kapok
+
+   - Ligne 645: 645. train d'atterrissage d'acier | r_objet>matière
+     → 2 'de': d', d'
+     → Phrase: 645. train d'atterrissage d'acier
+
+   - Ligne 728: 728. chasse d'eau de plastique | r_objet>matière
+     → 2 'de': d', de
+     → Phrase: 728. chasse d'eau de plastique
+
+   - Ligne 787: 787. jeu d'échecs de bois | r_objet>matière
+     → 2 'de': d', de
+     → Phrase: 787. jeu d'échecs de bois
+
+   - Ligne 802: 802. fond de teint de silicone | r_objet>matière
+     → 2 'de': de, de
+     → Phrase: 802. fond de teint de silicone
+
+   - Ligne 809: 809. eau de toilette d'alcool | r_objet>matière
+     → 2 'de': de, d'
+     → Phrase: 809. eau de toilette d'alcool
+
+   - Ligne 879: 879. bas de ligne de fluorocarbone | r_objet>matière
+     → 2 'de': de, de
+     → Phrase: 879. bas de ligne de fluorocarbone
+
+   - Ligne 882: 882. tapis de sol de mousse | r_objet>matière
+     → 2 'de': de, de
+     → Phrase: 882. tapis de sol de mousse
+
+   - Ligne 883: 883. sac de couchage de duvet | r_objet>matière
+     → 2 'de': de, de
+     → Phrase: 883. sac de couchage de duvet
+
+   - Ligne 887: 887. lampe de poche d'aluminium | r_objet>matière
+     → 2 'de': de, d'
+     → Phrase: 887. lampe de poche d'aluminium
+
+   - Ligne 927: 927. boîte de Petri de verre | r_objet>matière
+     → 2 'de': de, de
+     → Phrase: 927. boîte de Petri de verre
+
+   - Ligne 961: 961. boîte de conserve d'acier | r_objet>matière
+     → 2 'de': de, d'
+     → Phrase: 961. boîte de conserve d'acier
+
+
+--------------------------------------------------------------------------------
+
+📄 FICHIER: 4. Origine (O)_JDM.txt (JDM)
+   Total lignes: 1000
+   Avec 0 'de': 0 (0.0%)
+   Avec 1 'de': 922 (92.2%)
+   Avec 2+ 'de': 78 (7.8%)
+
+   EXEMPLES AVEC 2+ 'DE':
+   - Ligne 95: 95. mohair d'Afrique du Sud | r_lieu>origine
+     → 2 'de': d', du
+     → Phrase: 95. mohair d'Afrique du Sud
+
+   - Ligne 155: 155. ananas de Côte d'Ivoire | r_lieu>origine
+     → 2 'de': de, d'
+     → Phrase: 155. ananas de Côte d'Ivoire
+
+   - Ligne 170: 170. huile d'olive de Provence | r_lieu>origine
+     → 2 'de': d', de
+     → Phrase: 170. huile d'olive de Provence
+
+   - Ligne 171: 171. huile d'olive de Toscane | r_lieu>origine
+     → 2 'de': d', de
+     → Phrase: 171. huile d'olive de Toscane
+
+   - Ligne 172: 172. huile d'olive de Grèce | r_lieu>origine
+     → 2 'de': d', de
+     → Phrase: 172. huile d'olive de Grèce
+
+   - Ligne 173: 173. huile d'olive d'Espagne | r_lieu>origine
+     → 2 'de': d', d'
+     → Phrase: 173. huile d'olive d'Espagne
+
+   - Ligne 174: 174. huile d'argan du Maroc | r_lieu>origine
+     → 2 'de': d', du
+     → Phrase: 174. huile d'argan du Maroc
+
+   - Ligne 175: 175. huile de sésame de Chine | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 175. huile de sésame de Chine
+
+   - Ligne 191: 191. or d'Afrique du Sud | r_lieu>origine
+     → 2 'de': d', du
+     → Phrase: 191. or d'Afrique du Sud
+
+   - Ligne 195: 195. diamant d'Afrique du Sud | r_lieu>origine
+     → 2 'de': d', du
+     → Phrase: 195. diamant d'Afrique du Sud
+
+   - Ligne 367: 367. eau de Cologne de Cologne | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 367. eau de Cologne de Cologne
+
+   - Ligne 414: 414. protea d'Afrique du Sud | r_lieu>origine
+     → 2 'de': d', du
+     → Phrase: 414. protea d'Afrique du Sud
+
+   - Ligne 415: 415. strelitzia d'Afrique du Sud | r_lieu>origine
+     → 2 'de': d', du
+     → Phrase: 415. strelitzia d'Afrique du Sud
+
+   - Ligne 417: 417. gerbera d'Afrique du Sud | r_lieu>origine
+     → 2 'de': d', du
+     → Phrase: 417. gerbera d'Afrique du Sud
+
+   - Ligne 418: 418. freesia d'Afrique du Sud | r_lieu>origine
+     → 2 'de': d', du
+     → Phrase: 418. freesia d'Afrique du Sud
+
+   - Ligne 458: 458. cristal de roche du Brésil | r_lieu>origine
+     → 2 'de': de, du
+     → Phrase: 458. cristal de roche du Brésil
+
+   - Ligne 462: 462. papier de riz de Chine | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 462. papier de riz de Chine
+
+   - Ligne 576: 576. côtes du rhône de Provence | r_lieu>origine
+     → 2 'de': du, de
+     → Phrase: 576. côtes du rhône de Provence
+
+   - Ligne 577: 577. châteauneuf-du-pape de Provence | r_lieu>origine
+     → 2 'de': du, de
+     → Phrase: 577. châteauneuf-du-pape de Provence
+
+   - Ligne 627: 627. fève de cacao du Ghana | r_lieu>origine
+     → 2 'de': de, du
+     → Phrase: 627. fève de cacao du Ghana
+
+   - Ligne 628: 628. fève de cacao de Côte d'Ivoire | r_lieu>origine
+     → 3 'de': de, de, d'
+     → Phrase: 628. fève de cacao de Côte d'Ivoire
+
+   - Ligne 629: 629. beurre de cacao du Brésil | r_lieu>origine
+     → 2 'de': de, du
+     → Phrase: 629. beurre de cacao du Brésil
+
+   - Ligne 630: 630. poudre de cacao de Hollande | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 630. poudre de cacao de Hollande
+
+   - Ligne 653: 653. eau de rose de Bulgarie | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 653. eau de rose de Bulgarie
+
+   - Ligne 654: 654. huile d'argan du Maroc | r_lieu>origine
+     → 2 'de': d', du
+     → Phrase: 654. huile d'argan du Maroc
+
+   - Ligne 655: 655. beurre de karité d'Afrique | r_lieu>origine
+     → 2 'de': de, d'
+     → Phrase: 655. beurre de karité d'Afrique
+
+   - Ligne 661: 661. miel d'acacia de France | r_lieu>origine
+     → 2 'de': d', de
+     → Phrase: 661. miel d'acacia de France
+
+   - Ligne 662: 662. miel de châtaignier de France | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 662. miel de châtaignier de France
+
+   - Ligne 663: 663. miel de lavande de Provence | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 663. miel de lavande de Provence
+
+   - Ligne 664: 664. miel de tilleul de France | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 664. miel de tilleul de France
+
+   - Ligne 665: 665. miel de sapin des Vosges | r_lieu>origine
+     → 2 'de': de, des
+     → Phrase: 665. miel de sapin des Vosges
+
+   - Ligne 666: 666. miel de bruyère d'Écosse | r_lieu>origine
+     → 2 'de': de, d'
+     → Phrase: 666. miel de bruyère d'Écosse
+
+   - Ligne 667: 667. miel de manuka de Nouvelle-Zélande | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 667. miel de manuka de Nouvelle-Zélande
+
+   - Ligne 669: 669. cire d'abeille de France | r_lieu>origine
+     → 2 'de': d', de
+     → Phrase: 669. cire d'abeille de France
+
+   - Ligne 670: 670. lait d'ânesse de France | r_lieu>origine
+     → 2 'de': d', de
+     → Phrase: 670. lait d'ânesse de France
+
+   - Ligne 683: 683. fruit de l'arbre à pain de Polynésie | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 683. fruit de l'arbre à pain de Polynésie
+
+   - Ligne 689: 689. fruit de la passion du Brésil | r_lieu>origine
+     → 2 'de': de, du
+     → Phrase: 689. fruit de la passion du Brésil
+
+   - Ligne 761: 761. eau-de-vie de prune de Souillac | r_lieu>origine
+     → 3 'de': de, de, de
+     → Phrase: 761. eau-de-vie de prune de Souillac
+
+   - Ligne 784: 784. sucre d'orge des Vosges | r_lieu>origine
+     → 2 'de': d', des
+     → Phrase: 784. sucre d'orge des Vosges
+
+   - Ligne 812: 812. djembé d'Afrique de l'Ouest | r_lieu>origine
+     → 2 'de': d', de
+     → Phrase: 812. djembé d'Afrique de l'Ouest
+
+   - Ligne 907: 907. vesse-de-loup de France | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 907. vesse-de-loup de France
+
+   - Ligne 911: 911. miel d'acacia de France | r_lieu>origine
+     → 2 'de': d', de
+     → Phrase: 911. miel d'acacia de France
+
+   - Ligne 912: 912. miel de châtaignier d'Ardèche | r_lieu>origine
+     → 2 'de': de, d'
+     → Phrase: 912. miel de châtaignier d'Ardèche
+
+   - Ligne 913: 913. miel de lavande de Provence | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 913. miel de lavande de Provence
+
+   - Ligne 914: 914. miel de romarin de Provence | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 914. miel de romarin de Provence
+
+   - Ligne 915: 915. miel de thym de Provence | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 915. miel de thym de Provence
+
+   - Ligne 916: 916. miel de sarrasin de Bretagne | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 916. miel de sarrasin de Bretagne
+
+   - Ligne 917: 917. miel de bruyère de Sologne | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 917. miel de bruyère de Sologne
+
+   - Ligne 918: 918. miel de tilleul de France | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 918. miel de tilleul de France
+
+   - Ligne 919: 919. miel de tournesol de France | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 919. miel de tournesol de France
+
+   - Ligne 920: 920. miel de colza de France | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 920. miel de colza de France
+
+   - Ligne 921: 921. miel de luzerne de France | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 921. miel de luzerne de France
+
+   - Ligne 922: 922. miel de sainfoin de France | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 922. miel de sainfoin de France
+
+   - Ligne 923: 923. miel de ronce de France | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 923. miel de ronce de France
+
+   - Ligne 924: 924. miel de pissenlit de France | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 924. miel de pissenlit de France
+
+   - Ligne 925: 925. miel de lierre de France | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 925. miel de lierre de France
+
+   - Ligne 926: 926. miel de callune d'Écosse | r_lieu>origine
+     → 2 'de': de, d'
+     → Phrase: 926. miel de callune d'Écosse
+
+   - Ligne 927: 927. miel d'eucalyptus d'Australie | r_lieu>origine
+     → 2 'de': d', d'
+     → Phrase: 927. miel d'eucalyptus d'Australie
+
+   - Ligne 928: 928. miel de manuka de Nouvelle-Zélande | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 928. miel de manuka de Nouvelle-Zélande
+
+   - Ligne 929: 929. miel de tupelo d'Amérique | r_lieu>origine
+     → 2 'de': de, d'
+     → Phrase: 929. miel de tupelo d'Amérique
+
+   - Ligne 930: 930. miel de trèfle du Canada | r_lieu>origine
+     → 2 'de': de, du
+     → Phrase: 930. miel de trèfle du Canada
+
+   - Ligne 945: 945. Ty Nant du pays de Galles | r_lieu>origine
+     → 2 'de': du, de
+     → Phrase: 945. Ty Nant du pays de Galles
+
+   - Ligne 947: 947. Berg d'Afrique du Sud | r_lieu>origine
+     → 2 'de': d', du
+     → Phrase: 947. Berg d'Afrique du Sud
+
+   - Ligne 953: 953. sel de l'île de Ré | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 953. sel de l'île de Ré
+
+   - Ligne 955: 955. fleur de sel de Guérande | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 955. fleur de sel de Guérande
+
+   - Ligne 960: 960. sel de Maldon d'Angleterre | r_lieu>origine
+     → 2 'de': de, d'
+     → Phrase: 960. sel de Maldon d'Angleterre
+
+   - Ligne 961: 961. sel de Murray River d'Australie | r_lieu>origine
+     → 2 'de': de, d'
+     → Phrase: 961. sel de Murray River d'Australie
+
+   - Ligne 962: 962. sel d'Atacama du Chili | r_lieu>origine
+     → 2 'de': d', du
+     → Phrase: 962. sel d'Atacama du Chili
+
+   - Ligne 963: 963. sel d'Uyuni de Bolivie | r_lieu>origine
+     → 2 'de': d', de
+     → Phrase: 963. sel d'Uyuni de Bolivie
+
+   - Ligne 964: 964. sel de Kala Namak d'Inde | r_lieu>origine
+     → 2 'de': de, d'
+     → Phrase: 964. sel de Kala Namak d'Inde
+
+   - Ligne 970: 970. sel de céleri d'Amérique | r_lieu>origine
+     → 2 'de': de, d'
+     → Phrase: 970. sel de céleri d'Amérique
+
+   - Ligne 983: 983. poivre de Sichuan de Chine | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 983. poivre de Sichuan de Chine
+
+   - Ligne 986: 986. poivre des dunes d'Australie | r_lieu>origine
+     → 2 'de': des, d'
+     → Phrase: 986. poivre des dunes d'Australie
+
+   - Ligne 987: 987. poivre de Guinée d'Afrique | r_lieu>origine
+     → 2 'de': de, d'
+     → Phrase: 987. poivre de Guinée d'Afrique
+
+   - Ligne 988: 988. poivre de Selim d'Afrique | r_lieu>origine
+     → 2 'de': de, d'
+     → Phrase: 988. poivre de Selim d'Afrique
+
+   - Ligne 991: 991. olives de Kalamata de Grèce | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 991. olives de Kalamata de Grèce
+
+   - Ligne 992: 992. olives de Nyons de France | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 992. olives de Nyons de France
+
+   - Ligne 993: 993. olives de Lucques de France | r_lieu>origine
+     → 2 'de': de, de
+     → Phrase: 993. olives de Lucques de France
+
+
+--------------------------------------------------------------------------------
+
+📄 FICHIER: 5.Topic(T)_JDM.txt (JDM)
+   Total lignes: 1000
+   Avec 0 'de': 146 (14.6%)
+   Avec 1 'de': 839 (83.9%)
+   Avec 2+ 'de': 15 (1.5%)
+
+   EXEMPLES AVEC 2+ 'DE':
+   - Ligne 5: 5. restaurant de fruits de mer | r_topic
+     → 2 'de': de, de
+     → Phrase: 5. restaurant de fruits de mer
+
+   - Ligne 38: 38. café de cafés d'origine | r_topic
+     → 2 'de': de, d'
+     → Phrase: 38. café de cafés d'origine
+
+   - Ligne 40: 40. boutique d'huiles d'olive | r_topic
+     → 2 'de': d', d'
+     → Phrase: 40. boutique d'huiles d'olive
+
+   - Ligne 48: 48. magasin de produits de la mer | r_topic
+     → 2 'de': de, de
+     → Phrase: 48. magasin de produits de la mer
+
+   - Ligne 84: 84. magasin de produits de luxe | r_topic
+     → 2 'de': de, de
+     → Phrase: 84. magasin de produits de luxe
+
+   - Ligne 166: 166. film de cape et d'épée | r_topic
+     → 2 'de': de, d'
+     → Phrase: 166. film de cape et d'épée
+
+   - Ligne 177: 177. théâtre de marionnettes d'eau | r_topic
+     → 2 'de': de, d'
+     → Phrase: 177. théâtre de marionnettes d'eau
+
+   - Ligne 343: 343. magasin d'instruments de musique | r_topic
+     → 2 'de': d', de
+     → Phrase: 343. magasin d'instruments de musique
+
+   - Ligne 431: 431. centre de médecine du sport | r_topic
+     → 2 'de': de, du
+     → Phrase: 431. centre de médecine du sport
+
+   - Ligne 455: 455. centre de médecine du travail | r_topic
+     → 2 'de': de, du
+     → Phrase: 455. centre de médecine du travail
+
+   - Ligne 616: 616. site de partage de photos | r_topic
+     → 2 'de': de, de
+     → Phrase: 616. site de partage de photos
+
+   - Ligne 643: 643. site de partage de vidéos | r_topic
+     → 2 'de': de, de
+     → Phrase: 643. site de partage de vidéos
+
+   - Ligne 648: 648. application de gestionnaire de mots de passe | r_topic
+     → 3 'de': de, de, de
+     → Phrase: 648. application de gestionnaire de mots de passe
+
+   - Ligne 666: 666. application de gestion de projet | r_topic
+     → 2 'de': de, de
+     → Phrase: 666. application de gestion de projet
+
+   - Ligne 688: 688. site de dépôt de code | r_topic
+     → 2 'de': de, de
+     → Phrase: 688. site de dépôt de code
+
+
+--------------------------------------------------------------------------------
+
+📄 FICHIER: 6. Depiction (D)_JDM.txt (JDM)
+   Total lignes: 1000
+   Avec 0 'de': 0 (0.0%)
+   Avec 1 'de': 980 (98.0%)
+   Avec 2+ 'de': 20 (2.0%)
+
+   EXEMPLES AVEC 2+ 'DE':
+   - Ligne 509: 509. image générée de champ de bataille | r_depict
+     → 2 'de': de, de
+     → Phrase: 509. image générée de champ de bataille
+
+   - Ligne 519: 519. image générée de champ de bataille | r_depict
+     → 2 'de': de, de
+     → Phrase: 519. image générée de champ de bataille
+
+   - Ligne 529: 529. image générée de champ de bataille | r_depict
+     → 2 'de': de, de
+     → Phrase: 529. image générée de champ de bataille
+
+   - Ligne 539: 539. image générée de champ de bataille | r_depict
+     → 2 'de': de, de
+     → Phrase: 539. image générée de champ de bataille
+
+   - Ligne 549: 549. image générée de champ de bataille | r_depict
+     → 2 'de': de, de
+     → Phrase: 549. image générée de champ de bataille
+
+   - Ligne 803: 803. affiche de film de créature | r_depict
+     → 2 'de': de, de
+     → Phrase: 803. affiche de film de créature
+
+   - Ligne 813: 813. affiche de film de créature | r_depict
+     → 2 'de': de, de
+     → Phrase: 813. affiche de film de créature
+
+   - Ligne 823: 823. affiche de film de créature | r_depict
+     → 2 'de': de, de
+     → Phrase: 823. affiche de film de créature
+
+   - Ligne 833: 833. affiche de film de créature | r_depict
+     → 2 'de': de, de
+     → Phrase: 833. affiche de film de créature
+
+   - Ligne 843: 843. affiche de film de créature | r_depict
+     → 2 'de': de, de
+     → Phrase: 843. affiche de film de créature
+
+   - Ligne 910: 910. capture d'écran de fleur | r_depict
+     → 2 'de': d', de
+     → Phrase: 910. capture d'écran de fleur
+
+   - Ligne 920: 920. capture d'écran de fleur | r_depict
+     → 2 'de': d', de
+     → Phrase: 920. capture d'écran de fleur
+
+   - Ligne 930: 930. capture d'écran de fleur | r_depict
+     → 2 'de': d', de
+     → Phrase: 930. capture d'écran de fleur
+
+   - Ligne 940: 940. capture d'écran de fleur | r_depict
+     → 2 'de': d', de
+     → Phrase: 940. capture d'écran de fleur
+
+   - Ligne 950: 950. capture d'écran de fleur | r_depict
+     → 2 'de': d', de
+     → Phrase: 950. capture d'écran de fleur
+
+   - Ligne 954: 954. capture d'écran d'influenceur | r_depict
+     → 2 'de': d', d'
+     → Phrase: 954. capture d'écran d'influenceur
+
+   - Ligne 964: 964. capture d'écran d'influenceur | r_depict
+     → 2 'de': d', d'
+     → Phrase: 964. capture d'écran d'influenceur
+
+   - Ligne 974: 974. capture d'écran d'influenceur | r_depict
+     → 2 'de': d', d'
+     → Phrase: 974. capture d'écran d'influenceur
+
+   - Ligne 984: 984. capture d'écran d'influenceur | r_depict
+     → 2 'de': d', d'
+     → Phrase: 984. capture d'écran d'influenceur
+
+   - Ligne 994: 994. capture d'écran d'influenceur | r_depict
+     → 2 'de': d', d'
+     → Phrase: 994. capture d'écran d'influenceur
+
+
+--------------------------------------------------------------------------------
+
+📄 FICHIER: 7. Holonymie (H)_JDM.txt (JDM)
+   Total lignes: 950
+   Avec 0 'de': 0 (0.0%)
+   Avec 1 'de': 907 (95.5%)
+   Avec 2+ 'de': 43 (4.5%)
+
+   EXEMPLES AVEC 2+ 'DE':
+   - Ligne 218: 218. boîte de vitesses d'avion | r_holo
+     → 2 'de': de, d'
+     → Phrase: 218. boîte de vitesses d'avion
+
+   - Ligne 248: 248. boîte de vitesses d'avion | r_holo
+     → 2 'de': de, d'
+     → Phrase: 248. boîte de vitesses d'avion
+
+   - Ligne 252: 252. châssis d'ordinateur de bureau | r_holo
+     → 2 'de': d', de
+     → Phrase: 252. châssis d'ordinateur de bureau
+
+   - Ligne 255: 255. puce de console de jeux | r_holo
+     → 2 'de': de, de
+     → Phrase: 255. puce de console de jeux
+
+   - Ligne 262: 262. radiateur d'ordinateur de bureau | r_holo
+     → 2 'de': d', de
+     → Phrase: 262. radiateur d'ordinateur de bureau
+
+   - Ligne 265: 265. port USB de console de jeux | r_holo
+     → 2 'de': de, de
+     → Phrase: 265. port USB de console de jeux
+
+   - Ligne 272: 272. caméra d'ordinateur de bureau | r_holo
+     → 2 'de': d', de
+     → Phrase: 272. caméra d'ordinateur de bureau
+
+   - Ligne 275: 275. touches de console de jeux | r_holo
+     → 2 'de': de, de
+     → Phrase: 275. touches de console de jeux
+
+   - Ligne 278: 278. bouton d'alimentation de moniteur | r_holo
+     → 2 'de': d', de
+     → Phrase: 278. bouton d'alimentation de moniteur
+
+   - Ligne 282: 282. châssis d'ordinateur de bureau | r_holo
+     → 2 'de': d', de
+     → Phrase: 282. châssis d'ordinateur de bureau
+
+   - Ligne 285: 285. puce de console de jeux | r_holo
+     → 2 'de': de, de
+     → Phrase: 285. puce de console de jeux
+
+   - Ligne 292: 292. radiateur d'ordinateur de bureau | r_holo
+     → 2 'de': d', de
+     → Phrase: 292. radiateur d'ordinateur de bureau
+
+   - Ligne 295: 295. port USB de console de jeux | r_holo
+     → 2 'de': de, de
+     → Phrase: 295. port USB de console de jeux
+
+   - Ligne 455: 455. clé d'accord de clarinette | r_holo
+     → 2 'de': d', de
+     → Phrase: 455. clé d'accord de clarinette
+
+   - Ligne 461: 461. table d'harmonie de guitare | r_holo
+     → 2 'de': d', de
+     → Phrase: 461. table d'harmonie de guitare
+
+   - Ligne 475: 475. clé d'accord de clarinette | r_holo
+     → 2 'de': d', de
+     → Phrase: 475. clé d'accord de clarinette
+
+   - Ligne 481: 481. table d'harmonie de guitare | r_holo
+     → 2 'de': d', de
+     → Phrase: 481. table d'harmonie de guitare
+
+   - Ligne 495: 495. clé d'accord de clarinette | r_holo
+     → 2 'de': d', de
+     → Phrase: 495. clé d'accord de clarinette
+
+   - Ligne 511: 511. table des matières de livre | r_holo
+     → 2 'de': des, de
+     → Phrase: 511. table des matières de livre
+
+   - Ligne 531: 531. table des matières de livre | r_holo
+     → 2 'de': des, de
+     → Phrase: 531. table des matières de livre
+
+   - Ligne 560: 560. trottoir de réseau de bus | r_holo
+     → 2 'de': de, de
+     → Phrase: 560. trottoir de réseau de bus
+
+   - Ligne 570: 570. aéroport de réseau de bus | r_holo
+     → 2 'de': de, de
+     → Phrase: 570. aéroport de réseau de bus
+
+   - Ligne 580: 580. trottoir de réseau de bus | r_holo
+     → 2 'de': de, de
+     → Phrase: 580. trottoir de réseau de bus
+
+   - Ligne 590: 590. aéroport de réseau de bus | r_holo
+     → 2 'de': de, de
+     → Phrase: 590. aéroport de réseau de bus
+
+   - Ligne 600: 600. trottoir de réseau de bus | r_holo
+     → 2 'de': de, de
+     → Phrase: 600. trottoir de réseau de bus
+
+   - Ligne 757: 757. dépendance de base de données | r_holo
+     → 2 'de': de, de
+     → Phrase: 757. dépendance de base de données
+
+   - Ligne 758: 758. service d'entrepôt de données | r_holo
+     → 2 'de': d', de
+     → Phrase: 758. service d'entrepôt de données
+
+   - Ligne 760: 760. composant de tableau de bord | r_holo
+     → 2 'de': de, de
+     → Phrase: 760. composant de tableau de bord
+
+   - Ligne 767: 767. enregistrement de base de données | r_holo
+     → 2 'de': de, de
+     → Phrase: 767. enregistrement de base de données
+
+   - Ligne 768: 768. colonne d'entrepôt de données | r_holo
+     → 2 'de': d', de
+     → Phrase: 768. colonne d'entrepôt de données
+
+   - Ligne 770: 770. schéma de tableau de bord | r_holo
+     → 2 'de': de, de
+     → Phrase: 770. schéma de tableau de bord
+
+   - Ligne 777: 777. dépendance de base de données | r_holo
+     → 2 'de': de, de
+     → Phrase: 777. dépendance de base de données
+
+   - Ligne 778: 778. service d'entrepôt de données | r_holo
+     → 2 'de': d', de
+     → Phrase: 778. service d'entrepôt de données
+
+   - Ligne 780: 780. composant de tableau de bord | r_holo
+     → 2 'de': de, de
+     → Phrase: 780. composant de tableau de bord
+
+   - Ligne 787: 787. enregistrement de base de données | r_holo
+     → 2 'de': de, de
+     → Phrase: 787. enregistrement de base de données
+
+   - Ligne 788: 788. colonne d'entrepôt de données | r_holo
+     → 2 'de': d', de
+     → Phrase: 788. colonne d'entrepôt de données
+
+   - Ligne 790: 790. schéma de tableau de bord | r_holo
+     → 2 'de': de, de
+     → Phrase: 790. schéma de tableau de bord
+
+   - Ligne 797: 797. dépendance de base de données | r_holo
+     → 2 'de': de, de
+     → Phrase: 797. dépendance de base de données
+
+   - Ligne 798: 798. service d'entrepôt de données | r_holo
+     → 2 'de': d', de
+     → Phrase: 798. service d'entrepôt de données
+
+   - Ligne 800: 800. composant de tableau de bord | r_holo
+     → 2 'de': de, de
+     → Phrase: 800. composant de tableau de bord
+
+   - Ligne 909: 909. grain de sable de prairie | r_holo
+     → 2 'de': de, de
+     → Phrase: 909. grain de sable de prairie
+
+   - Ligne 929: 929. grain de sable de prairie | r_holo
+     → 2 'de': de, de
+     → Phrase: 929. grain de sable de prairie
+
+   - Ligne 949: 949. grain de sable de prairie | r_holo
+     → 2 'de': de, de
+     → Phrase: 949. grain de sable de prairie
+
+
+--------------------------------------------------------------------------------
+
+📄 FICHIER: 8. Lieu (L)_JDM.txt (JDM)
+   Total lignes: 1000
+   Avec 0 'de': 0 (0.0%)
+   Avec 1 'de': 990 (99.0%)
+   Avec 2+ 'de': 10 (1.0%)
+
+   EXEMPLES AVEC 2+ 'DE':
+   - Ligne 204: 204. armoire de salle de bain | r_lieu
+     → 2 'de': de, de
+     → Phrase: 204. armoire de salle de bain
+
+   - Ligne 214: 214. armoire de salle de bain | r_lieu
+     → 2 'de': de, de
+     → Phrase: 214. armoire de salle de bain
+
+   - Ligne 224: 224. armoire de salle de bain | r_lieu
+     → 2 'de': de, de
+     → Phrase: 224. armoire de salle de bain
+
+   - Ligne 234: 234. armoire de salle de bain | r_lieu
+     → 2 'de': de, de
+     → Phrase: 234. armoire de salle de bain
+
+   - Ligne 244: 244. armoire de salle de bain | r_lieu
+     → 2 'de': de, de
+     → Phrase: 244. armoire de salle de bain
+
+   - Ligne 406: 406. manifestation de palais des congrès | r_lieu
+     → 2 'de': de, des
+     → Phrase: 406. manifestation de palais des congrès
+
+   - Ligne 416: 416. manifestation de palais des congrès | r_lieu
+     → 2 'de': de, des
+     → Phrase: 416. manifestation de palais des congrès
+
+   - Ligne 426: 426. manifestation de palais des congrès | r_lieu
+     → 2 'de': de, des
+     → Phrase: 426. manifestation de palais des congrès
+
+   - Ligne 436: 436. manifestation de palais des congrès | r_lieu
+     → 2 'de': de, des
+     → Phrase: 436. manifestation de palais des congrès
+
+   - Ligne 446: 446. manifestation de palais des congrès | r_lieu
+     → 2 'de': de, des
+     → Phrase: 446. manifestation de palais des congrès
+
+
+--------------------------------------------------------------------------------
+
+📄 FICHIER: 9. Agent (A)_JDM.txt (JDM)
+   Total lignes: 1000
+   Avec 0 'de': 0 (0.0%)
+   Avec 1 'de': 980 (98.0%)
+   Avec 2+ 'de': 20 (2.0%)
+
+   EXEMPLES AVEC 2+ 'DE':
+   - Ligne 310: 310. sanction d'agent de sécurité | r_processus_agent
+     → 2 'de': d', de
+     → Phrase: 310. sanction d'agent de sécurité
+
+   - Ligne 320: 320. sanction d'agent de sécurité | r_processus_agent
+     → 2 'de': d', de
+     → Phrase: 320. sanction d'agent de sécurité
+
+   - Ligne 330: 330. sanction d'agent de sécurité | r_processus_agent
+     → 2 'de': d', de
+     → Phrase: 330. sanction d'agent de sécurité
+
+   - Ligne 340: 340. sanction d'agent de sécurité | r_processus_agent
+     → 2 'de': d', de
+     → Phrase: 340. sanction d'agent de sécurité
+
+   - Ligne 350: 350. sanction d'agent de sécurité | r_processus_agent
+     → 2 'de': d', de
+     → Phrase: 350. sanction d'agent de sécurité
+
+   - Ligne 602: 602. interprétation de chef d'orchestre | r_processus_agent
+     → 2 'de': de, d'
+     → Phrase: 602. interprétation de chef d'orchestre
+
+   - Ligne 609: 609. performance de chef de chœur | r_processus_agent
+     → 2 'de': de, de
+     → Phrase: 609. performance de chef de chœur
+
+   - Ligne 612: 612. interprétation de chef d'orchestre | r_processus_agent
+     → 2 'de': de, d'
+     → Phrase: 612. interprétation de chef d'orchestre
+
+   - Ligne 619: 619. performance de chef de chœur | r_processus_agent
+     → 2 'de': de, de
+     → Phrase: 619. performance de chef de chœur
+
+   - Ligne 622: 622. interprétation de chef d'orchestre | r_processus_agent
+     → 2 'de': de, d'
+     → Phrase: 622. interprétation de chef d'orchestre
+
+   - Ligne 629: 629. performance de chef de chœur | r_processus_agent
+     → 2 'de': de, de
+     → Phrase: 629. performance de chef de chœur
+
+   - Ligne 632: 632. interprétation de chef d'orchestre | r_processus_agent
+     → 2 'de': de, d'
+     → Phrase: 632. interprétation de chef d'orchestre
+
+   - Ligne 639: 639. performance de chef de chœur | r_processus_agent
+     → 2 'de': de, de
+     → Phrase: 639. performance de chef de chœur
+
+   - Ligne 642: 642. interprétation de chef d'orchestre | r_processus_agent
+     → 2 'de': de, d'
+     → Phrase: 642. interprétation de chef d'orchestre
+
+   - Ligne 649: 649. performance de chef de chœur | r_processus_agent
+     → 2 'de': de, de
+     → Phrase: 649. performance de chef de chœur
+
+   - Ligne 759: 759. manœuvre de conducteur de train | r_processus_agent
+     → 2 'de': de, de
+     → Phrase: 759. manœuvre de conducteur de train
+
+   - Ligne 769: 769. manœuvre de conducteur de train | r_processus_agent
+     → 2 'de': de, de
+     → Phrase: 769. manœuvre de conducteur de train
+
+   - Ligne 779: 779. manœuvre de conducteur de train | r_processus_agent
+     → 2 'de': de, de
+     → Phrase: 779. manœuvre de conducteur de train
+
+   - Ligne 789: 789. manœuvre de conducteur de train | r_processus_agent
+     → 2 'de': de, de
+     → Phrase: 789. manœuvre de conducteur de train
+
+   - Ligne 799: 799. manœuvre de conducteur de train | r_processus_agent
+     → 2 'de': de, de
+     → Phrase: 799. manœuvre de conducteur de train
+
+
+--------------------------------------------------------------------------------
+
+================================================================================
+RÉSUMÉ GLOBAL
+================================================================================
+Total fichiers analysés: 15
+Total lignes: 14950
+Avec 0 'de': 172 (1.2%)
+Avec 1 'de': 14498 (97.0%)
+Avec 2+ 'de': 280 (1.9%)
+
+📊 RÉPARTITION:
+  Fichiers originaux: 0
+  Fichiers JDM: 15

@@ -54,7 +54,7 @@
 54. désinfection de vitre
 55. dépoussiérage de main
 56. rinçage de plancher
-57. polissage d’outil
+57. polissage d'outil
 58. stérilisation de machine
 59. épuration de moteur
 60. traitement de surface
@@ -64,7 +64,7 @@
 64. désinfection de vitre
 65. dépoussiérage de main
 66. rinçage de plancher
-67. polissage d’outil
+67. polissage d'outil
 68. stérilisation de machine
 69. épuration de moteur
 70. traitement de surface
@@ -74,7 +74,7 @@
 74. désinfection de vitre
 75. dépoussiérage de main
 76. rinçage de plancher
-77. polissage d’outil
+77. polissage d'outil
 78. stérilisation de machine
 79. épuration de moteur
 80. traitement de surface
@@ -84,7 +84,7 @@
 84. désinfection de vitre
 85. dépoussiérage de main
 86. rinçage de plancher
-87. polissage d’outil
+87. polissage d'outil
 88. stérilisation de machine
 89. épuration de moteur
 90. traitement de surface
@@ -94,7 +94,7 @@
 94. désinfection de vitre
 95. dépoussiérage de main
 96. rinçage de plancher
-97. polissage d’outil
+97. polissage d'outil
 98. stérilisation de machine
 99. épuration de moteur
 100. traitement de surface
@@ -156,7 +156,7 @@
 156. examen de dent
 157. analyse de peau
 158. transfusion de œil
-159. amputation d’os
+159. amputation d'os
 160. greffe de main
 161. opération de patient
 162. intervention de bras
@@ -166,7 +166,7 @@
 166. examen de dent
 167. analyse de peau
 168. transfusion de œil
-169. amputation d’os
+169. amputation d'os
 170. greffe de main
 171. opération de patient
 172. intervention de bras
@@ -176,7 +176,7 @@
 176. examen de dent
 177. analyse de peau
 178. transfusion de œil
-179. amputation d’os
+179. amputation d'os
 180. greffe de main
 181. opération de patient
 182. intervention de bras
@@ -186,7 +186,7 @@
 186. examen de dent
 187. analyse de peau
 188. transfusion de œil
-189. amputation d’os
+189. amputation d'os
 190. greffe de main
 191. opération de patient
 192. intervention de bras
@@ -196,54 +196,54 @@
 196. examen de dent
 197. analyse de peau
 198. transfusion de œil
-199. amputation d’os
+199. amputation d'os
 200. greffe de main
 201. notation de copie
 202. évaluation de devoir
-203. correction d’examen
+203. correction d'examen
 204. lecture de rapport
 205. surveillance de texte
-206. explication d’article
+206. explication d'article
 207. observation de thèse
 208. contrôle de mémoire
 209. rédaction de test
 210. analyse de document
 211. notation de copie
 212. évaluation de devoir
-213. correction d’examen
+213. correction d'examen
 214. lecture de rapport
 215. surveillance de texte
-216. explication d’article
+216. explication d'article
 217. observation de thèse
 218. contrôle de mémoire
 219. rédaction de test
 220. analyse de document
 221. notation de copie
 222. évaluation de devoir
-223. correction d’examen
+223. correction d'examen
 224. lecture de rapport
 225. surveillance de texte
-226. explication d’article
+226. explication d'article
 227. observation de thèse
 228. contrôle de mémoire
 229. rédaction de test
 230. analyse de document
 231. notation de copie
 232. évaluation de devoir
-233. correction d’examen
+233. correction d'examen
 234. lecture de rapport
 235. surveillance de texte
-236. explication d’article
+236. explication d'article
 237. observation de thèse
 238. contrôle de mémoire
 239. rédaction de test
 240. analyse de document
 241. notation de copie
 242. évaluation de devoir
-243. correction d’examen
+243. correction d'examen
 244. lecture de rapport
 245. surveillance de texte
-246. explication d’article
+246. explication d'article
 247. observation de thèse
 248. contrôle de mémoire
 249. rédaction de test
@@ -251,9 +251,9 @@
 251. jugement de suspect
 252. condamnation de criminel
 253. arrestation de coupable
-254. interrogatoire d’accusé
+254. interrogatoire d'accusé
 255. punition de conducteur
-256. amende d’entreprise
+256. amende d'entreprise
 257. sanction de citoyen
 258. contrôle de étudiant
 259. audition de fonctionnaire
@@ -261,9 +261,9 @@
 261. jugement de suspect
 262. condamnation de criminel
 263. arrestation de coupable
-264. interrogatoire d’accusé
+264. interrogatoire d'accusé
 265. punition de conducteur
-266. amende d’entreprise
+266. amende d'entreprise
 267. sanction de citoyen
 268. contrôle de étudiant
 269. audition de fonctionnaire
@@ -271,9 +271,9 @@
 271. jugement de suspect
 272. condamnation de criminel
 273. arrestation de coupable
-274. interrogatoire d’accusé
+274. interrogatoire d'accusé
 275. punition de conducteur
-276. amende d’entreprise
+276. amende d'entreprise
 277. sanction de citoyen
 278. contrôle de étudiant
 279. audition de fonctionnaire
@@ -281,9 +281,9 @@
 281. jugement de suspect
 282. condamnation de criminel
 283. arrestation de coupable
-284. interrogatoire d’accusé
+284. interrogatoire d'accusé
 285. punition de conducteur
-286. amende d’entreprise
+286. amende d'entreprise
 287. sanction de citoyen
 288. contrôle de étudiant
 289. audition de fonctionnaire
@@ -291,60 +291,60 @@
 291. jugement de suspect
 292. condamnation de criminel
 293. arrestation de coupable
-294. interrogatoire d’accusé
+294. interrogatoire d'accusé
 295. punition de conducteur
-296. amende d’entreprise
+296. amende d'entreprise
 297. sanction de citoyen
 298. contrôle de étudiant
 299. audition de fonctionnaire
 300. procès de contrevenant
-301. interview d’auteur
-302. reportage d’artiste
-303. diffusion d’acteur
+301. interview d'auteur
+302. reportage d'artiste
+303. diffusion d'acteur
 304. publication de écrivain
 305. critique de film
 306. citation de livre
-307. lecture d’article
+307. lecture d'article
 308. présentation de œuvre
 309. commentaire de spectacle
 310. exposition de programme
-311. interview d’auteur
-312. reportage d’artiste
-313. diffusion d’acteur
+311. interview d'auteur
+312. reportage d'artiste
+313. diffusion d'acteur
 314. publication de écrivain
 315. critique de film
 316. citation de livre
-317. lecture d’article
+317. lecture d'article
 318. présentation de œuvre
 319. commentaire de spectacle
 320. exposition de programme
-321. interview d’auteur
-322. reportage d’artiste
-323. diffusion d’acteur
+321. interview d'auteur
+322. reportage d'artiste
+323. diffusion d'acteur
 324. publication de écrivain
 325. critique de film
 326. citation de livre
-327. lecture d’article
+327. lecture d'article
 328. présentation de œuvre
 329. commentaire de spectacle
 330. exposition de programme
-331. interview d’auteur
-332. reportage d’artiste
-333. diffusion d’acteur
+331. interview d'auteur
+332. reportage d'artiste
+333. diffusion d'acteur
 334. publication de écrivain
 335. critique de film
 336. citation de livre
-337. lecture d’article
+337. lecture d'article
 338. présentation de œuvre
 339. commentaire de spectacle
 340. exposition de programme
-341. interview d’auteur
-342. reportage d’artiste
-343. diffusion d’acteur
+341. interview d'auteur
+342. reportage d'artiste
+343. diffusion d'acteur
 344. publication de écrivain
 345. critique de film
 346. citation de livre
-347. lecture d’article
+347. lecture d'article
 348. présentation de œuvre
 349. commentaire de spectacle
 350. exposition de programme
@@ -403,7 +403,7 @@
 403. copie de photo
 404. repeinture de manuscrit
 405. nettoyage de peinture
-406. conservation d’affiche
+406. conservation d'affiche
 407. numérisation de dessin
 408. édition de document
 409. reliure de plan
@@ -413,7 +413,7 @@
 413. copie de photo
 414. repeinture de manuscrit
 415. nettoyage de peinture
-416. conservation d’affiche
+416. conservation d'affiche
 417. numérisation de dessin
 418. édition de document
 419. reliure de plan
@@ -423,7 +423,7 @@
 423. copie de photo
 424. repeinture de manuscrit
 425. nettoyage de peinture
-426. conservation d’affiche
+426. conservation d'affiche
 427. numérisation de dessin
 428. édition de document
 429. reliure de plan
@@ -433,7 +433,7 @@
 433. copie de photo
 434. repeinture de manuscrit
 435. nettoyage de peinture
-436. conservation d’affiche
+436. conservation d'affiche
 437. numérisation de dessin
 438. édition de document
 439. reliure de plan
@@ -443,14 +443,14 @@
 443. copie de photo
 444. repeinture de manuscrit
 445. nettoyage de peinture
-446. conservation d’affiche
+446. conservation d'affiche
 447. numérisation de dessin
 448. édition de document
 449. reliure de plan
 450. encadrement de statue
 451. entrainement de joueur
 452. test de équipe
-453. sélection d’athlète
+453. sélection d'athlète
 454. préparation de cheval
 455. échauffement de vélo
 456. soin de voiture
@@ -460,7 +460,7 @@
 460. récupération de raquette
 461. entrainement de joueur
 462. test de équipe
-463. sélection d’athlète
+463. sélection d'athlète
 464. préparation de cheval
 465. échauffement de vélo
 466. soin de voiture
@@ -470,7 +470,7 @@
 470. récupération de raquette
 471. entrainement de joueur
 472. test de équipe
-473. sélection d’athlète
+473. sélection d'athlète
 474. préparation de cheval
 475. échauffement de vélo
 476. soin de voiture
@@ -480,7 +480,7 @@
 480. récupération de raquette
 481. entrainement de joueur
 482. test de équipe
-483. sélection d’athlète
+483. sélection d'athlète
 484. préparation de cheval
 485. échauffement de vélo
 486. soin de voiture
@@ -490,7 +490,7 @@
 490. récupération de raquette
 491. entrainement de joueur
 492. test de équipe
-493. sélection d’athlète
+493. sélection d'athlète
 494. préparation de cheval
 495. échauffement de vélo
 496. soin de voiture
@@ -550,52 +550,52 @@
 550. stockage de véhicule
 551. enseignement de élève
 552. formation de étudiant
-553. lecture d’apprenant
+553. lecture d'apprenant
 554. explication de stagiaire
 555. correction de public
 556. préparation de participant
-557. annotation d’auditeur
-558. transmission d’enfant
+557. annotation d'auditeur
+558. transmission d'enfant
 559. présentation de classe
 560. démonstration de groupe
 561. enseignement de élève
 562. formation de étudiant
-563. lecture d’apprenant
+563. lecture d'apprenant
 564. explication de stagiaire
 565. correction de public
 566. préparation de participant
-567. annotation d’auditeur
-568. transmission d’enfant
+567. annotation d'auditeur
+568. transmission d'enfant
 569. présentation de classe
 570. démonstration de groupe
 571. enseignement de élève
 572. formation de étudiant
-573. lecture d’apprenant
+573. lecture d'apprenant
 574. explication de stagiaire
 575. correction de public
 576. préparation de participant
-577. annotation d’auditeur
-578. transmission d’enfant
+577. annotation d'auditeur
+578. transmission d'enfant
 579. présentation de classe
 580. démonstration de groupe
 581. enseignement de élève
 582. formation de étudiant
-583. lecture d’apprenant
+583. lecture d'apprenant
 584. explication de stagiaire
 585. correction de public
 586. préparation de participant
-587. annotation d’auditeur
-588. transmission d’enfant
+587. annotation d'auditeur
+588. transmission d'enfant
 589. présentation de classe
 590. démonstration de groupe
 591. enseignement de élève
 592. formation de étudiant
-593. lecture d’apprenant
+593. lecture d'apprenant
 594. explication de stagiaire
 595. correction de public
 596. préparation de participant
-597. annotation d’auditeur
-598. transmission d’enfant
+597. annotation d'auditeur
+598. transmission d'enfant
 599. présentation de classe
 600. démonstration de groupe
 601. représentation de pièce
@@ -606,7 +606,7 @@
 606. improvisation de musique
 607. création de numéro
 608. répétition de ballet
-609. adaptation d’opéra
+609. adaptation d'opéra
 610. montage de programme
 611. représentation de pièce
 612. concert de film
@@ -616,7 +616,7 @@
 616. improvisation de musique
 617. création de numéro
 618. répétition de ballet
-619. adaptation d’opéra
+619. adaptation d'opéra
 620. montage de programme
 621. représentation de pièce
 622. concert de film
@@ -626,7 +626,7 @@
 626. improvisation de musique
 627. création de numéro
 628. répétition de ballet
-629. adaptation d’opéra
+629. adaptation d'opéra
 630. montage de programme
 631. représentation de pièce
 632. concert de film
@@ -636,7 +636,7 @@
 636. improvisation de musique
 637. création de numéro
 638. répétition de ballet
-639. adaptation d’opéra
+639. adaptation d'opéra
 640. montage de programme
 641. représentation de pièce
 642. concert de film
@@ -646,7 +646,7 @@
 646. improvisation de musique
 647. création de numéro
 648. répétition de ballet
-649. adaptation d’opéra
+649. adaptation d'opéra
 650. montage de programme
 651. récolte de fruit
 652. cueillette de fleur
@@ -748,59 +748,59 @@
 748. cuisson de fenêtre
 749. débarras de canapé
 750. vaisselle de moquette
-751. réparation d’ordinateur
+751. réparation d'ordinateur
 752. mise à jour de logiciel
-753. nettoyage d’imprimante
+753. nettoyage d'imprimante
 754. installation de système
 755. configuration de téléphone
-756. maintenance d’appareil
+756. maintenance d'appareil
 757. changement de serveur
 758. optimisation de routeur
 759. test de programme
 760. analyse de base de données
-761. réparation d’ordinateur
+761. réparation d'ordinateur
 762. mise à jour de logiciel
-763. nettoyage d’imprimante
+763. nettoyage d'imprimante
 764. installation de système
 765. configuration de téléphone
-766. maintenance d’appareil
+766. maintenance d'appareil
 767. changement de serveur
 768. optimisation de routeur
 769. test de programme
 770. analyse de base de données
-771. réparation d’ordinateur
+771. réparation d'ordinateur
 772. mise à jour de logiciel
-773. nettoyage d’imprimante
+773. nettoyage d'imprimante
 774. installation de système
 775. configuration de téléphone
-776. maintenance d’appareil
+776. maintenance d'appareil
 777. changement de serveur
 778. optimisation de routeur
 779. test de programme
 780. analyse de base de données
-781. réparation d’ordinateur
+781. réparation d'ordinateur
 782. mise à jour de logiciel
-783. nettoyage d’imprimante
+783. nettoyage d'imprimante
 784. installation de système
 785. configuration de téléphone
-786. maintenance d’appareil
+786. maintenance d'appareil
 787. changement de serveur
 788. optimisation de routeur
 789. test de programme
 790. analyse de base de données
-791. réparation d’ordinateur
+791. réparation d'ordinateur
 792. mise à jour de logiciel
-793. nettoyage d’imprimante
+793. nettoyage d'imprimante
 794. installation de système
 795. configuration de téléphone
-796. maintenance d’appareil
+796. maintenance d'appareil
 797. changement de serveur
 798. optimisation de routeur
 799. test de programme
 800. analyse de base de données
 801. usinage de pièce
 802. moulage de métal
-803. perçage d’acier
+803. perçage d'acier
 804. découpe de bois
 805. assemblage de verre
 806. soudure de plastique
@@ -810,7 +810,7 @@
 810. laminage de pneu
 811. usinage de pièce
 812. moulage de métal
-813. perçage d’acier
+813. perçage d'acier
 814. découpe de bois
 815. assemblage de verre
 816. soudure de plastique
@@ -820,7 +820,7 @@
 820. laminage de pneu
 821. usinage de pièce
 822. moulage de métal
-823. perçage d’acier
+823. perçage d'acier
 824. découpe de bois
 825. assemblage de verre
 826. soudure de plastique
@@ -830,7 +830,7 @@
 830. laminage de pneu
 831. usinage de pièce
 832. moulage de métal
-833. perçage d’acier
+833. perçage d'acier
 834. découpe de bois
 835. assemblage de verre
 836. soudure de plastique
@@ -840,7 +840,7 @@
 840. laminage de pneu
 841. usinage de pièce
 842. moulage de métal
-843. perçage d’acier
+843. perçage d'acier
 844. découpe de bois
 845. assemblage de verre
 846. soudure de plastique
@@ -851,7 +851,7 @@
 851. maquillage de visage
 852. coiffure de cheveux
 853. soin de peau
-854. massage d’ongle
+854. massage d'ongle
 855. manucure de corps
 856. coloration de main
 857. démaquillage de pied
@@ -861,7 +861,7 @@
 861. maquillage de visage
 862. coiffure de cheveux
 863. soin de peau
-864. massage d’ongle
+864. massage d'ongle
 865. manucure de corps
 866. coloration de main
 867. démaquillage de pied
@@ -871,7 +871,7 @@
 871. maquillage de visage
 872. coiffure de cheveux
 873. soin de peau
-874. massage d’ongle
+874. massage d'ongle
 875. manucure de corps
 876. coloration de main
 877. démaquillage de pied
@@ -881,7 +881,7 @@
 881. maquillage de visage
 882. coiffure de cheveux
 883. soin de peau
-884. massage d’ongle
+884. massage d'ongle
 885. manucure de corps
 886. coloration de main
 887. démaquillage de pied
@@ -891,7 +891,7 @@
 891. maquillage de visage
 892. coiffure de cheveux
 893. soin de peau
-894. massage d’ongle
+894. massage d'ongle
 895. manucure de corps
 896. coloration de main
 897. démaquillage de pied
@@ -904,56 +904,56 @@
 904. intervention de manifestant
 905. protection de foule
 906. capture de suspect
-907. interrogatoire d’intrus
+907. interrogatoire d'intrus
 908. évacuation de voiture
 909. patrouille de navire
-910. vérification d’aéronef
+910. vérification d'aéronef
 911. contrôle de bâtiment
 912. inspection de site
 913. surveillance de personne
 914. intervention de manifestant
 915. protection de foule
 916. capture de suspect
-917. interrogatoire d’intrus
+917. interrogatoire d'intrus
 918. évacuation de voiture
 919. patrouille de navire
-920. vérification d’aéronef
+920. vérification d'aéronef
 921. contrôle de bâtiment
 922. inspection de site
 923. surveillance de personne
 924. intervention de manifestant
 925. protection de foule
 926. capture de suspect
-927. interrogatoire d’intrus
+927. interrogatoire d'intrus
 928. évacuation de voiture
 929. patrouille de navire
-930. vérification d’aéronef
+930. vérification d'aéronef
 931. contrôle de bâtiment
 932. inspection de site
 933. surveillance de personne
 934. intervention de manifestant
 935. protection de foule
 936. capture de suspect
-937. interrogatoire d’intrus
+937. interrogatoire d'intrus
 938. évacuation de voiture
 939. patrouille de navire
-940. vérification d’aéronef
+940. vérification d'aéronef
 941. contrôle de bâtiment
 942. inspection de site
 943. surveillance de personne
 944. intervention de manifestant
 945. protection de foule
 946. capture de suspect
-947. interrogatoire d’intrus
+947. interrogatoire d'intrus
 948. évacuation de voiture
 949. patrouille de navire
-950. vérification d’aéronef
+950. vérification d'aéronef
 951. analyse de échantillon
 952. observation de cellule
 953. expérience de molécule
-954. mesure d’organisme
+954. mesure d'organisme
 955. manipulation de plante
-956. modélisation d’animal
+956. modélisation d'animal
 957. simulation de roche
 958. test de minéral
 959. examen de composé
@@ -961,9 +961,9 @@
 961. analyse de échantillon
 962. observation de cellule
 963. expérience de molécule
-964. mesure d’organisme
+964. mesure d'organisme
 965. manipulation de plante
-966. modélisation d’animal
+966. modélisation d'animal
 967. simulation de roche
 968. test de minéral
 969. examen de composé
@@ -971,9 +971,9 @@
 971. analyse de échantillon
 972. observation de cellule
 973. expérience de molécule
-974. mesure d’organisme
+974. mesure d'organisme
 975. manipulation de plante
-976. modélisation d’animal
+976. modélisation d'animal
 977. simulation de roche
 978. test de minéral
 979. examen de composé
@@ -981,9 +981,9 @@
 981. analyse de échantillon
 982. observation de cellule
 983. expérience de molécule
-984. mesure d’organisme
+984. mesure d'organisme
 985. manipulation de plante
-986. modélisation d’animal
+986. modélisation d'animal
 987. simulation de roche
 988. test de minéral
 989. examen de composé
@@ -991,9 +991,9 @@
 991. analyse de échantillon
 992. observation de cellule
 993. expérience de molécule
-994. mesure d’organisme
+994. mesure d'organisme
 995. manipulation de plante
-996. modélisation d’animal
+996. modélisation d'animal
 997. simulation de roche
 998. test de minéral
 999. examen de composé

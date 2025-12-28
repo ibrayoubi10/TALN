@@ -1,0 +1,1000 @@
+1. sournoiserie du politicien | r_has_property-1
+2. sagesse du vieillard | r_has_property-1
+3. générosité du philanthrope | r_has_property-1
+4. avarice de l'usurier | r_has_property-1
+5. courage du héros | r_has_property-1
+6. lâcheté du traître | r_has_property-1
+7. bonté de la grand-mère | r_has_property-1
+8. méchanceté de l'enfant | r_has_property-1
+9. honnêteté de l'artisan | r_has_property-1
+10. malhonnêteté du commerçant | r_has_property-1
+11. fidélité du chien | r_has_property-1
+12. infidélité de l'époux | r_has_property-1
+13. loyauté du serviteur | r_has_property-1
+14. trahison de l'ami | r_has_property-1
+15. sincérité du témoin | r_has_property-1
+16. hypocrisie du prêcheur | r_has_property-1
+17. franchise de l'enfant | r_has_property-1
+18. duplicité du diplomate | r_has_property-1
+19. droiture du juge | r_has_property-1
+20. corruption du ministre | r_has_property-1
+21. intégrité du fonctionnaire | r_has_property-1
+22. perversité du criminel | r_has_property-1
+23. pureté de l'innocence | r_has_property-1
+24. vice du débauché | r_has_property-1
+25. vertu de la religieuse | r_has_property-1
+26. noblesse de l'âme | r_has_property-1
+27. bassesse du caractère | r_has_property-1
+28. élévation de l'esprit | r_has_property-1
+29. mesquinerie du bourgeois | r_has_property-1
+30. grandeur du geste | r_has_property-1
+31. petitesse de l'acte | r_has_property-1
+32. magnanimité du roi | r_has_property-1
+33. égoïsme de l'individu | r_has_property-1
+34. altruisme du bénévole | r_has_property-1
+35. charité de l'église | r_has_property-1
+36. cruauté du tyran | r_has_property-1
+37. douceur de l'agneau | r_has_property-1
+38. violence du fauve | r_has_property-1
+39. patience de la mère | r_has_property-1
+40. impatience de l'enfant | r_has_property-1
+41. tolérance du sage | r_has_property-1
+42. intolérance du fanatique | r_has_property-1
+43. indulgence du père | r_has_property-1
+44. sévérité du maître | r_has_property-1
+45. clémence du souverain | r_has_property-1
+46. rigueur du professeur | r_has_property-1
+47. souplesse du négociateur | r_has_property-1
+48. rigidité du bureaucrate | r_has_property-1
+49. flexibilité de l'athlète | r_has_property-1
+50. obstination de l'entêté | r_has_property-1
+51. intelligence de l'étudiant | r_has_property-1
+52. bêtise de l'ignorant | r_has_property-1
+53. perspicacité de l'analyste | r_has_property-1
+54. naïveté de l'innocent | r_has_property-1
+55. finesse de l'esprit | r_has_property-1
+56. grossièreté du rustre | r_has_property-1
+57. subtilité du penseur | r_has_property-1
+58. lourdeur de l'imbécile | r_has_property-1
+59. vivacité de l'enfant | r_has_property-1
+60. lenteur du vieillard | r_has_property-1
+61. rapidité de l'éclair | r_has_property-1
+62. paresse du fainéant | r_has_property-1
+63. diligence de l'employé | r_has_property-1
+64. négligence du paresseux | r_has_property-1
+65. attention de l'élève | r_has_property-1
+66. distraction du rêveur | r_has_property-1
+67. concentration du moine | r_has_property-1
+68. dispersion de l'hyperactif | r_has_property-1
+69. mémoire de l'éléphant | r_has_property-1
+70. oubli du distrait | r_has_property-1
+71. lucidité du malade | r_has_property-1
+72. confusion de l'alcoolique | r_has_property-1
+73. clarté de l'exposé | r_has_property-1
+74. obscurité du texte | r_has_property-1
+75. précision du chirurgien | r_has_property-1
+76. approximation de l'amateur | r_has_property-1
+77. exactitude du comptable | r_has_property-1
+78. imprécision du témoin | r_has_property-1
+79. rigueur du scientifique | r_has_property-1
+80. laxisme du surveillant | r_has_property-1
+81. curiosité de l'enfant | r_has_property-1
+82. indifférence de l'apathique | r_has_property-1
+83. intérêt de l'amateur | r_has_property-1
+84. ennui du blasé | r_has_property-1
+85. enthousiasme du novice | r_has_property-1
+86. désenchantement du vétéran | r_has_property-1
+87. passion de l'artiste | r_has_property-1
+88. froideur du technicien | r_has_property-1
+89. ardeur du militant | r_has_property-1
+90. tiédeur du modéré | r_has_property-1
+91. zèle de l'apprenti | r_has_property-1
+92. nonchalance du paresseux | r_has_property-1
+93. application de l'étudiant | r_has_property-1
+94. désinvolture du dilettante | r_has_property-1
+95. sérieux du professionnel | r_has_property-1
+96. légèreté de l'insouciant | r_has_property-1
+97. gravité du magistrat | r_has_property-1
+98. frivolité de la mondaine | r_has_property-1
+99. profondeur du philosophe | r_has_property-1
+100. superficialité du bavard | r_has_property-1
+101. culture de l'intellectuel | r_has_property-1
+102. inculture de l'illettré | r_has_property-1
+103. érudition du savant | r_has_property-1
+104. ignorance du primitif | r_has_property-1
+105. savoir de l'expert | r_has_property-1
+106. incompétence de l'amateur | r_has_property-1
+107. compétence du spécialiste | r_has_property-1
+108. maladresse du débutant | r_has_property-1
+109. habileté de l'artisan | r_has_property-1
+110. gaucherie de l'adolescent | r_has_property-1
+111. dextérité du prestidigitateur | r_has_property-1
+112. maladresse du gaucher | r_has_property-1
+113. adresse du tireur | r_has_property-1
+114. inhabilité du novice | r_has_property-1
+115. talent de l'artiste | r_has_property-1
+116. médiocrité du fonctionnaire | r_has_property-1
+117. génie du créateur | r_has_property-1
+118. nullité de l'incapable | r_has_property-1
+119. don du musicien | r_has_property-1
+120. absence du sourd | r_has_property-1
+121. aptitude de l'élève | r_has_property-1
+122. inaptitude du cancre | r_has_property-1
+123. capacité du dirigeant | r_has_property-1
+124. incapacité du pauvre | r_has_property-1
+125. faculté de l'homme | r_has_property-1
+126. impossibilité de l'animal | r_has_property-1
+127. pouvoir du magicien | r_has_property-1
+128. impuissance du malade | r_has_property-1
+129. force de l'athlète | r_has_property-1
+130. faiblesse du vieillard | r_has_property-1
+131. vigueur du jeune | r_has_property-1
+132. débilité de l'infirme | r_has_property-1
+133. énergie de l'entrepreneur | r_has_property-1
+134. mollesse du paresseux | r_has_property-1
+135. dynamisme du leader | r_has_property-1
+136. statisme du conservateur | r_has_property-1
+137. activité de l'ouvrier | r_has_property-1
+138. inactivité du retraité | r_has_property-1
+139. mouvement du danseur | r_has_property-1
+140. immobilité de la statue | r_has_property-1
+141. agilité du singe | r_has_property-1
+142. lourdeur de l'éléphant | r_has_property-1
+143. légèreté de l'oiseau | r_has_property-1
+144. pesanteur de la pierre | r_has_property-1
+145. élégance de la danseuse | r_has_property-1
+146. vulgarité du nouveau riche | r_has_property-1
+147. distinction de l'aristocrate | r_has_property-1
+148. trivialité du populaire | r_has_property-1
+149. raffinement du gourmet | r_has_property-1
+150. simplicité du paysan | r_has_property-1
+151. beauté de la femme | r_has_property-1
+152. laideur du monstre | r_has_property-1
+153. charme de l'actrice | r_has_property-1
+154. disgrâce de l'infirme | r_has_property-1
+155. grâce de l'enfant | r_has_property-1
+156. lourdeur du mastodonte | r_has_property-1
+157. finesse des traits | r_has_property-1
+158. grossièreté des formes | r_has_property-1
+159. délicatesse de la porcelaine | r_has_property-1
+160. rudesse de l'écorce | r_has_property-1
+161. douceur de la soie | r_has_property-1
+162. âpreté du tissu | r_has_property-1
+163. mollesse du coussin | r_has_property-1
+164. dureté de la pierre | r_has_property-1
+165. souplesse du cuir | r_has_property-1
+166. rigidité du métal | r_has_property-1
+167. flexibilité de l'osier | r_has_property-1
+168. cassant du verre | r_has_property-1
+169. élasticité du caoutchouc | r_has_property-1
+170. plasticité de l'argile | r_has_property-1
+171. fluidité de l'eau | r_has_property-1
+172. viscosité du miel | r_has_property-1
+173. liquidité du mercure | r_has_property-1
+174. solidité du roc | r_has_property-1
+175. fragilité de l'œuf | r_has_property-1
+176. résistance de l'acier | r_has_property-1
+177. solidité du béton | r_has_property-1
+178. précarité de l'équilibre | r_has_property-1
+179. stabilité de la base | r_has_property-1
+180. instabilité de la tour | r_has_property-1
+181. fermeté de la poignée | r_has_property-1
+182. mollesse de la chair | r_has_property-1
+183. tonicité du muscle | r_has_property-1
+184. flaccidité de la peau | r_has_property-1
+185. tension du câble | r_has_property-1
+186. relâchement du lien | r_has_property-1
+187. compression de l'air | r_has_property-1
+188. dilatation du gaz | r_has_property-1
+189. contraction du muscle | r_has_property-1
+190. extension du ressort | r_has_property-1
+191. rétrécissement du tube | r_has_property-1
+192. élargissement de l'ouverture | r_has_property-1
+193. réduction de la taille | r_has_property-1
+194. augmentation du volume | r_has_property-1
+195. diminution de la masse | r_has_property-1
+196. accroissement du poids | r_has_property-1
+197. allègement de la charge | r_has_property-1
+198. alourdissement du fardeau | r_has_property-1
+199. légèreté de la plume | r_has_property-1
+200. lourdeur du plomb | r_has_property-1
+201. finesse de l'or | r_has_property-1
+202. grossièreté du sable | r_has_property-1
+203. pureté du cristal | r_has_property-1
+204. impureté de la boue | r_has_property-1
+205. netteté de l'image | r_has_property-1
+206. flou de la photo | r_has_property-1
+207. clarté de l'eau | r_has_property-1
+208. opacité du verre | r_has_property-1
+209. transparence de l'air | r_has_property-1
+210. opacité du métal | r_has_property-1
+211. luminosité de l'étoile | r_has_property-1
+212. obscurité de la nuit | r_has_property-1
+213. brillance du diamant | r_has_property-1
+214. matité de la terre | r_has_property-1
+215. éclat du soleil | r_has_property-1
+216. ternissure du métal | r_has_property-1
+217. scintillement de la paillette | r_has_property-1
+218. extinction de la flamme | r_has_property-1
+219. incandescence du métal | r_has_property-1
+220. froideur de la glace | r_has_property-1
+221. chaleur du feu | r_has_property-1
+222. tiédeur de l'eau | r_has_property-1
+223. fraîcheur de l'air | r_has_property-1
+224. brûlure du fer | r_has_property-1
+225. gelée de l'hiver | r_has_property-1
+226. humidité de l'atmosphère | r_has_property-1
+227. sécheresse du désert | r_has_property-1
+228. moiteur de la peau | r_has_property-1
+229. aridité du sol | r_has_property-1
+230. saturation de l'éponge | r_has_property-1
+231. dessèchement de la plante | r_has_property-1
+232. hydratation de la peau | r_has_property-1
+233. déshydratation du corps | r_has_property-1
+234. imprégnation du tissu | r_has_property-1
+235. évaporation de l'eau | r_has_property-1
+236. condensation de la vapeur | r_has_property-1
+237. cristallisation du sel | r_has_property-1
+238. dissolution du sucre | r_has_property-1
+239. précipitation du calcaire | r_has_property-1
+240. sublimation de la glace | r_has_property-1
+241. fusion de la cire | r_has_property-1
+242. solidification de l'eau | r_has_property-1
+243. congélation du liquide | r_has_property-1
+244. ébullition de l'eau | r_has_property-1
+245. vaporisation de l'alcool | r_has_property-1
+246. distillation du vin | r_has_property-1
+247. fermentation du raisin | r_has_property-1
+248. putréfaction de la chair | r_has_property-1
+249. décomposition du cadavre | r_has_property-1
+250. oxydation du fer | r_has_property-1
+251. harmonie de la musique | r_has_property-1
+252. discordance des sons | r_has_property-1
+253. mélodie du chant | r_has_property-1
+254. cacophonie du bruit | r_has_property-1
+255. rythme de la danse | r_has_property-1
+256. arythmie du cœur | r_has_property-1
+257. cadence de la marche | r_has_property-1
+258. désordre du mouvement | r_has_property-1
+259. symétrie du bâtiment | r_has_property-1
+260. asymétrie du visage | r_has_property-1
+261. proportion de la statue | r_has_property-1
+262. disproportion du corps | r_has_property-1
+263. équilibre de la composition | r_has_property-1
+264. déséquilibre de l'œuvre | r_has_property-1
+265. unité du style | r_has_property-1
+266. disparité des éléments | r_has_property-1
+267. cohérence du discours | r_has_property-1
+268. incohérence du propos | r_has_property-1
+269. logique de l'argumentation | r_has_property-1
+270. absurdité du raisonnement | r_has_property-1
+271. pertinence de l'exemple | r_has_property-1
+272. inadéquation de l'illustration | r_has_property-1
+273. justesse de l'expression | r_has_property-1
+274. fausseté de l'affirmation | r_has_property-1
+275. vérité de l'observation | r_has_property-1
+276. mensonge de l'accusation | r_has_property-1
+277. sincérité de l'aveu | r_has_property-1
+278. artifice de la comédie | r_has_property-1
+279. naturel de l'attitude | r_has_property-1
+280. affectation du geste | r_has_property-1
+281. simplicité de l'habit | r_has_property-1
+282. sophistication de la tenue | r_has_property-1
+283. sobriété de la décoration | r_has_property-1
+284. exubérance de l'ornement | r_has_property-1
+285. dépouillement du style | r_has_property-1
+286. surcharge de l'ensemble | r_has_property-1
+287. pureté de la ligne | r_has_property-1
+288. contamination de l'œuvre | r_has_property-1
+289. netteté du trait | r_has_property-1
+290. bavure de l'esquisse | r_has_property-1
+291. précision du dessin | r_has_property-1
+292. approximation de l'ébauche | r_has_property-1
+293. fini de l'œuvre | r_has_property-1
+294. inachèvement de l'esquisse | r_has_property-1
+295. perfection du chef-d'œuvre | r_has_property-1
+296. imperfection de l'amateur | r_has_property-1
+297. maîtrise de l'artiste | r_has_property-1
+298. maladresse de l'apprenti | r_has_property-1
+299. virtuosité du musicien | r_has_property-1
+300. médiocrité de l'interprète | r_has_property-1
+301. talent du peintre | r_has_property-1
+302. absence du copiste | r_has_property-1
+303. génie du créateur | r_has_property-1
+304. banalité de l'imitateur | r_has_property-1
+305. originalité de l'inventeur | r_has_property-1
+306. plagiat du copieur | r_has_property-1
+307. innovation de l'artiste | r_has_property-1
+308. répétition du manœuvre | r_has_property-1
+309. créativité de l'enfant | r_has_property-1
+310. stérilité du critique | r_has_property-1
+311. imagination du poète | r_has_property-1
+312. réalisme du photographe | r_has_property-1
+313. fantaisie de l'auteur | r_has_property-1
+314. rigueur du chroniqueur | r_has_property-1
+315. poésie du vers | r_has_property-1
+316. prosaïsme de l'article | r_has_property-1
+317. lyrisme du chant | r_has_property-1
+318. sécheresse du rapport | r_has_property-1
+319. épique de l'histoire | r_has_property-1
+320. trivialité du fait divers | r_has_property-1
+321. dramatique de la scène | r_has_property-1
+322. platitude de l'échange | r_has_property-1
+323. comique de la situation | r_has_property-1
+324. tragique du destin | r_has_property-1
+325. sublime de l'art | r_has_property-1
+326. ridicule de l'affectation | r_has_property-1
+327. grandeur de l'âme | r_has_property-1
+328. petitesse de l'esprit | r_has_property-1
+329. noblesse du geste | r_has_property-1
+330. trivialité de l'acte | r_has_property-1
+331. élévation de la pensée | r_has_property-1
+332. bassesse du sentiment | r_has_property-1
+333. pureté de l'intention | r_has_property-1
+334. perversité du mobile | r_has_property-1
+335. droiture de la conduite | r_has_property-1
+336. tortuosité de la méthode | r_has_property-1
+337. franchise de l'expression | r_has_property-1
+338. ambiguïté du propos | r_has_property-1
+339. clarté de l'explication | r_has_property-1
+340. confusion de l'exposé | r_has_property-1
+341. limpidité du style | r_has_property-1
+342. opacité du texte | r_has_property-1
+343. transparence de l'intention | r_has_property-1
+344. obscurité du dessein | r_has_property-1
+345. évidence de la preuve | r_has_property-1
+346. mystère de l'énigme | r_has_property-1
+347. révélation de la vérité | r_has_property-1
+348. dissimulation du fait | r_has_property-1
+349. manifestation de l'émotion | r_has_property-1
+350. secret de la pensée | r_has_property-1
+351. compétence de l'expert | r_has_property-1
+352. incompétence du novice | r_has_property-1
+353. expertise du spécialiste | r_has_property-1
+354. amateurisme du débutant | r_has_property-1
+355. professionnalisme du métier | r_has_property-1
+356. dilettantisme de l'amateur | r_has_property-1
+357. savoir-faire de l'artisan | r_has_property-1
+358. maladresse de l'apprenti | r_has_property-1
+359. expérience du vétéran | r_has_property-1
+360. inexpérience de la recrue | r_has_property-1
+361. ancienneté du doyen | r_has_property-1
+362. nouveauté du stagiaire | r_has_property-1
+363. routine du fonctionnaire | r_has_property-1
+364. innovation de l'entrepreneur | r_has_property-1
+365. tradition du métier | r_has_property-1
+366. modernité de l'approche | r_has_property-1
+367. conservatisme du système | r_has_property-1
+368. progressisme de la méthode | r_has_property-1
+369. efficacité de l'organisation | r_has_property-1
+370. inefficacité de la bureaucratie | r_has_property-1
+371. productivité de l'usine | r_has_property-1
+372. improductivité du service | r_has_property-1
+373. rentabilité de l'entreprise | r_has_property-1
+374. déficit de la société | r_has_property-1
+375. bénéfice de l'opération | r_has_property-1
+376. perte de l'investissement | r_has_property-1
+377. gain du commerce | r_has_property-1
+378. coût de la production | r_has_property-1
+379. économie de la gestion | r_has_property-1
+380. gaspillage de l'administration | r_has_property-1
+381. optimisation du processus | r_has_property-1
+382. dégradation du système | r_has_property-1
+383. amélioration de la qualité | r_has_property-1
+384. détérioration du service | r_has_property-1
+385. perfectionnement de la technique | r_has_property-1
+386. régression de l'art | r_has_property-1
+387. progression du savoir | r_has_property-1
+388. stagnation de la science | r_has_property-1
+389. développement de l'industrie | r_has_property-1
+390. déclin de l'activité | r_has_property-1
+391. croissance de l'économie | r_has_property-1
+392. récession du marché | r_has_property-1
+393. expansion de l'entreprise | r_has_property-1
+394. contraction des affaires | r_has_property-1
+395. dynamisme de l'équipe | r_has_property-1
+396. atonie du groupe | r_has_property-1
+397. vitalité de l'organisation | r_has_property-1
+398. moribondité de l'institution | r_has_property-1
+399. jeunesse de l'entreprise | r_has_property-1
+400. vétusté de l'équipement | r_has_property-1
+401. modernité de l'outil | r_has_property-1
+402. archaïsme de la méthode | r_has_property-1
+403. actualité de l'information | r_has_property-1
+404. péremption de la donnée | r_has_property-1
+405. fraîcheur de la nouvelle | r_has_property-1
+406. vieillissement du produit | r_has_property-1
+407. nouveauté de l'invention | r_has_property-1
+408. ancienneté de l'usage | r_has_property-1
+409. originalité de l'idée | r_has_property-1
+410. banalité de la conception | r_has_property-1
+411. singularité de l'approche | r_has_property-1
+412. uniformité du procédé | r_has_property-1
+413. diversité de l'offre | r_has_property-1
+414. monotonie de la gamme | r_has_property-1
+415. variété du choix | r_has_property-1
+416. limitation de l'option | r_has_property-1
+417. richesse de l'assortiment | r_has_property-1
+418. pauvreté de la sélection | r_has_property-1
+419. abondance de la production | r_has_property-1
+420. rareté du produit | r_has_property-1
+421. profusion de l'offre | r_has_property-1
+422. pénurie de la demande | r_has_property-1
+423. suffisance de la quantité | r_has_property-1
+424. insuffisance du stock | r_has_property-1
+425. excès de la production | r_has_property-1
+426. manque de la fourniture | r_has_property-1
+427. surplus de l'inventaire | r_has_property-1
+428. déficit de l'approvisionnement | r_has_property-1
+429. plénitude du magasin | r_has_property-1
+430. vide de l'entrepôt | r_has_property-1
+431. saturation du marché | r_has_property-1
+432. demande du consommateur | r_has_property-1
+433. offre du producteur | r_has_property-1
+434. concurrence du rival | r_has_property-1
+435. monopole de l'entreprise | r_has_property-1
+436. domination du leader | r_has_property-1
+437. soumission du suiveur | r_has_property-1
+438. indépendance de l'artisan | r_has_property-1
+439. dépendance du salarié | r_has_property-1
+440. autonomie du patron | r_has_property-1
+441. subordination de l'employé | r_has_property-1
+442. liberté de l'entrepreneur | r_has_property-1
+443. contrainte du règlement | r_has_property-1
+444. flexibilité de l'organisation | r_has_property-1
+445. rigidité de la structure | r_has_property-1
+446. adaptabilité du système | r_has_property-1
+447. inadaptation de l'outil | r_has_property-1
+448. polyvalence de l'agent | r_has_property-1
+449. spécialisation de l'expert | r_has_property-1
+450. généralisme du consultant | r_has_property-1
+451. sociabilité de l'hôte | r_has_property-1
+452. sauvagerie de l'ermite | r_has_property-1
+453. convivialité de l'ami | r_has_property-1
+454. hostilité de l'ennemi | r_has_property-1
+455. amabilité de la dame | r_has_property-1
+456. rudesse du rustre | r_has_property-1
+457. politesse de l'enfant | r_has_property-1
+458. grossièreté du malotru | r_has_property-1
+459. courtoisie du chevalier | r_has_property-1
+460. incivilité du voyou | r_has_property-1
+461. urbanité du citadin | r_has_property-1
+462. rusticité du paysan | r_has_property-1
+463. raffinement de l'aristocrate | r_has_property-1
+464. vulgarité du parvenu | r_has_property-1
+465. distinction de la dame | r_has_property-1
+466. trivialité de la servante | r_has_property-1
+467. élégance de la mondaine | r_has_property-1
+468. négligé de la bohème | r_has_property-1
+469. chic de la parisienne | r_has_property-1
+470. débraillé du clochard | r_has_property-1
+471. prestance du ministre | r_has_property-1
+472. insignifiance du petit | r_has_property-1
+473. charisme du leader | r_has_property-1
+474. banalité du suiveur | r_has_property-1
+475. magnétisme de l'orateur | r_has_property-1
+476. fadeur du conférencier | r_has_property-1
+477. séduction de l'actrice | r_has_property-1
+478. répulsion du monstre | r_has_property-1
+479. attraction de l'aimant | r_has_property-1
+480. répugnance du cadavre | r_has_property-1
+481. sympathie du public | r_has_property-1
+482. antipathie de l'assistance | r_has_property-1
+483. popularité de la star | r_has_property-1
+484. impopularité du tyran | r_has_property-1
+485. célébrité de l'artiste | r_has_property-1
+486. anonymat de l'inconnu | r_has_property-1
+487. notoriété du personnage | r_has_property-1
+488. discrétion du modeste | r_has_property-1
+489. ostentation du riche | r_has_property-1
+490. modestie du sage | r_has_property-1
+491. orgueil du vaniteux | r_has_property-1
+492. humilité du moine | r_has_property-1
+493. fierté du père | r_has_property-1
+494. honte du coupable | r_has_property-1
+495. dignité du magistrat | r_has_property-1
+496. indignité du traître | r_has_property-1
+497. honneur du soldat | r_has_property-1
+498. déshonneur du déserteur | r_has_property-1
+499. gloire du héros | r_has_property-1
+500. infamie du lâche | r_has_property-1
+501. respect de l'âge | r_has_property-1
+502. irrespect de la jeunesse | r_has_property-1
+503. vénération du fidèle | r_has_property-1
+504. blasphème de l'impie | r_has_property-1
+505. déférence du sujet | r_has_property-1
+506. insolence du rebelle | r_has_property-1
+507. soumission de l'esclave | r_has_property-1
+508. rébellion du prisonnier | r_has_property-1
+509. obéissance de l'enfant | r_has_property-1
+510. désobéissance de l'adolescent | r_has_property-1
+511. discipline du militaire | r_has_property-1
+512. indiscipline de la troupe | r_has_property-1
+513. ordre du commandant | r_has_property-1
+514. désordre de la révolte | r_has_property-1
+515. autorité du chef | r_has_property-1
+516. anarchie du groupe | r_has_property-1
+517. pouvoir du roi | r_has_property-1
+518. impuissance du peuple | r_has_property-1
+519. domination du maître | r_has_property-1
+520. libération de l'esclave | r_has_property-1
+521. oppression du tyran | r_has_property-1
+522. résistance du patriote | r_has_property-1
+523. collaboration du traître | r_has_property-1
+524. trahison de l'espion | r_has_property-1
+525. fidélité du servant | r_has_property-1
+526. abandon du lâche | r_has_property-1
+527. constance de l'amoureux | r_has_property-1
+528. inconstance du volage | r_has_property-1
+529. persévérance du chercheur | r_has_property-1
+530. incertitude du douteur | r_has_property-1
+531. assurance de l'expert | r_has_property-1
+532. hésitation du novice | r_has_property-1
+533. confiance de l'ami | r_has_property-1
+534. méfiance de l'ennemi | r_has_property-1
+535. crédulité de l'innocent | r_has_property-1
+536. scepticisme du philosophe | r_has_property-1
+537. foi du croyant | r_has_property-1
+538. doute de l'athée | r_has_property-1
+539. certitude du dogme | r_has_property-1
+540. interrogation de l'enquête | r_has_property-1
+541. affirmation du témoin | r_has_property-1
+542. négation de l'accusé | r_has_property-1
+543. confirmation du fait | r_has_property-1
+544. infirmation de la thèse | r_has_property-1
+545. validation de l'hypothèse | r_has_property-1
+546. réfutation de l'argument | r_has_property-1
+547. démonstration de l'évidence | r_has_property-1
+548. contestation de la preuve | r_has_property-1
+549. acceptation de la vérité | r_has_property-1
+550. refus de l'évidence | r_has_property-1
+551. ancienneté de l'édifice | r_has_property-1
+552. nouveauté de la construction | r_has_property-1
+553. vétusté du bâtiment | r_has_property-1
+554. fraîcheur de la peinture | r_has_property-1
+555. jeunesse du couple | r_has_property-1
+556. maturité de l'adulte | r_has_property-1
+557. vieillesse du patriarche | r_has_property-1
+558. enfance du souvenir | r_has_property-1
+559. adolescence du rêve | r_has_property-1
+560. âge de la raison | r_has_property-1
+561. rapidité de l'éclair | r_has_property-1
+562. lenteur de l'escargot | r_has_property-1
+563. vitesse du guépard | r_has_property-1
+564. immobilité de la montagne | r_has_property-1
+565. mouvement de la mer | r_has_property-1
+566. agitation de la foule | r_has_property-1
+567. calme du lac | r_has_property-1
+568. turbulence de l'air | r_has_property-1
+569. sérénité du soir | r_has_property-1
+570. violence de l'orage | r_has_property-1
+571. douceur de la brise | r_has_property-1
+572. force du vent | r_has_property-1
+573. faiblesse du souffle | r_has_property-1
+574. puissance du moteur | r_has_property-1
+575. impuissance de la machine | r_has_property-1
+576. énergie de l'explosion | r_has_property-1
+577. mollesse de l'impact | r_has_property-1
+578. vigueur de l'attaque | r_has_property-1
+579. débilité de la défense | r_has_property-1
+580. intensité de la lumière | r_has_property-1
+581. faiblesse de l'éclairage | r_has_property-1
+582. luminosité du jour | r_has_property-1
+583. obscurité de la cave | r_has_property-1
+584. clarté de l'aube | r_has_property-1
+585. ténèbres de la nuit | r_has_property-1
+586. pénombre du soir | r_has_property-1
+587. éclat du diamant | r_has_property-1
+588. matité du plomb | r_has_property-1
+589. brillance de l'or | r_has_property-1
+590. ternissure de l'argent | r_has_property-1
+591. scintillement des étoiles | r_has_property-1
+592. extinction du feu | r_has_property-1
+593. hauteur de la tour | r_has_property-1
+594. profondeur du puits | r_has_property-1
+595. largeur de la route | r_has_property-1
+596. étroitesse du sentier | r_has_property-1
+597. longueur du fleuve | r_has_property-1
+598. brièveté du ruisseau | r_has_property-1
+599. étendue de la plaine | r_has_property-1
+600. exiguïté de la chambre | r_has_property-1
+601. vastitude de l'océan | r_has_property-1
+602. petitesse de la goutte | r_has_property-1
+603. immensité du ciel | r_has_property-1
+604. finitude de l'existence | r_has_property-1
+605. infinité de l'univers | r_has_property-1
+606. limitation de l'espace | r_has_property-1
+607. expansion de l'cosmos | r_has_property-1
+608. contraction de l'atome | r_has_property-1
+609. grandeur de l'ensemble | r_has_property-1
+610. minutie du détail | r_has_property-1
+611. globalité de la vue | r_has_property-1
+612. particularité du cas | r_has_property-1
+613. généralité de la règle | r_has_property-1
+614. spécificité de l'exemple | r_has_property-1
+615. universalité de la loi | r_has_property-1
+616. singularité du phénomène | r_has_property-1
+617. multiplicité des cas | r_has_property-1
+618. unicité de l'être | r_has_property-1
+619. pluralité des voix | r_has_property-1
+620. unité de la nation | r_has_property-1
+621. diversité des peuples | r_has_property-1
+622. uniformité de l'armée | r_has_property-1
+623. variété des espèces | r_has_property-1
+624. monotonie du paysage | r_has_property-1
+625. richesse de la nature | r_has_property-1
+626. pauvreté du sol | r_has_property-1
+627. fertilité de la terre | r_has_property-1
+628. stérilité du désert | r_has_property-1
+629. fécondité de la femme | r_has_property-1
+630. aridité du climat | r_has_property-1
+631. humidité de l'air | r_has_property-1
+632. sécheresse de la saison | r_has_property-1
+633. moiteur de la peau | r_has_property-1
+634. dessèchement de la gorge | r_has_property-1
+635. saturation de l'éponge | r_has_property-1
+636. évaporation de l'eau | r_has_property-1
+637. condensation de la rosée | r_has_property-1
+638. sublimation de la neige | r_has_property-1
+639. fusion de la glace | r_has_property-1
+640. solidification du métal | r_has_property-1
+641. liquéfaction du gaz | r_has_property-1
+642. vaporisation du liquide | r_has_property-1
+643. cristallisation du sel | r_has_property-1
+644. dissolution du sucre | r_has_property-1
+645. précipitation de la pluie | r_has_property-1
+646. sédimentation de la vase | r_has_property-1
+647. accumulation des déchets | r_has_property-1
+648. dispersion du pollen | r_has_property-1
+649. concentration de l'essence | r_has_property-1
+650. dilution de l'alcool | r_has_property-1
+651. douceur du velours | r_has_property-1
+652. rugosité de l'écorce | r_has_property-1
+653. lissé de la soie | r_has_property-1
+654. aspérité de la lime | r_has_property-1
+655. mollesse de l'oreiller | r_has_property-1
+656. dureté de la pierre | r_has_property-1
+657. élasticité du caoutchouc | r_has_property-1
+658. rigidité de l'acier | r_has_property-1
+659. flexibilité de l'osier | r_has_property-1
+660. cassant du verre | r_has_property-1
+661. plasticité de l'argile | r_has_property-1
+662. fluidité de l'huile | r_has_property-1
+663. viscosité du miel | r_has_property-1
+664. liquidité de l'eau | r_has_property-1
+665. solidité du roc | r_has_property-1
+666. fragilité de l'œuf | r_has_property-1
+667. résistance du diamant | r_has_property-1
+668. transparence du cristal | r_has_property-1
+669. opacité du métal | r_has_property-1
+670. translucidité du jade | r_has_property-1
+671. luminosité de la perle | r_has_property-1
+672. brillance de l'or | r_has_property-1
+673. matité de l'argile | r_has_property-1
+674. éclat du soleil | r_has_property-1
+675. ternissure du cuivre | r_has_property-1
+676. scintillement de la paillette | r_has_property-1
+677. miroitement de l'eau | r_has_property-1
+678. chatoiement de la soie | r_has_property-1
+679. irisé de la bulle | r_has_property-1
+680. opalescence de la nacre | r_has_property-1
+681. phosphorescence de la mer | r_has_property-1
+682. luminescence du ver | r_has_property-1
+683. fluorescence du minéral | r_has_property-1
+684. incandescence du fer | r_has_property-1
+685. blancheur de la neige | r_has_property-1
+686. noirceur du charbon | r_has_property-1
+687. rougeur du sang | r_has_property-1
+688. verdeur de l'herbe | r_has_property-1
+689. bleuté du ciel | r_has_property-1
+690. jaunissement des feuilles | r_has_property-1
+691. brunissement du pain | r_has_property-1
+692. grisaille du temps | r_has_property-1
+693. coloration de l'automne | r_has_property-1
+694. décoloration du tissu | r_has_property-1
+695. teinte de l'aquarelle | r_has_property-1
+696. nuance du pastel | r_has_property-1
+697. ton de la voix | r_has_property-1
+698. timbre de l'instrument | r_has_property-1
+699. sonorité de la cloche | r_has_property-1
+700. résonance de l'écho | r_has_property-1
+701. harmonie de l'accord | r_has_property-1
+702. dissonance de la note | r_has_property-1
+703. mélodie du chant | r_has_property-1
+704. cacophonie du bruit | r_has_property-1
+705. silence de la nuit | r_has_property-1
+706. vacarme de l'usine | r_has_property-1
+707. murmure du vent | r_has_property-1
+708. rugissement du lion | r_has_property-1
+709. sifflement du serpent | r_has_property-1
+710. gazouillment de l'oiseau | r_has_property-1
+711. bourdonnement de l'abeille | r_has_property-1
+712. craquement du bois | r_has_property-1
+713. grincement de la porte | r_has_property-1
+714. claquement du fouet | r_has_property-1
+715. tintement de la cloche | r_has_property-1
+716. sonnerie du téléphone | r_has_property-1
+717. carillon de l'église | r_has_property-1
+718. fracas de l'orage | r_has_property-1
+719. grondement du tonnerre | r_has_property-1
+720. chuintement de la vapeur | r_has_property-1
+721. bruissement des feuilles | r_has_property-1
+722. clapotis des vagues | r_has_property-1
+723. gargouillis de l'eau | r_has_property-1
+724. bouillonnement de la source | r_has_property-1
+725. parfum de la rose | r_has_property-1
+726. puanteur de l'égout | r_has_property-1
+727. arôme du café | r_has_property-1
+728. fétidité du cadavre | r_has_property-1
+729. fragrance du jasmin | r_has_property-1
+730. pestilence de la charogne | r_has_property-1
+731. senteur de la forêt | r_has_property-1
+732. empuantissement de l'air | r_has_property-1
+733. embaumement de l'encens | r_has_property-1
+734. effluves du printemps | r_has_property-1
+735. relents de l'alcool | r_has_property-1
+736. émanations du marais | r_has_property-1
+737. exhalaisons de la terre | r_has_property-1
+738. bouffées du vent | r_has_property-1
+739. saveur du fruit | r_has_property-1
+740. amertume de l'absinthe | r_has_property-1
+741. douceur du miel | r_has_property-1
+742. acidité du citron | r_has_property-1
+743. âcreté de la fumée | r_has_property-1
+744. fadeur de l'eau | r_has_property-1
+745. piquant du piment | r_has_property-1
+746. salé de la mer | r_has_property-1
+747. sucré du bonbon | r_has_property-1
+748. épicé du curry | r_has_property-1
+749. relevé de la moutarde | r_has_property-1
+750. insipidité du bouillon | r_has_property-1
+751. tendresse de la mère | r_has_property-1
+752. dureté du père | r_has_property-1
+753. affection de l'ami | r_has_property-1
+754. indifférence de l'étranger | r_has_property-1
+755. amour de l'épouse | r_has_property-1
+756. haine de l'ennemi | r_has_property-1
+757. passion de l'amoureux | r_has_property-1
+758. tiédeur du mari | r_has_property-1
+759. ardeur de la jeunesse | r_has_property-1
+760. froideur de l'âge | r_has_property-1
+761. chaleur de l'accueil | r_has_property-1
+762. glaciale de la réception | r_has_property-1
+763. cordialité de l'hôte | r_has_property-1
+764. hostilité du maître | r_has_property-1
+765. bienveillance du juge | r_has_property-1
+766. malveillance du témoin | r_has_property-1
+767. générosité du donateur | r_has_property-1
+768. avarice de l'usurier | r_has_property-1
+769. largesse du prince | r_has_property-1
+770. pingrerie du bourgeois | r_has_property-1
+771. munificence du mécène | r_has_property-1
+772. ladrerie du grippe-sou | r_has_property-1
+773. prodigalité du fils | r_has_property-1
+774. économie de la mère | r_has_property-1
+775. gaspillage de l'héritier | r_has_property-1
+776. épargne de la fourmi | r_has_property-1
+777. prévoyance du sage | r_has_property-1
+778. imprévoyance de l'enfant | r_has_property-1
+779. prudence de l'ancien | r_has_property-1
+780. témérité du jeune | r_has_property-1
+781. audace de l'aventurier | r_has_property-1
+782. pusillanimité du peureux | r_has_property-1
+783. bravoure du soldat | r_has_property-1
+784. couardise du lâche | r_has_property-1
+785. vaillance du héros | r_has_property-1
+786. poltronnerie du pleutre | r_has_property-1
+787. intrépidité du dompteur | r_has_property-1
+788. crainte de la souris | r_has_property-1
+789. assurance de l'expert | r_has_property-1
+790. timidité de la jeune fille | r_has_property-1
+791. confiance de l'ami | r_has_property-1
+792. méfiance de l'ennemi | r_has_property-1
+793. sûreté de soi | r_has_property-1
+794. doute de l'esprit | r_has_property-1
+795. certitude de la foi | r_has_property-1
+796. incertitude du lendemain | r_has_property-1
+797. espoir de l'avenir | r_has_property-1
+798. désespoir du présent | r_has_property-1
+799. optimisme de la jeunesse | r_has_property-1
+800. pessimisme de l'âge | r_has_property-1
+801. joie de vivre | r_has_property-1
+802. spleen de l'automne | r_has_property-1
+803. gaieté de l'enfant | r_has_property-1
+804. mélancolie du poète | r_has_property-1
+805. allégresse de la fête | r_has_property-1
+806. tristesse de l'adieu | r_has_property-1
+807. enjouement de l'ami | r_has_property-1
+808. morosité du malade | r_has_property-1
+809. enthousiasme du novice | r_has_property-1
+810. dégoût du blasé | r_has_property-1
+811. émerveillement de l'innocent | r_has_property-1
+812. cynisme du vieux | r_has_property-1
+813. naïveté de l'enfance | r_has_property-1
+814. perversité de l'adulte | r_has_property-1
+815. innocence de l'agneau | r_has_property-1
+816. malice du renard | r_has_property-1
+817. candeur de la jeune fille | r_has_property-1
+818. roublardise du marchand | r_has_property-1
+819. simplicité de l'artisan | r_has_property-1
+820. sophistication du mondain | r_has_property-1
+821. rusticité du campagnard | r_has_property-1
+822. urbanité du citadin | r_has_property-1
+823. sauvagerie du primitif | r_has_property-1
+824. civilisation de l'homme | r_has_property-1
+825. barbarie du conquérant | r_has_property-1
+826. culture de l'élite | r_has_property-1
+827. inculture de la masse | r_has_property-1
+828. raffinement de l'esthète | r_has_property-1
+829. grossièreté du rustre | r_has_property-1
+830. délicatesse de l'âme | r_has_property-1
+831. brutalité de la bête | r_has_property-1
+832. sensibilité du poète | r_has_property-1
+833. insensibilité du bourreau | r_has_property-1
+834. susceptibilité de l'artiste | r_has_property-1
+835. indifférence du philistin | r_has_property-1
+836. émotivité de la femme | r_has_property-1
+837. impassibilité de l'homme | r_has_property-1
+838. nervosité du cheval | r_has_property-1
+839. placidité de la vache | r_has_property-1
+840. excitabilité du sang | r_has_property-1
+841. flegme de l'anglais | r_has_property-1
+842. vivacité de l'esprit | r_has_property-1
+843. atonie du corps | r_has_property-1
+844. dynamisme de l'action | r_has_property-1
+845. léthargie du sommeil | r_has_property-1
+846. énergie de la jeunesse | r_has_property-1
+847. apathie de la vieillesse | r_has_property-1
+848. vitalité de l'organisme | r_has_property-1
+849. langueur de l'âme | r_has_property-1
+850. vigueur de la santé | r_has_property-1
+851. discipline du militaire | r_has_property-1
+852. anarchie de l'artiste | r_has_property-1
+853. méthode du scientifique | r_has_property-1
+854. désordre de l'enfant | r_has_property-1
+855. organisation du chef | r_has_property-1
+856. chaos de la situation | r_has_property-1
+857. rigueur du juge | r_has_property-1
+858. laxisme du parent | r_has_property-1
+859. sévérité du maître | r_has_property-1
+860. indulgence de la grand-mère | r_has_property-1
+861. fermeté de la décision | r_has_property-1
+862. mollesse de l'attitude | r_has_property-1
+863. détermination de l'esprit | r_has_property-1
+864. hésitation du caractère | r_has_property-1
+865. résolution de l'homme | r_has_property-1
+866. irrésolution de la femme | r_has_property-1
+867. constance de l'amour | r_has_property-1
+868. inconstance du cœur | r_has_property-1
+869. fidélité du chien | r_has_property-1
+870. versatilité du chat | r_has_property-1
+871. loyauté du serviteur | r_has_property-1
+872. déloyauté du traître | r_has_property-1
+873. droiture de l'âme | r_has_property-1
+874. tortuosité de l'esprit | r_has_property-1
+875. franchise du regard | r_has_property-1
+876. sournoiserie du geste | r_has_property-1
+877. sincérité de l'aveu | r_has_property-1
+878. hypocrisie du discours | r_has_property-1
+879. vérité de l'enfant | r_has_property-1
+880. mensonge de l'adulte | r_has_property-1
+881. authenticité de l'être | r_has_property-1
+882. artifice de la comédie | r_has_property-1
+883. naturel de l'expression | r_has_property-1
+884. affectation du maintien | r_has_property-1
+885. spontanéité de la réaction | r_has_property-1
+886. calcul de l'attitude | r_has_property-1
+887. impulsivité du tempérament | r_has_property-1
+888. réflexion de l'intelligence | r_has_property-1
+889. précipitation de la jeunesse | r_has_property-1
+890. prudence de l'expérience | r_has_property-1
+891. témérité de l'ignorance | r_has_property-1
+892. circonspection du sage | r_has_property-1
+893. audace de l'innovateur | r_has_property-1
+894. pusillanimité du conformiste | r_has_property-1
+895. hardiesse du pionnier | r_has_property-1
+896. timidité du suiveur | r_has_property-1
+897. bravoure du héros | r_has_property-1
+898. couardise du pleutre | r_has_property-1
+899. intrépidité de l'explorateur | r_has_property-1
+900. poltronnerie du lâche | r_has_property-1
+901. vaillance du combattant | r_has_property-1
+902. défaillance du faible | r_has_property-1
+903. résistance de l'opprimé | r_has_property-1
+904. soumission de l'esclave | r_has_property-1
+905. rébellion du révolté | r_has_property-1
+906. obéissance de l'enfant | r_has_property-1
+907. insubordination du rebelle | r_has_property-1
+908. docilité de l'élève | r_has_property-1
+909. indocilité de l'adolescent | r_has_property-1
+910. malléabilité de l'argile | r_has_property-1
+911. rigidité du système | r_has_property-1
+912. flexibilité de l'esprit | r_has_property-1
+913. intransigeance du dogme | r_has_property-1
+914. tolérance de l'âme | r_has_property-1
+915. fanatisme de l'esprit | r_has_property-1
+916. modération du sage | r_has_property-1
+917. extrémisme du radical | r_has_property-1
+918. mesure de l'acte | r_has_property-1
+919. démesure de la passion | r_has_property-1
+920. équilibre de la raison | r_has_property-1
+921. déséquilibre de l'émotion | r_has_property-1
+922. pondération du jugement | r_has_property-1
+923. emportement de la colère | r_has_property-1
+924. calme de l'esprit | r_has_property-1
+925. agitation du cœur | r_has_property-1
+926. sérénité de l'âme | r_has_property-1
+927. trouble de la conscience | r_has_property-1
+928. paix intérieure | r_has_property-1
+929. guerre des sentiments | r_has_property-1
+930. harmonie de l'être | r_has_property-1
+931. discord de l'âme | r_has_property-1
+932. unité de la personne | r_has_property-1
+933. division de l'esprit | r_has_property-1
+934. cohérence du caractère | r_has_property-1
+935. incohérence du comportement | r_has_property-1
+936. logique de l'action | r_has_property-1
+937. absurdité de la conduite | r_has_property-1
+938. rationalité de l'approche | r_has_property-1
+939. irrationalité de la peur | r_has_property-1
+940. sagesse de l'âge | r_has_property-1
+941. folie de la jeunesse | r_has_property-1
+942. maturité de l'esprit | r_has_property-1
+943. puérilité de l'attitude | r_has_property-1
+944. gravité de la situation | r_has_property-1
+945. légèreté de l'humeur | r_has_property-1
+946. profondeur de la pensée | r_has_property-1
+947. superficialité du propos | r_has_property-1
+948. substance de l'idée | r_has_property-1
+949. vacuité de l'esprit | r_has_property-1
+950. plénitude de l'âme | r_has_property-1
+951. spiritualité de l'âme | r_has_property-1
+952. matérialisme de l'époque | r_has_property-1
+953. mysticisme de l'extase | r_has_property-1
+954. rationalisme de la science | r_has_property-1
+955. idéalisme de la jeunesse | r_has_property-1
+956. réalisme de l'expérience | r_has_property-1
+957. romantisme du cœur | r_has_property-1
+958. classicisme de l'art | r_has_property-1
+959. modernité de l'approche | r_has_property-1
+960. traditionalisme de l'école | r_has_property-1
+961. progressisme de l'idée | r_has_property-1
+962. conservatisme du parti | r_has_property-1
+963. libéralisme de l'esprit | r_has_property-1
+964. autoritarisme du régime | r_has_property-1
+965. démocratisme de l'institution | r_has_property-1
+966. totalitarisme de l'État | r_has_property-1
+967. individualisme de l'artiste | r_has_property-1
+968. collectivisme de la société | r_has_property-1
+969. humanisme de la pensée | r_has_property-1
+970. nihilisme de l'époque | r_has_property-1
+971. existentialisme de la philosophie | r_has_property-1
+972. essentialisme de la doctrine | r_has_property-1
+973. relativisme de l'opinion | r_has_property-1
+974. absolutisme de la vérité | r_has_property-1
+975. scepticisme de l'intelligence | r_has_property-1
+976. dogmatisme de la foi | r_has_property-1
+977. pragmatisme de l'action | r_has_property-1
+978. utopisme du rêve | r_has_property-1
+979. réalisme de la politique | r_has_property-1
+980. idéalisme de la morale | r_has_property-1
+981. cynisme de l'expérience | r_has_property-1
+982. naïveté de l'innocence | r_has_property-1
+983. sagesse de la tradition | r_has_property-1
+984. innovation de l'esprit | r_has_property-1
+985. créativité de l'imagination | r_has_property-1
+986. stérilité de l'imitation | r_has_property-1
+987. originalité de la pensée | r_has_property-1
+988. banalité du lieu commun | r_has_property-1
+989. profondeur de l'analyse | r_has_property-1
+990. superficialité de l'examen | r_has_property-1
+991. perspicacité de l'observation | r_has_property-1
+992. myopie de la vision | r_has_property-1
+993. clairvoyance de l'intuition | r_has_property-1
+994. aveuglement de la passion | r_has_property-1
+995. lucidité de la raison | r_has_property-1
+996. confusion de l'esprit | r_has_property-1
+997. clarté de la conscience | r_has_property-1
+998. obscurité de l'inconscient | r_has_property-1
+999. évidence de la vérité | r_has_property-1
+1000. mystère de l'existence | r_has_property-1

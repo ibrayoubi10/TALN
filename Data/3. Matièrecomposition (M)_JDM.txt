@@ -1,0 +1,1000 @@
+1. bague d'or | r_objet>matière
+2. épée de fer | r_objet>matière
+3. tuyau de cuivre | r_objet>matière
+4. casque d'acier | r_objet>matière
+5. bracelet d'argent | r_objet>matière
+6. clé de bronze | r_objet>matière
+7. pièce de platine | r_objet>matière
+8. fil d'aluminium | r_objet>matière
+9. sculpture de laiton | r_objet>matière
+10. chaîne de titane | r_objet>matière
+11. médaille d'or | r_objet>matière
+12. ressort d'acier | r_objet>matière
+13. boîte de fer-blanc | r_objet>matière
+14. gobelet d'étain | r_objet>matière
+15. bouton de cuivre | r_objet>matière
+16. pendentif d'argent | r_objet>matière
+17. grillage de fer | r_objet>matière
+18. plaque d'aluminium | r_objet>matière
+19. statue de bronze | r_objet>matière
+20. montre d'or | r_objet>matière
+21. poignée de laiton | r_objet>matière
+22. casserole d'inox | r_objet>matière
+23. fourchette d'argent | r_objet>matière
+24. couteau d'acier | r_objet>matière
+25. boucle de fer | r_objet>matière
+26. table de chêne | r_objet>matière
+27. coffre de pin | r_objet>matière
+28. porte d'acajou | r_objet>matière
+29. plancher de hêtre | r_objet>matière
+30. armoire de sapin | r_objet>matière
+31. chaise d'ébène | r_objet>matière
+32. banc de tilleul | r_objet>matière
+33. parquet de bambou | r_objet>matière
+34. étagère de merisier | r_objet>matière
+35. bureau de noyer | r_objet>matière
+36. lit de frêne | r_objet>matière
+37. volet de châtaignier | r_objet>matière
+38. poutre de cèdre | r_objet>matière
+39. cloison de contreplaqué | r_objet>matière
+40. escalier de teck | r_objet>matière
+41. tonneau de chêne | r_objet>matière
+42. violon d'épicéa | r_objet>matière
+43. guitare de palissandre | r_objet>matière
+44. flûte de bambou | r_objet>matière
+45. piano d'ébène | r_objet>matière
+46. tambour de bouleau | r_objet>matière
+47. manche de frêne | r_objet>matière
+48. crosse de noyer | r_objet>matière
+49. canne de bambou | r_objet>matière
+50. cadre de pin | r_objet>matière
+51. mur de granit | r_objet>matière
+52. statue de marbre | r_objet>matière
+53. bijou de diamant | r_objet>matière
+54. vase d'onyx | r_objet>matière
+55. collier de perles | r_objet>matière
+56. bague de rubis | r_objet>matière
+57. pendentif d'émeraude | r_objet>matière
+58. bracelet de jade | r_objet>matière
+59. sculpture d'albâtre | r_objet>matière
+60. fontaine de travertin | r_objet>matière
+61. escalier d'ardoise | r_objet>matière
+62. cheminée de grès | r_objet>matière
+63. sol de basalte | r_objet>matière
+64. colonne de calcaire | r_objet>matière
+65. pavé de porphyre | r_objet>matière
+66. dalle de schiste | r_objet>matière
+67. ornement d'obsidienne | r_objet>matière
+68. vase de porcelaine | r_objet>matière
+69. bol de faïence | r_objet>matière
+70. assiette de grès | r_objet>matière
+71. tasse de céramique | r_objet>matière
+72. pot d'argile | r_objet>matière
+73. tuile de terre cuite | r_objet>matière
+74. brique d'argile | r_objet>matière
+75. carreau de carrelage | r_objet>matière
+76. robe de soie | r_objet>matière
+77. manteau de laine | r_objet>matière
+78. chemise de coton | r_objet>matière
+79. pantalon de lin | r_objet>matière
+80. pull de cachemire | r_objet>matière
+81. écharpe de velours | r_objet>matière
+82. rideau de satin | r_objet>matière
+83. nappe de dentelle | r_objet>matière
+84. coussin de cuir | r_objet>matière
+85. tapis de chanvre | r_objet>matière
+86. voile de mousseline | r_objet>matière
+87. cape de feutre | r_objet>matière
+88. gant de daim | r_objet>matière
+89. chaussette de laine | r_objet>matière
+90. mouchoir de soie | r_objet>matière
+91. drap de percale | r_objet>matière
+92. serviette d'éponge | r_objet>matière
+93. bandage de gaze | r_objet>matière
+94. corde de chanvre | r_objet>matière
+95. filet de nylon | r_objet>matière
+96. sac de jute | r_objet>matière
+97. bâche de plastique | r_objet>matière
+98. parasol de toile | r_objet>matière
+99. hamac de coton | r_objet>matière
+100. voile de lin | r_objet>matière
+101. verre de cristal | r_objet>matière
+102. miroir de verre | r_objet>matière
+103. vitre de plexiglas | r_objet>matière
+104. bouteille de verre | r_objet>matière
+105. flacon de cristal | r_objet>matière
+106. carafe de verre | r_objet>matière
+107. vase de cristal | r_objet>matière
+108. lampe de verre | r_objet>matière
+109. lustre de cristal | r_objet>matière
+110. fenêtre de verre | r_objet>matière
+111. aquarium de verre | r_objet>matière
+112. microscope de verre | r_objet>matière
+113. lunettes de verre | r_objet>matière
+114. prisme de cristal | r_objet>matière
+115. boule de cristal | r_objet>matière
+116. figurine de verre | r_objet>matière
+117. perle de verre | r_objet>matière
+118. tube de verre | r_objet>matière
+119. ampoule de verre | r_objet>matière
+120. globe de cristal | r_objet>matière
+121. jouet de plastique | r_objet>matière
+122. sac de polyéthylène | r_objet>matière
+123. chaise de polypropylène | r_objet>matière
+124. bouteille de PET | r_objet>matière
+125. tuyau de PVC | r_objet>matière
+126. récipient de polystyrène | r_objet>matière
+127. film de cellophane | r_objet>matière
+128. corde de nylon | r_objet>matière
+129. brosse de nylon | r_objet>matière
+130. peigne de plastique | r_objet>matière
+131. règle de plastique | r_objet>matière
+132. boîte de polycarbonate | r_objet>matière
+133. planche de plexiglas | r_objet>matière
+134. gant de latex | r_objet>matière
+135. pneu de caoutchouc | r_objet>matière
+136. semelle de caoutchouc | r_objet>matière
+137. joint d'étanchéité de silicone | r_objet>matière
+138. matelas de mousse | r_objet>matière
+139. isolant de polystyrène | r_objet>matière
+140. revêtement de vinyle | r_objet>matière
+141. livre de papier | r_objet>matière
+142. boîte de carton | r_objet>matière
+143. carte de bristol | r_objet>matière
+144. affiche de papier | r_objet>matière
+145. emballage de carton | r_objet>matière
+146. enveloppe de papier | r_objet>matière
+147. cahier de papier | r_objet>matière
+148. journal de papier | r_objet>matière
+149. sac de papier | r_objet>matière
+150. filtre de papier | r_objet>matière
+151. mouchoir de papier | r_objet>matière
+152. serviette de papier | r_objet>matière
+153. nappe de papier | r_objet>matière
+154. gobelet de carton | r_objet>matière
+155. assiette de carton | r_objet>matière
+156. masque de papier | r_objet>matière
+157. décoration de papier | r_objet>matière
+158. fleur de papier | r_objet>matière
+159. origami de papier | r_objet>matière
+160. éventail de papier | r_objet>matière
+161. miel d'abeille | r_objet>matière
+162. lait de vache | r_objet>matière
+163. fromage de lait | r_objet>matière
+164. beurre de crème | r_objet>matière
+165. huile d'olive | r_objet>matière
+166. vinaigre de vin | r_objet>matière
+167. sucre de canne | r_objet>matière
+168. farine de blé | r_objet>matière
+169. pain de seigle | r_objet>matière
+170. biscuit d'avoine | r_objet>matière
+171. chocolat de cacao | r_objet>matière
+172. confiture de fruits | r_objet>matière
+173. gelée de pomme | r_objet>matière
+174. sirop d'érable | r_objet>matière
+175. sauce de tomate | r_objet>matière
+176. pâte de sésame | r_objet>matière
+177. crème de lait | r_objet>matière
+178. yaourt de lait | r_objet>matière
+179. glace de crème | r_objet>matière
+180. sorbet de fruit | r_objet>matière
+181. mur de béton | r_objet>matière
+182. toit d'ardoise | r_objet>matière
+183. fondation de béton | r_objet>matière
+184. charpente de bois | r_objet>matière
+185. isolation de laine | r_objet>matière
+186. cloison de placo | r_objet>matière
+187. revêtement de crépi | r_objet>matière
+188. gouttière de zinc | r_objet>matière
+189. tuile d'argile | r_objet>matière
+190. bardage de bois | r_objet>matière
+191. terrasse de composite | r_objet>matière
+192. escalier de béton | r_objet>matière
+193. rambarde de fer | r_objet>matière
+194. portail d'acier | r_objet>matière
+195. clôture de grillage | r_objet>matière
+196. allée de gravier | r_objet>matière
+197. piscine de béton | r_objet>matière
+198. pergola de bois | r_objet>matière
+199. abri de métal | r_objet>matière
+200. serre de verre | r_objet>matière
+201. couronne d'or | r_objet>matière
+202. sceptre d'argent | r_objet>matière
+203. tiare de platine | r_objet>matière
+204. collier de perles | r_objet>matière
+205. bague de saphir | r_objet>matière
+206. broche de diamant | r_objet>matière
+207. manchette d'or | r_objet>matière
+208. épingle d'argent | r_objet>matière
+209. chaîne de platine | r_objet>matière
+210. médaillon d'or | r_objet>matière
+211. alliance d'or | r_objet>matière
+212. gourmette d'argent | r_objet>matière
+213. jonc de platine | r_objet>matière
+214. créoles d'or | r_objet>matière
+215. dormeuses d'argent | r_objet>matière
+216. rivière de diamants | r_objet>matière
+217. parure d'émeraudes | r_objet>matière
+218. sertissure d'or | r_objet>matière
+219. fermoir d'argent | r_objet>matière
+220. chaînette de platine | r_objet>matière
+221. sac de cuir | r_objet>matière
+222. chaussure de cuir | r_objet>matière
+223. ceinture de cuir | r_objet>matière
+224. veste de cuir | r_objet>matière
+225. gant de cuir | r_objet>matière
+226. portefeuille de cuir | r_objet>matière
+227. reliure de cuir | r_objet>matière
+228. fauteuil de cuir | r_objet>matière
+229. canapé de cuir | r_objet>matière
+230. sellerie de cuir | r_objet>matière
+231. harnais de cuir | r_objet>matière
+232. fouet de cuir | r_objet>matière
+233. étui de cuir | r_objet>matière
+234. holster de cuir | r_objet>matière
+235. manchon de fourrure | r_objet>matière
+236. manteau de fourrure | r_objet>matière
+237. chapeau de feutre | r_objet>matière
+238. botte de cuir | r_objet>matière
+239. sandale de cuir | r_objet>matière
+240. mocassin de daim | r_objet>matière
+241. voile de coton | r_objet>matière
+242. bâche de toile | r_objet>matière
+243. tente de nylon | r_objet>matière
+244. sac de couchage de duvet | r_objet>matière
+245. matelas de laine | r_objet>matière
+246. couverture de laine | r_objet>matière
+247. plaid de cachemire | r_objet>matière
+248. châle de mohair | r_objet>matière
+249. poncho de laine | r_objet>matière
+250. gilet de laine | r_objet>matière
+251. cardigan de coton | r_objet>matière
+252. polo de coton | r_objet>matière
+253. jean de denim | r_objet>matière
+254. short de lin | r_objet>matière
+255. bermuda de coton | r_objet>matière
+256. maillot de lycra | r_objet>matière
+257. combinaison de néoprène | r_objet>matière
+258. parka de polyester | r_objet>matière
+259. doudoune de duvet | r_objet>matière
+260. imperméable de Gore-Tex | r_objet>matière
+261. planche de contreplaqué | r_objet>matière
+262. panneau d'aggloméré | r_objet>matière
+263. cloison de placoplâtre | r_objet>matière
+264. isolation de polystyrène | r_objet>matière
+265. membrane d'étanchéité | r_objet>matière
+266. géotextile de polyester | r_objet>matière
+267. composite de carbone | r_objet>matière
+268. fibre de verre | r_objet>matière
+269. résine époxy | r_objet>matière
+270. mousse polyuréthane | r_objet>matière
+271. film plastique | r_objet>matière
+272. adhésif acrylique | r_objet>matière
+273. peinture acrylique | r_objet>matière
+274. vernis polyuréthane | r_objet>matière
+275. colle époxy | r_objet>matière
+276. mastic silicone | r_objet>matière
+277. joint polyuréthane | r_objet>matière
+278. étanchéité bitume | r_objet>matière
+279. protection téflon | r_objet>matière
+280. revêtement céramique | r_objet>matière
+281. marteau d'acier | r_objet>matière
+282. scie de métal | r_objet>matière
+283. clou de fer | r_objet>matière
+284. vis d'acier | r_objet>matière
+285. boulon d'acier | r_objet>matière
+286. écrou de laiton | r_objet>matière
+287. rondelle d'acier | r_objet>matière
+288. lime d'acier | r_objet>matière
+289. râpe d'acier | r_objet>matière
+290. burin d'acier | r_objet>matière
+291. ciseau d'acier | r_objet>matière
+292. tournevis d'acier | r_objet>matière
+293. pince d'acier | r_objet>matière
+294. tenaille d'acier | r_objet>matière
+295. clé d'acier | r_objet>matière
+296. niveau d'aluminium | r_objet>matière
+297. règle d'acier | r_objet>matière
+298. équerre d'acier | r_objet>matière
+299. compas d'acier | r_objet>matière
+300. étau d'acier | r_objet>matière
+301. couteau d'acier | r_objet>matière
+302. fourchette d'inox | r_objet>matière
+303. cuillère d'argent | r_objet>matière
+304. louche d'inox | r_objet>matière
+305. spatule de bois | r_objet>matière
+306. planche de bois | r_objet>matière
+307. saladier de verre | r_objet>matière
+308. bol de porcelaine | r_objet>matière
+309. assiette de faïence | r_objet>matière
+310. plat de grès | r_objet>matière
+311. casserole d'aluminium | r_objet>matière
+312. poêle de fer | r_objet>matière
+313. faitout d'acier | r_objet>matière
+314. marmite de fonte | r_objet>matière
+315. cocotte de fonte | r_objet>matière
+316. wok d'acier | r_objet>matière
+317. passoire d'inox | r_objet>matière
+318. chinois d'inox | r_objet>matière
+319. fouet d'inox | r_objet>matière
+320. rouleau de bois | r_objet>matière
+321. chaise de rotin | r_objet>matière
+322. fauteuil de cuir | r_objet>matière
+323. canapé de tissu | r_objet>matière
+324. table de marbre | r_objet>matière
+325. bureau d'acajou | r_objet>matière
+326. armoire de pin | r_objet>matière
+327. commode de merisier | r_objet>matière
+328. lit de fer | r_objet>matière
+329. matelas de ressorts | r_objet>matière
+330. oreiller de plume | r_objet>matière
+331. coussin de mousse | r_objet>matière
+332. rideau de lin | r_objet>matière
+333. store de bambou | r_objet>matière
+334. tapis de laine | r_objet>matière
+335. moquette de nylon | r_objet>matière
+336. parquet de chêne | r_objet>matière
+337. carrelage de grès | r_objet>matière
+338. papier peint | r_objet>matière
+339. peinture acrylique | r_objet>matière
+340. lambris de bois | r_objet>matière
+341. carrosserie d'acier | r_objet>matière
+342. châssis d'aluminium | r_objet>matière
+343. moteur de fonte | r_objet>matière
+344. pneu de caoutchouc | r_objet>matière
+345. jante d'aluminium | r_objet>matière
+346. pare-brise de verre | r_objet>matière
+347. siège de cuir | r_objet>matière
+348. volant de cuir | r_objet>matière
+349. pédale d'acier | r_objet>matière
+350. frein de fonte | r_objet>matière
+351. amortisseur d'acier | r_objet>matière
+352. ressort d'acier | r_objet>matière
+353. cardan d'acier | r_objet>matière
+354. transmission d'acier | r_objet>matière
+355. échappement d'inox | r_objet>matière
+356. réservoir d'acier | r_objet>matière
+357. radiateur d'aluminium | r_objet>matière
+358. batterie de plomb | r_objet>matière
+359. phare de verre | r_objet>matière
+360. calandre de chrome | r_objet>matière
+361. circuit de silicium | r_objet>matière
+362. puce de silicium | r_objet>matière
+363. processeur de silicium | r_objet>matière
+364. mémoire de silicium | r_objet>matière
+365. écran de verre | r_objet>matière
+366. clavier de plastique | r_objet>matière
+367. souris de plastique | r_objet>matière
+368. câble de cuivre | r_objet>matière
+369. connecteur de plastique | r_objet>matière
+370. boîtier de métal | r_objet>matière
+371. carte de fibre | r_objet>matière
+372. antenne de métal | r_objet>matière
+373. haut-parleur de papier | r_objet>matière
+374. micro de métal | r_objet>matière
+375. capteur de silicium | r_objet>matière
+376. LED de silicium | r_objet>matière
+377. transistor de silicium | r_objet>matière
+378. résistance de carbone | r_objet>matière
+379. condensateur de céramique | r_objet>matière
+380. bobine de cuivre | r_objet>matière
+381. sculpture de bronze | r_objet>matière
+382. peinture d'huile | r_objet>matière
+383. toile de lin | r_objet>matière
+384. cadre de bois | r_objet>matière
+385. pastel de craie | r_objet>matière
+386. aquarelle de gomme | r_objet>matière
+387. fusain de carbone | r_objet>matière
+388. crayon de graphite | r_objet>matière
+389. pinceau de soie | r_objet>matière
+390. palette de bois | r_objet>matière
+391. chevalet de bois | r_objet>matière
+392. vase de céramique | r_objet>matière
+393. figurine de porcelaine | r_objet>matière
+394. masque de plâtre | r_objet>matière
+395. moulage de bronze | r_objet>matière
+396. gravure de cuivre | r_objet>matière
+397. lithographie de pierre | r_objet>matière
+398. sérigraphie d'encre | r_objet>matière
+399. collage de papier | r_objet>matière
+400. mobile de métal | r_objet>matière
+401. housse de coton | r_objet>matière
+402. taie d'oreiller de soie | r_objet>matière
+403. drap de lin | r_objet>matière
+404. couette de duvet | r_objet>matière
+405. couverture de mohair | r_objet>matière
+406. plaid de cachemire | r_objet>matière
+407. jeté de laine | r_objet>matière
+408. nappe de dentelle | r_objet>matière
+409. set de table de lin | r_objet>matière
+410. serviette de coton | r_objet>matière
+411. torchon de lin | r_objet>matière
+412. gant de toilette d'éponge | r_objet>matière
+413. peignoir d'éponge | r_objet>matière
+414. serviette de bain d'éponge | r_objet>matière
+415. tapis de bain de coton | r_objet>matière
+416. rideau de douche de plastique | r_objet>matière
+417. store de bambou | r_objet>matière
+418. voilage de voile | r_objet>matière
+419. embrasse de soie | r_objet>matière
+420. galon de soie | r_objet>matière
+421. vannerie d'osier | r_objet>matière
+422. panier de rotin | r_objet>matière
+423. natte de paille | r_objet>matière
+424. chapeau de paille | r_objet>matière
+425. éventail de bambou | r_objet>matière
+426. parasol de bambou | r_objet>matière
+427. canne de bambou | r_objet>matière
+428. flûte de bambou | r_objet>matière
+429. baguette de bambou | r_objet>matière
+430. tamis de bambou | r_objet>matière
+431. balai de brindilles | r_objet>matière
+432. brosse de soies | r_objet>matière
+433. pinceau de poils | r_objet>matière
+434. plume d'oie | r_objet>matière
+435. duvet de canard | r_objet>matière
+436. crin de cheval | r_objet>matière
+437. laine de mouton | r_objet>matière
+438. mohair de chèvre | r_objet>matière
+439. cachemire de chèvre | r_objet>matière
+440. alpaga de lama | r_objet>matière
+441. boîte de carton | r_objet>matière
+442. sac de papier | r_objet>matière
+443. sachet de plastique | r_objet>matière
+444. film de polyéthylène | r_objet>matière
+445. bulles de plastique | r_objet>matière
+446. mousse de calage | r_objet>matière
+447. carton de protection | r_objet>matière
+448. emballage de polystyrène | r_objet>matière
+449. palette de bois | r_objet>matière
+450. caisse de bois | r_objet>matière
+451. fût de métal | r_objet>matière
+452. bidon de plastique | r_objet>matière
+453. jerrycan de plastique | r_objet>matière
+454. bouteille de verre | r_objet>matière
+455. flacon de plastique | r_objet>matière
+456. tube de plastique | r_objet>matière
+457. pot de verre | r_objet>matière
+458. bocal de verre | r_objet>matière
+459. conserve de métal | r_objet>matière
+460. barquette d'aluminium | r_objet>matière
+461. savon de glycérine | r_objet>matière
+462. shampoing de kératine | r_objet>matière
+463. crème de lanoline | r_objet>matière
+464. lotion d'aloès | r_objet>matière
+465. parfum d'alcool | r_objet>matière
+466. rouge de carmine | r_objet>matière
+467. mascara de cire | r_objet>matière
+468. poudre de talc | r_objet>matière
+469. fond de teint de silicone | r_objet>matière
+470. vernis de résine | r_objet>matière
+471. lime de carton | r_objet>matière
+472. brosse de soies | r_objet>matière
+473. peigne de corne | r_objet>matière
+474. miroir de verre | r_objet>matière
+475. rasoir d'acier | r_objet>matière
+476. lame d'acier | r_objet>matière
+477. mousse de savon | r_objet>matière
+478. gel d'aloès | r_objet>matière
+479. huile d'argan | r_objet>matière
+480. baume de karité | r_objet>matière
+481. raquette de graphite | r_objet>matière
+482. balle de caoutchouc | r_objet>matière
+483. ballon de cuir | r_objet>matière
+484. filet de nylon | r_objet>matière
+485. corde de chanvre | r_objet>matière
+486. haltère de fonte | r_objet>matière
+487. barre d'acier | r_objet>matière
+488. tapis de mousse | r_objet>matière
+489. gant de cuir | r_objet>matière
+490. casque de plastique | r_objet>matière
+491. protège-tibia de plastique | r_objet>matière
+492. chaussure de cuir | r_objet>matière
+493. crampons de métal | r_objet>matière
+494. ski de fibre | r_objet>matière
+495. bâton d'aluminium | r_objet>matière
+496. planche de bois | r_objet>matière
+497. combinaison de néoprène | r_objet>matière
+498. masque de silicone | r_objet>matière
+499. palmes de caoutchouc | r_objet>matière
+500. tuba de plastique | r_objet>matière
+501. bêche d'acier | r_objet>matière
+502. pioche d'acier | r_objet>matière
+503. houe d'acier | r_objet>matière
+504. râteau d'acier | r_objet>matière
+505. sécateur d'acier | r_objet>matière
+506. arrosoir de métal | r_objet>matière
+507. tuyau de plastique | r_objet>matière
+508. pot de terre cuite | r_objet>matière
+509. jardinière de bois | r_objet>matière
+510. treillage de bois | r_objet>matière
+511. tuteur de bambou | r_objet>matière
+512. ficelle de chanvre | r_objet>matière
+513. paillis de bois | r_objet>matière
+514. compost de végétaux | r_objet>matière
+515. engrais d'algues | r_objet>matière
+516. insecticide de pyrèthre | r_objet>matière
+517. fongicide de cuivre | r_objet>matière
+518. herbicide de glyphosate | r_objet>matière
+519. semence de tournesol | r_objet>matière
+520. graine de lin | r_objet>matière
+521. stéthoscope de métal | r_objet>matière
+522. seringue de plastique | r_objet>matière
+523. aiguille d'acier | r_objet>matière
+524. bandage de coton | r_objet>matière
+525. compresse de gaze | r_objet>matière
+526. sparadrap de tissu | r_objet>matière
+527. plâtre de gypse | r_objet>matière
+528. attelle de plastique | r_objet>matière
+529. béquille d'aluminium | r_objet>matière
+530. fauteuil d'acier | r_objet>matière
+531. thermomètre de verre | r_objet>matière
+532. tensiomètre de caoutchouc | r_objet>matière
+533. masque de papier | r_objet>matière
+534. gant de latex | r_objet>matière
+535. blouse de coton | r_objet>matière
+536. charlotte de papier | r_objet>matière
+537. lunettes de plastique | r_objet>matière
+538. scalpel d'acier | r_objet>matière
+539. pince d'acier | r_objet>matière
+540. ciseaux d'acier | r_objet>matière
+541. charbon de bois | r_objet>matière
+542. bûche de chêne | r_objet>matière
+543. pellet de bois | r_objet>matière
+544. briquette de tourbe | r_objet>matière
+545. essence de pétrole | r_objet>matière
+546. gazole de pétrole | r_objet>matière
+547. fioul de pétrole | r_objet>matière
+548. gaz de méthane | r_objet>matière
+549. propane de butane | r_objet>matière
+550. électricité de cuivre | r_objet>matière
+551. pile de lithium | r_objet>matière
+552. batterie de plomb | r_objet>matière
+553. panneau de silicium | r_objet>matière
+554. éolienne d'acier | r_objet>matière
+555. barrage de béton | r_objet>matière
+556. turbine d'acier | r_objet>matière
+557. alternateur de cuivre | r_objet>matière
+558. transformateur de fer | r_objet>matière
+559. câble d'aluminium | r_objet>matière
+560. isolateur de porcelaine | r_objet>matière
+561. lentille de verre | r_objet>matière
+562. objectif de verre | r_objet>matière
+563. miroir d'argent | r_objet>matière
+564. prisme de verre | r_objet>matière
+565. fibre de verre | r_objet>matière
+566. pellicule d'argent | r_objet>matière
+567. capteur de silicium | r_objet>matière
+568. écran LCD de cristal | r_objet>matière
+569. LED de gallium | r_objet>matière
+570. laser de rubis | r_objet>matière
+571. microscope de verre | r_objet>matière
+572. télescope de verre | r_objet>matière
+573. jumelles de verre | r_objet>matière
+574. loupe de verre | r_objet>matière
+575. lunettes de verre | r_objet>matière
+576. monture de titane | r_objet>matière
+577. étui de cuir | r_objet>matière
+578. sangle de nylon | r_objet>matière
+579. trépied d'aluminium | r_objet>matière
+580. rotule d'acier | r_objet>matière
+581. éprouvette de verre | r_objet>matière
+582. bécher de verre | r_objet>matière
+583. pipette de verre | r_objet>matière
+584. burette de verre | r_objet>matière
+585. ballon de verre | r_objet>matière
+586. erlenmeyer de verre | r_objet>matière
+587. cristallisoir de verre | r_objet>matière
+588. entonnoir de verre | r_objet>matière
+589. thermomètre de verre | r_objet>matière
+590. densimètre de verre | r_objet>matière
+591. balance d'acier | r_objet>matière
+592. spatule d'acier | r_objet>matière
+593. pince d'acier | r_objet>matière
+594. support de fer | r_objet>matière
+595. agitateur de verre | r_objet>matière
+596. barreau de téflon | r_objet>matière
+597. plaque de céramique | r_objet>matière
+598. four de céramique | r_objet>matière
+599. centrifugeuse d'acier | r_objet>matière
+600. microscope de métal | r_objet>matière
+601. bouteille de verre | r_objet>matière
+602. bouchon de liège | r_objet>matière
+603. étiquette de papier | r_objet>matière
+604. capsule de métal | r_objet>matière
+605. canette d'aluminium | r_objet>matière
+606. brick de carton | r_objet>matière
+607. sachet de plastique | r_objet>matière
+608. pot de verre | r_objet>matière
+609. boîte de conserve | r_objet>matière
+610. barquette d'aluminium | r_objet>matière
+611. film de protection | r_objet>matière
+612. couvercle de métal | r_objet>matière
+613. paille de plastique | r_objet>matière
+614. gobelet de carton | r_objet>matière
+615. assiette de carton | r_objet>matière
+616. couvert de plastique | r_objet>matière
+617. serviette de papier | r_objet>matière
+618. nappe de papier | r_objet>matière
+619. set de table de carton | r_objet>matière
+620. plateau de carton | r_objet>matière
+621. coque d'acier | r_objet>matière
+622. pont de teck | r_objet>matière
+623. mât d'aluminium | r_objet>matière
+624. voile de dacron | r_objet>matière
+625. cordage de nylon | r_objet>matière
+626. chaîne d'acier | r_objet>matière
+627. ancre de fer | r_objet>matière
+628. hélice de bronze | r_objet>matière
+629. gouvernail de bois | r_objet>matière
+630. cabestan de bronze | r_objet>matière
+631. winch d'acier | r_objet>matière
+632. poulie de bronze | r_objet>matière
+633. taquet de bronze | r_objet>matière
+634. bitte d'amarrage de fer | r_objet>matière
+635. pare-battage de caoutchouc | r_objet>matière
+636. bouée de liège | r_objet>matière
+637. gilet de sauvetage de kapok | r_objet>matière
+638. radeau de caoutchouc | r_objet>matière
+639. fusée de détresse | r_objet>matière
+640. compas de laiton | r_objet>matière
+641. fuselage d'aluminium | r_objet>matière
+642. aile de carbone | r_objet>matière
+643. moteur de titane | r_objet>matière
+644. hélice de carbone | r_objet>matière
+645. train d'atterrissage d'acier | r_objet>matière
+646. pneu de caoutchouc | r_objet>matière
+647. verrière de plexiglas | r_objet>matière
+648. siège de cuir | r_objet>matière
+649. parachute de nylon | r_objet>matière
+650. combinaison de nomex | r_objet>matière
+651. casque de carbone | r_objet>matière
+652. masque à oxygène | r_objet>matière
+653. gilet de sauvetage | r_objet>matière
+654. réservoir d'aluminium | r_objet>matière
+655. tuyauterie de titane | r_objet>matière
+656. câblage de cuivre | r_objet>matière
+657. isolant de fibre | r_objet>matière
+658. peinture de polyuréthane | r_objet>matière
+659. joint de caoutchouc | r_objet>matière
+660. rivet d'aluminium | r_objet>matière
+661. boîtier d'or | r_objet>matière
+662. bracelet d'acier | r_objet>matière
+663. cadran de nacre | r_objet>matière
+664. aiguille d'acier | r_objet>matière
+665. ressort d'acier | r_objet>matière
+666. rubis de synthèse | r_objet>matière
+667. verre de saphir | r_objet>matière
+668. couronne d'or | r_objet>matière
+669. remontoir d'acier | r_objet>matière
+670. balancier de laiton | r_objet>matière
+671. spiral d'acier | r_objet>matière
+672. échappement d'acier | r_objet>matière
+673. rouage de laiton | r_objet>matière
+674. barillet d'acier | r_objet>matière
+675. platine de laiton | r_objet>matière
+676. pont d'acier | r_objet>matière
+677. vis d'acier | r_objet>matière
+678. pierre de rubis | r_objet>matière
+679. huile de synthèse | r_objet>matière
+680. boîte de montre | r_objet>matière
+681. processeur de silicium | r_objet>matière
+682. mémoire de silicium | r_objet>matière
+683. disque de métal | r_objet>matière
+684. écran de cristal | r_objet>matière
+685. clavier de plastique | r_objet>matière
+686. souris de plastique | r_objet>matière
+687. câble de cuivre | r_objet>matière
+688. connecteur de plastique | r_objet>matière
+689. carte de fibre | r_objet>matière
+690. ventilateur de plastique | r_objet>matière
+691. alimentation de fer | r_objet>matière
+692. boîtier d'acier | r_objet>matière
+693. vis d'acier | r_objet>matière
+694. radiateur d'aluminium | r_objet>matière
+695. pâte de silicone | r_objet>matière
+696. nappe de cuivre | r_objet>matière
+697. condensateur de céramique | r_objet>matière
+698. résistance de carbone | r_objet>matière
+699. transistor de silicium | r_objet>matière
+700. diode de silicium | r_objet>matière
+701. stylo de plastique | r_objet>matière
+702. crayon de bois | r_objet>matière
+703. gomme de caoutchouc | r_objet>matière
+704. règle de plastique | r_objet>matière
+705. équerre de plastique | r_objet>matière
+706. compas de métal | r_objet>matière
+707. rapporteur de plastique | r_objet>matière
+708. taille-crayon de métal | r_objet>matière
+709. agrafeuse de métal | r_objet>matière
+710. perforatrice de métal | r_objet>matière
+711. classeur de carton | r_objet>matière
+712. chemise de carton | r_objet>matière
+713. pochette de plastique | r_objet>matière
+714. intercalaire de carton | r_objet>matière
+715. étiquette de papier | r_objet>matière
+716. timbre de papier | r_objet>matière
+717. enveloppe de papier | r_objet>matière
+718. papier de cellulose | r_objet>matière
+719. encre de carbone | r_objet>matière
+720. toner de carbone | r_objet>matière
+721. tuyau de cuivre | r_objet>matière
+722. raccord de laiton | r_objet>matière
+723. robinet de bronze | r_objet>matière
+724. joint de caoutchouc | r_objet>matière
+725. soupape de laiton | r_objet>matière
+726. clapet de caoutchouc | r_objet>matière
+727. flotteur de plastique | r_objet>matière
+728. chasse d'eau de plastique | r_objet>matière
+729. cuvette de porcelaine | r_objet>matière
+730. lavabo de porcelaine | r_objet>matière
+731. baignoire d'acrylique | r_objet>matière
+732. douche de céramique | r_objet>matière
+733. mitigeur de chrome | r_objet>matière
+734. pommeau de plastique | r_objet>matière
+735. flexible de métal | r_objet>matière
+736. radiateur de fonte | r_objet>matière
+737. chaudière d'acier | r_objet>matière
+738. brûleur de fonte | r_objet>matière
+739. conduit d'acier | r_objet>matière
+740. ventouse d'inox | r_objet>matière
+741. câble de cuivre | r_objet>matière
+742. gaine de plastique | r_objet>matière
+743. prise de plastique | r_objet>matière
+744. interrupteur de plastique | r_objet>matière
+745. ampoule de verre | r_objet>matière
+746. filament de tungstène | r_objet>matière
+747. ballast de fer | r_objet>matière
+748. starter de plastique | r_objet>matière
+749. néon de verre | r_objet>matière
+750. LED de silicium | r_objet>matière
+751. transformateur de fer | r_objet>matière
+752. condensateur de plastique | r_objet>matière
+753. résistance de carbone | r_objet>matière
+754. fusible de plomb | r_objet>matière
+755. disjoncteur de plastique | r_objet>matière
+756. compteur de plastique | r_objet>matière
+757. tableau d'acier | r_objet>matière
+758. rail de cuivre | r_objet>matière
+759. borne de laiton | r_objet>matière
+760. domino de plastique | r_objet>matière
+761. sac de cuir | r_objet>matière
+762. valise de cuir | r_objet>matière
+763. mallette de cuir | r_objet>matière
+764. serviette de cuir | r_objet>matière
+765. portefeuille de cuir | r_objet>matière
+766. porte-monnaie de cuir | r_objet>matière
+767. ceinture de cuir | r_objet>matière
+768. bracelet de cuir | r_objet>matière
+769. collier de cuir | r_objet>matière
+770. laisse de cuir | r_objet>matière
+771. selle de cuir | r_objet>matière
+772. harnais de cuir | r_objet>matière
+773. bride de cuir | r_objet>matière
+774. rênes de cuir | r_objet>matière
+775. fouet de cuir | r_objet>matière
+776. étrier de fer | r_objet>matière
+777. mors d'acier | r_objet>matière
+778. boucle de laiton | r_objet>matière
+779. rivet de laiton | r_objet>matière
+780. couture de fil | r_objet>matière
+781. poupée de plastique | r_objet>matière
+782. peluche de tissu | r_objet>matière
+783. balle de caoutchouc | r_objet>matière
+784. ballon de plastique | r_objet>matière
+785. puzzle de carton | r_objet>matière
+786. domino de bois | r_objet>matière
+787. jeu d'échecs de bois | r_objet>matière
+788. dés d'os | r_objet>matière
+789. carte de carton | r_objet>matière
+790. bille de verre | r_objet>matière
+791. toupie de bois | r_objet>matière
+792. yo-yo de plastique | r_objet>matière
+793. cerf-volant de papier | r_objet>matière
+794. frisbee de plastique | r_objet>matière
+795. raquette de bois | r_objet>matière
+796. volant de plume | r_objet>matière
+797. corde de chanvre | r_objet>matière
+798. élastique de caoutchouc | r_objet>matière
+799. ressort d'acier | r_objet>matière
+800. aimant de fer | r_objet>matière
+801. rouge à lèvres de cire | r_objet>matière
+802. fond de teint de silicone | r_objet>matière
+803. poudre de talc | r_objet>matière
+804. fard de mica | r_objet>matière
+805. mascara de cire | r_objet>matière
+806. eye-liner de carbone | r_objet>matière
+807. vernis de résine | r_objet>matière
+808. parfum d'alcool | r_objet>matière
+809. eau de toilette d'alcool | r_objet>matière
+810. crème de lanoline | r_objet>matière
+811. lait de coco | r_objet>matière
+812. huile d'argan | r_objet>matière
+813. baume de karité | r_objet>matière
+814. gommage de sel | r_objet>matière
+815. masque d'argile | r_objet>matière
+816. lotion d'aloès | r_objet>matière
+817. sérum d'acide | r_objet>matière
+818. démaquillant d'huile | r_objet>matière
+819. coton de cellulose | r_objet>matière
+820. lingette de viscose | r_objet>matière
+821. casque de plastique | r_objet>matière
+822. visière de plastique | r_objet>matière
+823. masque de caoutchouc | r_objet>matière
+824. lunettes de plastique | r_objet>matière
+825. gant de latex | r_objet>matière
+826. combinaison de tyvek | r_objet>matière
+827. chaussure de cuir | r_objet>matière
+828. botte de caoutchouc | r_objet>matière
+829. gilet de kevlar | r_objet>matière
+830. genouillère de néoprène | r_objet>matière
+831. coudière de néoprène | r_objet>matière
+832. protège-tibia de plastique | r_objet>matière
+833. coquille de plastique | r_objet>matière
+834. harnais de nylon | r_objet>matière
+835. corde de nylon | r_objet>matière
+836. mousqueton d'acier | r_objet>matière
+837. descendeur d'aluminium | r_objet>matière
+838. huit de fer | r_objet>matière
+839. bloqueur d'aluminium | r_objet>matière
+840. poulie d'aluminium | r_objet>matière
+841. piano de bois | r_objet>matière
+842. violon d'épicéa | r_objet>matière
+843. guitare de palissandre | r_objet>matière
+844. flûte d'argent | r_objet>matière
+845. clarinette d'ébène | r_objet>matière
+846. saxophone de laiton | r_objet>matière
+847. trompette de cuivre | r_objet>matière
+848. trombone de laiton | r_objet>matière
+849. tuba de cuivre | r_objet>matière
+850. cor de laiton | r_objet>matière
+851. tambour de bois | r_objet>matière
+852. cymbale de bronze | r_objet>matière
+853. triangle d'acier | r_objet>matière
+854. xylophone de bois | r_objet>matière
+855. marimba de bois | r_objet>matière
+856. vibraphone de métal | r_objet>matière
+857. harpe de bois | r_objet>matière
+858. cithare de bois | r_objet>matière
+859. banjo de bois | r_objet>matière
+860. mandoline de bois | r_objet>matière
+861. canne de bambou | r_objet>matière
+862. moulinet d'aluminium | r_objet>matière
+863. ligne de nylon | r_objet>matière
+864. hameçon d'acier | r_objet>matière
+865. plomb de plomb | r_objet>matière
+866. flotteur de liège | r_objet>matière
+867. épuisette de nylon | r_objet>matière
+868. bourriche de nylon | r_objet>matière
+869. panier d'osier | r_objet>matière
+870. siège de toile | r_objet>matière
+871. parasol de toile | r_objet>matière
+872. glacière de plastique | r_objet>matière
+873. thermos d'acier | r_objet>matière
+874. appât de ver | r_objet>matière
+875. leurre de plastique | r_objet>matière
+876. cuillère de métal | r_objet>matière
+877. poisson-nageur de bois | r_objet>matière
+878. mouche de plume | r_objet>matière
+879. bas de ligne de fluorocarbone | r_objet>matière
+880. émerillon d'acier | r_objet>matière
+881. tente de nylon | r_objet>matière
+882. tapis de sol de mousse | r_objet>matière
+883. sac de couchage de duvet | r_objet>matière
+884. matelas de mousse | r_objet>matière
+885. oreiller de plume | r_objet>matière
+886. lanterne de plastique | r_objet>matière
+887. lampe de poche d'aluminium | r_objet>matière
+888. pile de lithium | r_objet>matière
+889. réchaud d'acier | r_objet>matière
+890. casserole d'aluminium | r_objet>matière
+891. gourde d'aluminium | r_objet>matière
+892. thermos d'inox | r_objet>matière
+893. couteau de carbone | r_objet>matière
+894. corde de nylon | r_objet>matière
+895. bâche de polyéthylène | r_objet>matière
+896. sardine d'acier | r_objet>matière
+897. marteau de caoutchouc | r_objet>matière
+898. boussole de laiton | r_objet>matière
+899. sifflet de plastique | r_objet>matière
+900. trousse de toile | r_objet>matière
+901. charrue d'acier | r_objet>matière
+902. herse d'acier | r_objet>matière
+903. semoir d'acier | r_objet>matière
+904. moissonneuse d'acier | r_objet>matière
+905. faux d'acier | r_objet>matière
+906. faucille d'acier | r_objet>matière
+907. fourche d'acier | r_objet>matière
+908. râteau de bois | r_objet>matière
+909. pelle d'acier | r_objet>matière
+910. pioche d'acier | r_objet>matière
+911. houe d'acier | r_objet>matière
+912. bêche d'acier | r_objet>matière
+913. binette d'acier | r_objet>matière
+914. serfouette d'acier | r_objet>matière
+915. sécateur d'acier | r_objet>matière
+916. ébrancheur d'acier | r_objet>matière
+917. tronçonneuse d'acier | r_objet>matière
+918. débroussailleuse d'acier | r_objet>matière
+919. tondeuse d'acier | r_objet>matière
+920. pulvérisateur de plastique | r_objet>matière
+921. microscope de métal | r_objet>matière
+922. lentille de verre | r_objet>matière
+923. oculaire de verre | r_objet>matière
+924. objectif de verre | r_objet>matière
+925. lame de verre | r_objet>matière
+926. lamelle de verre | r_objet>matière
+927. boîte de Petri de verre | r_objet>matière
+928. tube à essai de verre | r_objet>matière
+929. bécher de verre | r_objet>matière
+930. erlenmeyer de verre | r_objet>matière
+931. pipette de verre | r_objet>matière
+932. burette de verre | r_objet>matière
+933. éprouvette de verre | r_objet>matière
+934. ballon de verre | r_objet>matière
+935. réfrigérant de verre | r_objet>matière
+936. entonnoir de verre | r_objet>matière
+937. cristallisoir de verre | r_objet>matière
+938. dessicateur de verre | r_objet>matière
+939. balance d'acier | r_objet>matière
+940. centrifugeuse d'acier | r_objet>matière
+941. aiguille d'acier | r_objet>matière
+942. épingle d'acier | r_objet>matière
+943. dé de métal | r_objet>matière
+944. ciseaux d'acier | r_objet>matière
+945. découseur d'acier | r_objet>matière
+946. machine de fer | r_objet>matière
+947. canette de plastique | r_objet>matière
+948. bobine de plastique | r_objet>matière
+949. fil de coton | r_objet>matière
+950. fil de soie | r_objet>matière
+951. fil de nylon | r_objet>matière
+952. élastique de caoutchouc | r_objet>matière
+953. fermeture de plastique | r_objet>matière
+954. bouton de nacre | r_objet>matière
+955. bouton de bois | r_objet>matière
+956. bouton de plastique | r_objet>matière
+957. passementerie de soie | r_objet>matière
+958. galon de soie | r_objet>matière
+959. dentelle de coton | r_objet>matière
+960. ruban de satin | r_objet>matière
+961. boîte de conserve d'acier | r_objet>matière
+962. canette d'aluminium | r_objet>matière
+963. bouteille de verre | r_objet>matière
+964. bouchon de liège | r_objet>matière
+965. capsule de métal | r_objet>matière
+966. étiquette de papier | r_objet>matière
+967. film de plastique | r_objet>matière
+968. barquette d'aluminium | r_objet>matière
+969. pot de verre | r_objet>matière
+970. couvercle de métal | r_objet>matière
+971. sachet de plastique | r_objet>matière
+972. emballage de carton | r_objet>matière
+973. brick de carton | r_objet>matière
+974. paille de plastique | r_objet>matière
+975. gobelet de carton | r_objet>matière
+976. assiette de carton | r_objet>matière
+977. couvert de bois | r_objet>matière
+978. serviette de papier | r_objet>matière
+979. nappe de papier | r_objet>matière
+980. set de plastique | r_objet>matière
+981. laine de verre | r_objet>matière
+982. laine de roche | r_objet>matière
+983. polystyrène expansé | r_objet>matière
+984. polyuréthane projeté | r_objet>matière
+985. ouate de cellulose | r_objet>matière
+986. fibre de bois | r_objet>matière
+987. liège expansé | r_objet>matière
+988. chanvre en vrac | r_objet>matière
+989. lin en rouleaux | r_objet>matière
+990. mouton de laine | r_objet>matière
+991. plume de canard | r_objet>matière
+992. vermiculite expansée | r_objet>matière
+993. perlite expansée | r_objet>matière
+994. argile expansée | r_objet>matière
+995. verre cellulaire | r_objet>matière
+996. aérogel de silice | r_objet>matière
+997. membrane d'étanchéité | r_objet>matière
+998. pare-vapeur de plastique | r_objet>matière
+999. frein-vapeur de papier | r_objet>matière
+1000. écran de sous-toiture | r_objet>matière

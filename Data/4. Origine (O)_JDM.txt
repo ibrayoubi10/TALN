@@ -1,0 +1,1000 @@
+1. vin de France | r_lieu>origine
+2. champagne de France | r_lieu>origine
+3. bordeaux de France | r_lieu>origine
+4. bourgogne de France | r_lieu>origine
+5. cognac de France | r_lieu>origine
+6. armagnac de France | r_lieu>origine
+7. calvados de France | r_lieu>origine
+8. chartreuse de France | r_lieu>origine
+9. bénédictine de France | r_lieu>origine
+10. cointreau de France | r_lieu>origine
+11. whisky d'Écosse | r_lieu>origine
+12. scotch d'Écosse | r_lieu>origine
+13. bourbon d'Amérique | r_lieu>origine
+14. brandy d'Espagne | r_lieu>origine
+15. sherry d'Espagne | r_lieu>origine
+16. porto du Portugal | r_lieu>origine
+17. madère du Portugal | r_lieu>origine
+18. chianti d'Italie | r_lieu>origine
+19. prosecco d'Italie | r_lieu>origine
+20. grappa d'Italie | r_lieu>origine
+21. ouzo de Grèce | r_lieu>origine
+22. retsina de Grèce | r_lieu>origine
+23. sake du Japon | r_lieu>origine
+24. vodka de Russie | r_lieu>origine
+25. tequila du Mexique | r_lieu>origine
+26. mezcal du Mexique | r_lieu>origine
+27. rhum des Antilles | r_lieu>origine
+28. cachaça du Brésil | r_lieu>origine
+29. pisco du Pérou | r_lieu>origine
+30. raki de Turquie | r_lieu>origine
+31. café du Brésil | r_lieu>origine
+32. café de Colombie | r_lieu>origine
+33. café d'Éthiopie | r_lieu>origine
+34. café du Kenya | r_lieu>origine
+35. café de Jamaïque | r_lieu>origine
+36. thé de Chine | r_lieu>origine
+37. thé d'Inde | r_lieu>origine
+38. thé de Ceylan | r_lieu>origine
+39. thé du Darjeeling | r_lieu>origine
+40. thé d'Earl Grey | r_lieu>origine
+41. chocolat de Belgique | r_lieu>origine
+42. chocolat de Suisse | r_lieu>origine
+43. chocolat du Venezuela | r_lieu>origine
+44. vanille de Madagascar | r_lieu>origine
+45. vanille de Tahiti | r_lieu>origine
+46. safran d'Iran | r_lieu>origine
+47. safran du Cachemire | r_lieu>origine
+48. poivre de Cambodge | r_lieu>origine
+49. poivre de Sarawak | r_lieu>origine
+50. cannelle de Ceylan | r_lieu>origine
+51. cannelle de Chine | r_lieu>origine
+52. cardamome d'Inde | r_lieu>origine
+53. curcuma d'Inde | r_lieu>origine
+54. gingembre de Chine | r_lieu>origine
+55. wasabi du Japon | r_lieu>origine
+56. miso du Japon | r_lieu>origine
+57. soja de Chine | r_lieu>origine
+58. quinoa du Pérou | r_lieu>origine
+59. amarante du Mexique | r_lieu>origine
+60. riz de Thaïlande | r_lieu>origine
+61. roquefort de France | r_lieu>origine
+62. camembert de Normandie | r_lieu>origine
+63. brie de Meaux | r_lieu>origine
+64. comté de Franche-Comté | r_lieu>origine
+65. cantal d'Auvergne | r_lieu>origine
+66. maroilles du Nord | r_lieu>origine
+67. munster d'Alsace | r_lieu>origine
+68. chèvre de Loire | r_lieu>origine
+69. tomme de Savoie | r_lieu>origine
+70. bleu d'Auvergne | r_lieu>origine
+71. cheddar d'Angleterre | r_lieu>origine
+72. stilton d'Angleterre | r_lieu>origine
+73. gouda de Hollande | r_lieu>origine
+74. edam de Hollande | r_lieu>origine
+75. emmental de Suisse | r_lieu>origine
+76. gruyère de Suisse | r_lieu>origine
+77. parmesan d'Italie | r_lieu>origine
+78. gorgonzola d'Italie | r_lieu>origine
+79. mozzarella d'Italie | r_lieu>origine
+80. feta de Grèce | r_lieu>origine
+81. kasseri de Grèce | r_lieu>origine
+82. manchego d'Espagne | r_lieu>origine
+83. cabrales d'Espagne | r_lieu>origine
+84. serra da Estrela du Portugal | r_lieu>origine
+85. limburger de Belgique | r_lieu>origine
+86. soie de Chine | r_lieu>origine
+87. soie de Lyon | r_lieu>origine
+88. coton d'Égypte | r_lieu>origine
+89. coton d'Inde | r_lieu>origine
+90. laine d'Écosse | r_lieu>origine
+91. laine d'Australie | r_lieu>origine
+92. laine de Nouvelle-Zélande | r_lieu>origine
+93. cachemire du Tibet | r_lieu>origine
+94. cachemire du Cachemire | r_lieu>origine
+95. mohair d'Afrique du Sud | r_lieu>origine
+96. alpaga du Pérou | r_lieu>origine
+97. vicuña du Pérou | r_lieu>origine
+98. lin de Belgique | r_lieu>origine
+99. lin de Normandie | r_lieu>origine
+100. chanvre de France | r_lieu>origine
+101. jute du Bangladesh | r_lieu>origine
+102. sisal du Mexique | r_lieu>origine
+103. coton bio du Pérou | r_lieu>origine
+104. bambou d'Asie | r_lieu>origine
+105. kapok d'Indonésie | r_lieu>origine
+106. saumon d'Écosse | r_lieu>origine
+107. saumon d'Alaska | r_lieu>origine
+108. saumon de Norvège | r_lieu>origine
+109. thon de Méditerranée | r_lieu>origine
+110. thon du Pacifique | r_lieu>origine
+111. cabillaud de Norvège | r_lieu>origine
+112. cabillaud d'Islande | r_lieu>origine
+113. morue de Terre-Neuve | r_lieu>origine
+114. sole de Douvres | r_lieu>origine
+115. turbot de Bretagne | r_lieu>origine
+116. bar de Méditerranée | r_lieu>origine
+117. daurade de Méditerranée | r_lieu>origine
+118. anchois d'Espagne | r_lieu>origine
+119. sardine du Portugal | r_lieu>origine
+120. maquereau d'Écosse | r_lieu>origine
+121. hareng de la Baltique | r_lieu>origine
+122. caviar de Russie | r_lieu>origine
+123. caviar d'Iran | r_lieu>origine
+124. caviar de France | r_lieu>origine
+125. huîtres de Belon | r_lieu>origine
+126. huîtres de Marennes | r_lieu>origine
+127. huîtres de Bouzigues | r_lieu>origine
+128. moules de Bouchot | r_lieu>origine
+129. coquilles Saint-Jacques de Normandie | r_lieu>origine
+130. homard du Maine | r_lieu>origine
+131. homard de Bretagne | r_lieu>origine
+132. langoustes de Bretagne | r_lieu>origine
+133. crevettes de Camargue | r_lieu>origine
+134. gambas d'Espagne | r_lieu>origine
+135. crabes de Bretagne | r_lieu>origine
+136. pommes de Normandie | r_lieu>origine
+137. poires de Provence | r_lieu>origine
+138. pêches du Languedoc | r_lieu>origine
+139. abricots de Provence | r_lieu>origine
+140. cerises de Provence | r_lieu>origine
+141. fraises de Plougastel | r_lieu>origine
+142. framboises des Vosges | r_lieu>origine
+143. myrtilles des Vosges | r_lieu>origine
+144. cassis de Bourgogne | r_lieu>origine
+145. raisin de Provence | r_lieu>origine
+146. figues de Provence | r_lieu>origine
+147. melons de Cavaillon | r_lieu>origine
+148. pastèques du Languedoc | r_lieu>origine
+149. agrumes de Provence | r_lieu>origine
+150. citrons de Menton | r_lieu>origine
+151. oranges de Valencia | r_lieu>origine
+152. mandarines d'Espagne | r_lieu>origine
+153. pamplemousses de Floride | r_lieu>origine
+154. bananes des Antilles | r_lieu>origine
+155. ananas de Côte d'Ivoire | r_lieu>origine
+156. mangues du Sénégal | r_lieu>origine
+157. papayes du Brésil | r_lieu>origine
+158. avocats du Mexique | r_lieu>origine
+159. kiwis de Nouvelle-Zélande | r_lieu>origine
+160. dattes d'Algérie | r_lieu>origine
+161. noix de Grenoble | r_lieu>origine
+162. noisettes du Piémont | r_lieu>origine
+163. amandes de Provence | r_lieu>origine
+164. châtaignes d'Ardèche | r_lieu>origine
+165. truffes du Périgord | r_lieu>origine
+166. moutarde de Dijon | r_lieu>origine
+167. moutarde de Meaux | r_lieu>origine
+168. vinaigre de Modène | r_lieu>origine
+169. vinaigre de Xérès | r_lieu>origine
+170. huile d'olive de Provence | r_lieu>origine
+171. huile d'olive de Toscane | r_lieu>origine
+172. huile d'olive de Grèce | r_lieu>origine
+173. huile d'olive d'Espagne | r_lieu>origine
+174. huile d'argan du Maroc | r_lieu>origine
+175. huile de sésame de Chine | r_lieu>origine
+176. sauce soja du Japon | r_lieu>origine
+177. sauce soja de Chine | r_lieu>origine
+178. nuoc-mâm du Vietnam | r_lieu>origine
+179. sambal d'Indonésie | r_lieu>origine
+180. harissa de Tunisie | r_lieu>origine
+181. ras el hanout du Maroc | r_lieu>origine
+182. curry d'Inde | r_lieu>origine
+183. garam masala d'Inde | r_lieu>origine
+184. piment d'Espelette | r_lieu>origine
+185. piment de Cayenne | r_lieu>origine
+186. paprika de Hongrie | r_lieu>origine
+187. sumac de Turquie | r_lieu>origine
+188. zaatar du Liban | r_lieu>origine
+189. herbes de Provence | r_lieu>origine
+190. fines herbes de France | r_lieu>origine
+191. or d'Afrique du Sud | r_lieu>origine
+192. or du Klondike | r_lieu>origine
+193. argent du Mexique | r_lieu>origine
+194. platine de Russie | r_lieu>origine
+195. diamant d'Afrique du Sud | r_lieu>origine
+196. diamant du Botswana | r_lieu>origine
+197. rubis de Birmanie | r_lieu>origine
+198. saphir de Ceylan | r_lieu>origine
+199. émeraude de Colombie | r_lieu>origine
+200. perle de Tahiti | r_lieu>origine
+201. perle du Japon | r_lieu>origine
+202. perle d'Australie | r_lieu>origine
+203. jade de Chine | r_lieu>origine
+204. jade de Birmanie | r_lieu>origine
+205. turquoise de Turquie | r_lieu>origine
+206. lapis-lazuli d'Afghanistan | r_lieu>origine
+207. ambre de la Baltique | r_lieu>origine
+208. corail de Méditerranée | r_lieu>origine
+209. nacre de Tahiti | r_lieu>origine
+210. cristal de Bohème | r_lieu>origine
+211. porcelaine de Chine | r_lieu>origine
+212. porcelaine de Limoges | r_lieu>origine
+213. porcelaine de Sèvres | r_lieu>origine
+214. faïence de Delft | r_lieu>origine
+215. faïence de Quimper | r_lieu>origine
+216. faïence de Moustiers | r_lieu>origine
+217. céramique de Vallauris | r_lieu>origine
+218. poterie de Dieulefit | r_lieu>origine
+219. grès de Puisaye | r_lieu>origine
+220. terre cuite de Provence | r_lieu>origine
+221. majolique d'Italie | r_lieu>origine
+222. azulejos du Portugal | r_lieu>origine
+223. tapis de Perse | r_lieu>origine
+224. tapis du Maroc | r_lieu>origine
+225. tapis d'Orient | r_lieu>origine
+226. kilim de Turquie | r_lieu>origine
+227. tapisserie des Gobelins | r_lieu>origine
+228. tapisserie d'Aubusson | r_lieu>origine
+229. dentelle de Calais | r_lieu>origine
+230. dentelle de Venise | r_lieu>origine
+231. dentelle de Bruges | r_lieu>origine
+232. dentelle d'Alençon | r_lieu>origine
+233. broderie de Madère | r_lieu>origine
+234. broderie de Richelieu | r_lieu>origine
+235. passementerie de Lyon | r_lieu>origine
+236. piano de Vienne | r_lieu>origine
+237. violon de Crémone | r_lieu>origine
+238. accordéon d'Italie | r_lieu>origine
+239. harmonique d'Allemagne | r_lieu>origine
+240. cornemuse d'Écosse | r_lieu>origine
+241. castagnettes d'Espagne | r_lieu>origine
+242. flamenco d'Espagne | r_lieu>origine
+243. guitare d'Espagne | r_lieu>origine
+244. banjo d'Amérique | r_lieu>origine
+245. balalaïka de Russie | r_lieu>origine
+246. sitar d'Inde | r_lieu>origine
+247. tabla d'Inde | r_lieu>origine
+248. didgeridoo d'Australie | r_lieu>origine
+249. djembé d'Afrique | r_lieu>origine
+250. shakuhachi du Japon | r_lieu>origine
+251. erhu de Chine | r_lieu>origine
+252. oud d'Arabie | r_lieu>origine
+253. bouzouki de Grèce | r_lieu>origine
+254. mandoline d'Italie | r_lieu>origine
+255. concertina d'Angleterre | r_lieu>origine
+256. Renault de France | r_lieu>origine
+257. Peugeot de France | r_lieu>origine
+258. Citroën de France | r_lieu>origine
+259. Mercedes d'Allemagne | r_lieu>origine
+260. BMW d'Allemagne | r_lieu>origine
+261. Audi d'Allemagne | r_lieu>origine
+262. Volkswagen d'Allemagne | r_lieu>origine
+263. Porsche d'Allemagne | r_lieu>origine
+264. Ferrari d'Italie | r_lieu>origine
+265. Lamborghini d'Italie | r_lieu>origine
+266. Maserati d'Italie | r_lieu>origine
+267. Alfa Romeo d'Italie | r_lieu>origine
+268. Rolls-Royce d'Angleterre | r_lieu>origine
+269. Bentley d'Angleterre | r_lieu>origine
+270. Jaguar d'Angleterre | r_lieu>origine
+271. Mini d'Angleterre | r_lieu>origine
+272. Volvo de Suède | r_lieu>origine
+273. Saab de Suède | r_lieu>origine
+274. Toyota du Japon | r_lieu>origine
+275. Honda du Japon | r_lieu>origine
+276. Nissan du Japon | r_lieu>origine
+277. Mazda du Japon | r_lieu>origine
+278. Subaru du Japon | r_lieu>origine
+279. Hyundai de Corée | r_lieu>origine
+280. Tesla d'Amérique | r_lieu>origine
+281. berger allemand d'Allemagne | r_lieu>origine
+282. berger belge de Belgique | r_lieu>origine
+283. berger australien d'Australie | r_lieu>origine
+284. setter irlandais d'Irlande | r_lieu>origine
+285. spaniel anglais d'Angleterre | r_lieu>origine
+286. cocker américain d'Amérique | r_lieu>origine
+287. beagle d'Angleterre | r_lieu>origine
+288. bulldog anglais d'Angleterre | r_lieu>origine
+289. husky de Sibérie | r_lieu>origine
+290. samoyède de Russie | r_lieu>origine
+291. akita du Japon | r_lieu>origine
+292. shiba inu du Japon | r_lieu>origine
+293. chow-chow de Chine | r_lieu>origine
+294. pékinois de Chine | r_lieu>origine
+295. lhassa apso du Tibet | r_lieu>origine
+296. afghan d'Afghanistan | r_lieu>origine
+297. saluki d'Arabie | r_lieu>origine
+298. basenji d'Afrique | r_lieu>origine
+299. rhodesian ridgeback d'Afrique | r_lieu>origine
+300. dogue du Tibet | r_lieu>origine
+301. flamenco d'Espagne | r_lieu>origine
+302. fandango d'Espagne | r_lieu>origine
+303. bolero d'Espagne | r_lieu>origine
+304. sardane de Catalogne | r_lieu>origine
+305. tarentelle d'Italie | r_lieu>origine
+306. mazurka de Pologne | r_lieu>origine
+307. polka de Bohème | r_lieu>origine
+308. valse de Vienne | r_lieu>origine
+309. csardas de Hongrie | r_lieu>origine
+310. sirtaki de Grèce | r_lieu>origine
+311. haka de Nouvelle-Zélande | r_lieu>origine
+312. tango d'Argentine | r_lieu>origine
+313. samba du Brésil | r_lieu>origine
+314. rumba de Cuba | r_lieu>origine
+315. mambo de Cuba | r_lieu>origine
+316. cha-cha-cha de Cuba | r_lieu>origine
+317. merengue de République dominicaine | r_lieu>origine
+318. salsa de Porto Rico | r_lieu>origine
+319. reggae de Jamaïque | r_lieu>origine
+320. calypso de Trinidad | r_lieu>origine
+321. paella d'Espagne | r_lieu>origine
+322. gazpacho d'Andalousie | r_lieu>origine
+323. tortilla d'Espagne | r_lieu>origine
+324. pizza d'Italie | r_lieu>origine
+325. risotto d'Italie | r_lieu>origine
+326. osso buco d'Italie | r_lieu>origine
+327. carbonara d'Italie | r_lieu>origine
+328. moussaka de Grèce | r_lieu>origine
+329. souvlaki de Grèce | r_lieu>origine
+330. tzatziki de Grèce | r_lieu>origine
+331. goulash de Hongrie | r_lieu>origine
+332. choucroute d'Alsace | r_lieu>origine
+333. bouillabaisse de Marseille | r_lieu>origine
+334. cassoulet du Languedoc | r_lieu>origine
+335. pot-au-feu de France | r_lieu>origine
+336. coq au vin de Bourgogne | r_lieu>origine
+337. ratatouille de Nice | r_lieu>origine
+338. quiche lorraine de Lorraine | r_lieu>origine
+339. tarte flambée d'Alsace | r_lieu>origine
+340. crêpes de Bretagne | r_lieu>origine
+341. fish and chips d'Angleterre | r_lieu>origine
+342. haggis d'Écosse | r_lieu>origine
+343. fondue de Suisse | r_lieu>origine
+344. rösti de Suisse | r_lieu>origine
+345. sauerbraten d'Allemagne | r_lieu>origine
+346. bière de Belgique | r_lieu>origine
+347. lambic de Belgique | r_lieu>origine
+348. gueuze de Belgique | r_lieu>origine
+349. trappiste de Belgique | r_lieu>origine
+350. pils de Bohème | r_lieu>origine
+351. weissbier de Bavière | r_lieu>origine
+352. kölsch de Cologne | r_lieu>origine
+353. bitter d'Angleterre | r_lieu>origine
+354. stout d'Irlande | r_lieu>origine
+355. porter d'Angleterre | r_lieu>origine
+356. lager d'Allemagne | r_lieu>origine
+357. märzen d'Allemagne | r_lieu>origine
+358. bock d'Allemagne | r_lieu>origine
+359. saison de Wallonie | r_lieu>origine
+360. witbier de Flandre | r_lieu>origine
+361. IPA d'Inde | r_lieu>origine
+362. ale d'Angleterre | r_lieu>origine
+363. mild d'Angleterre | r_lieu>origine
+364. brown ale d'Angleterre | r_lieu>origine
+365. barley wine d'Angleterre | r_lieu>origine
+366. parfum de Grasse | r_lieu>origine
+367. eau de Cologne de Cologne | r_lieu>origine
+368. lavande de Provence | r_lieu>origine
+369. rose de Bulgarie | r_lieu>origine
+370. jasmin de Grasse | r_lieu>origine
+371. tubéreuse de France | r_lieu>origine
+372. ylang-ylang des Comores | r_lieu>origine
+373. patchouli d'Indonésie | r_lieu>origine
+374. santal d'Inde | r_lieu>origine
+375. oud d'Arabie | r_lieu>origine
+376. musc du Tibet | r_lieu>origine
+377. ambre gris du Cachalot | r_lieu>origine
+378. civette d'Éthiopie | r_lieu>origine
+379. castoreum du Canada | r_lieu>origine
+380. bergamote de Calabre | r_lieu>origine
+381. marbre de Carrare | r_lieu>origine
+382. granit de Bretagne | r_lieu>origine
+383. grès des Vosges | r_lieu>origine
+384. calcaire de Caen | r_lieu>origine
+385. pierre de Bourgogne | r_lieu>origine
+386. ardoise d'Angers | r_lieu>origine
+387. tuile de Provence | r_lieu>origine
+388. brique du Nord | r_lieu>origine
+389. chaux de Thiers | r_lieu>origine
+390. plâtre de Paris | r_lieu>origine
+391. ciment de Portland | r_lieu>origine
+392. béton de France | r_lieu>origine
+393. acier de Lorraine | r_lieu>origine
+394. fer de Lorraine | r_lieu>origine
+395. aluminium de France | r_lieu>origine
+396. cuivre du Chili | r_lieu>origine
+397. zinc du Pérou | r_lieu>origine
+398. plomb d'Australie | r_lieu>origine
+399. étain de Malaisie | r_lieu>origine
+400. tungstène de Chine | r_lieu>origine
+401. rose de France | r_lieu>origine
+402. tulipe de Hollande | r_lieu>origine
+403. orchidée de Thaïlande | r_lieu>origine
+404. chrysanthème du Japon | r_lieu>origine
+405. pivoine de Chine | r_lieu>origine
+406. hortensia du Japon | r_lieu>origine
+407. azalée du Japon | r_lieu>origine
+408. rhododendron de l'Himalaya | r_lieu>origine
+409. camélia du Japon | r_lieu>origine
+410. magnolia d'Amérique | r_lieu>origine
+411. bougainvillée du Brésil | r_lieu>origine
+412. hibiscus d'Hawaï | r_lieu>origine
+413. frangipanier de Polynésie | r_lieu>origine
+414. protea d'Afrique du Sud | r_lieu>origine
+415. strelitzia d'Afrique du Sud | r_lieu>origine
+416. anthurium de Colombie | r_lieu>origine
+417. gerbera d'Afrique du Sud | r_lieu>origine
+418. freesia d'Afrique du Sud | r_lieu>origine
+419. lys du Japon | r_lieu>origine
+420. iris de France | r_lieu>origine
+421. acajou d'Amérique | r_lieu>origine
+422. palissandre du Brésil | r_lieu>origine
+423. ébène d'Afrique | r_lieu>origine
+424. teck de Birmanie | r_lieu>origine
+425. bambou d'Asie | r_lieu>origine
+426. cèdre du Liban | r_lieu>origine
+427. séquoia de Californie | r_lieu>origine
+428. eucalyptus d'Australie | r_lieu>origine
+429. ipé du Brésil | r_lieu>origine
+430. wengé d'Afrique | r_lieu>origine
+431. padouk d'Afrique | r_lieu>origine
+432. amarante d'Amérique | r_lieu>origine
+433. violette du Brésil | r_lieu>origine
+434. bubinga d'Afrique | r_lieu>origine
+435. zébranos d'Afrique | r_lieu>origine
+436. moabi d'Afrique | r_lieu>origine
+437. sipo d'Afrique | r_lieu>origine
+438. sapelli d'Afrique | r_lieu>origine
+439. iroko d'Afrique | r_lieu>origine
+440. doussié d'Afrique | r_lieu>origine
+441. opale d'Australie | r_lieu>origine
+442. topaze du Brésil | r_lieu>origine
+443. améthyste du Brésil | r_lieu>origine
+444. citrine du Brésil | r_lieu>origine
+445. aigue-marine du Brésil | r_lieu>origine
+446. tourmaline du Brésil | r_lieu>origine
+447. péridot d'Égypte | r_lieu>origine
+448. grenat de Bohème | r_lieu>origine
+449. tanzanite de Tanzanie | r_lieu>origine
+450. tsavorite du Kenya | r_lieu>origine
+451. spinelle de Birmanie | r_lieu>origine
+452. alexandrite de Russie | r_lieu>origine
+453. kunzite d'Afghanistan | r_lieu>origine
+454. morganite de Madagascar | r_lieu>origine
+455. apatite du Myanmar | r_lieu>origine
+456. fluorite de Chine | r_lieu>origine
+457. quartz fumé d'Écosse | r_lieu>origine
+458. cristal de roche du Brésil | r_lieu>origine
+459. calcédoine d'Allemagne | r_lieu>origine
+460. jaspe d'Allemagne | r_lieu>origine
+461. papier du Japon | r_lieu>origine
+462. papier de riz de Chine | r_lieu>origine
+463. papyrus d'Égypte | r_lieu>origine
+464. parchemin d'Orient | r_lieu>origine
+465. vélin de France | r_lieu>origine
+466. papier de Hollande | r_lieu>origine
+467. papier d'Arches | r_lieu>origine
+468. papier de Canson | r_lieu>origine
+469. papier d'Ingres | r_lieu>origine
+470. bristol d'Angleterre | r_lieu>origine
+471. carton de Lyon | r_lieu>origine
+472. carton ondulé d'Amérique | r_lieu>origine
+473. kraft de Suède | r_lieu>origine
+474. journal de France | r_lieu>origine
+475. magazine d'Amérique | r_lieu>origine
+476. cuir de Russie | r_lieu>origine
+477. cuir de Cordoue | r_lieu>origine
+478. cuir de Florence | r_lieu>origine
+479. maroquin du Maroc | r_lieu>origine
+480. chevreau de France | r_lieu>origine
+481. agneau de France | r_lieu>origine
+482. vachette de France | r_lieu>origine
+483. box-calf d'Angleterre | r_lieu>origine
+484. daim de Suède | r_lieu>origine
+485. nubuck d'Amérique | r_lieu>origine
+486. reptile d'Asie | r_lieu>origine
+487. crocodile d'Afrique | r_lieu>origine
+488. python d'Asie | r_lieu>origine
+489. autruche d'Afrique | r_lieu>origine
+490. requin du Groenland | r_lieu>origine
+491. thé vert de Chine | r_lieu>origine
+492. thé noir d'Inde | r_lieu>origine
+493. oolong de Taïwan | r_lieu>origine
+494. pu-erh du Yunnan | r_lieu>origine
+495. sencha du Japon | r_lieu>origine
+496. matcha du Japon | r_lieu>origine
+497. gyokuro du Japon | r_lieu>origine
+498. bancha du Japon | r_lieu>origine
+499. hojicha du Japon | r_lieu>origine
+500. genmaicha du Japon | r_lieu>origine
+501. assam d'Inde | r_lieu>origine
+502. darjeeling d'Inde | r_lieu>origine
+503. nilgiri d'Inde | r_lieu>origine
+504. sikkim d'Inde | r_lieu>origine
+505. ceylan du Sri Lanka | r_lieu>origine
+506. earl grey d'Angleterre | r_lieu>origine
+507. english breakfast d'Angleterre | r_lieu>origine
+508. lady grey d'Angleterre | r_lieu>origine
+509. lapsang souchong de Chine | r_lieu>origine
+510. jasmin de Chine | r_lieu>origine
+511. lavande de Provence | r_lieu>origine
+512. romarin de Provence | r_lieu>origine
+513. thym de Provence | r_lieu>origine
+514. menthe de Provence | r_lieu>origine
+515. eucalyptus d'Australie | r_lieu>origine
+516. tea tree d'Australie | r_lieu>origine
+517. citronnelle d'Asie | r_lieu>origine
+518. palmarosa d'Inde | r_lieu>origine
+519. géranium rosat de La Réunion | r_lieu>origine
+520. ylang-ylang des Comores | r_lieu>origine
+521. cannelle de Ceylan | r_lieu>origine
+522. cardamome d'Inde | r_lieu>origine
+523. gingembre de Chine | r_lieu>origine
+524. citronnelle de Java | r_lieu>origine
+525. patchouli d'Indonésie | r_lieu>origine
+526. santal d'Inde | r_lieu>origine
+527. cèdre de l'Atlas | r_lieu>origine
+528. cyprès de Provence | r_lieu>origine
+529. genévrier de Provence | r_lieu>origine
+530. pin sylvestre d'Écosse | r_lieu>origine
+531. vanille de Tahiti | r_lieu>origine
+532. vanille de Madagascar | r_lieu>origine
+533. vanille des Comores | r_lieu>origine
+534. poivre long d'Inde | r_lieu>origine
+535. poivre de Sichuan | r_lieu>origine
+536. baies roses de La Réunion | r_lieu>origine
+537. piment d'Espelette | r_lieu>origine
+538. piment de Cayenne | r_lieu>origine
+539. cumin d'Égypte | r_lieu>origine
+540. coriandre du Maroc | r_lieu>origine
+541. fenugrec d'Inde | r_lieu>origine
+542. nigelle d'Égypte | r_lieu>origine
+543. sumac de Turquie | r_lieu>origine
+544. mahlab de Syrie | r_lieu>origine
+545. ras el hanout du Maroc | r_lieu>origine
+546. berbéré d'Éthiopie | r_lieu>origine
+547. dukkah d'Égypte | r_lieu>origine
+548. za'atar du Liban | r_lieu>origine
+549. harissa de Tunisie | r_lieu>origine
+550. chermoula du Maroc | r_lieu>origine
+551. spaghetti d'Italie | r_lieu>origine
+552. tagliatelle d'Italie | r_lieu>origine
+553. linguine d'Italie | r_lieu>origine
+554. penne d'Italie | r_lieu>origine
+555. fusilli d'Italie | r_lieu>origine
+556. lasagne d'Italie | r_lieu>origine
+557. ravioli d'Italie | r_lieu>origine
+558. tortellini d'Italie | r_lieu>origine
+559. gnocchi d'Italie | r_lieu>origine
+560. risotto d'Italie | r_lieu>origine
+561. nouilles de Chine | r_lieu>origine
+562. ramen du Japon | r_lieu>origine
+563. udon du Japon | r_lieu>origine
+564. soba du Japon | r_lieu>origine
+565. pho du Vietnam | r_lieu>origine
+566. pad thaï de Thaïlande | r_lieu>origine
+567. couscous du Maghreb | r_lieu>origine
+568. bulgur de Turquie | r_lieu>origine
+569. spätzle d'Allemagne | r_lieu>origine
+570. pierogi de Pologne | r_lieu>origine
+571. champagne de Reims | r_lieu>origine
+572. chablis de Bourgogne | r_lieu>origine
+573. sancerre de Loire | r_lieu>origine
+574. muscadet de Loire | r_lieu>origine
+575. beaujolais de Lyon | r_lieu>origine
+576. côtes du rhône de Provence | r_lieu>origine
+577. châteauneuf-du-pape de Provence | r_lieu>origine
+578. bandol de Provence | r_lieu>origine
+579. sauternes de Bordeaux | r_lieu>origine
+580. margaux de Bordeaux | r_lieu>origine
+581. pomerol de Bordeaux | r_lieu>origine
+582. saint-émilion de Bordeaux | r_lieu>origine
+583. rioja d'Espagne | r_lieu>origine
+584. ribera del duero d'Espagne | r_lieu>origine
+585. barolo d'Italie | r_lieu>origine
+586. barbaresco d'Italie | r_lieu>origine
+587. brunello d'Italie | r_lieu>origine
+588. valpolicella d'Italie | r_lieu>origine
+589. douro du Portugal | r_lieu>origine
+590. tokay de Hongrie | r_lieu>origine
+591. amaretto d'Italie | r_lieu>origine
+592. limoncello d'Italie | r_lieu>origine
+593. sambuca d'Italie | r_lieu>origine
+594. frangelico d'Italie | r_lieu>origine
+595. galliano d'Italie | r_lieu>origine
+596. kahlúa du Mexique | r_lieu>origine
+597. cointreau de France | r_lieu>origine
+598. grand marnier de France | r_lieu>origine
+599. chartreuse de France | r_lieu>origine
+600. bénédictine de France | r_lieu>origine
+601. calvados de Normandie | r_lieu>origine
+602. armagnac de Gascogne | r_lieu>origine
+603. cognac de Charente | r_lieu>origine
+604. kirsch d'Alsace | r_lieu>origine
+605. mirabelle de Lorraine | r_lieu>origine
+606. poire williams de Suisse | r_lieu>origine
+607. génépi de Savoie | r_lieu>origine
+608. pastis de Provence | r_lieu>origine
+609. absinthe de Suisse | r_lieu>origine
+610. aquavit de Scandinavie | r_lieu>origine
+611. praline de Belgique | r_lieu>origine
+612. truffe de France | r_lieu>origine
+613. ganache de France | r_lieu>origine
+614. gianduja d'Italie | r_lieu>origine
+615. torrone d'Italie | r_lieu>origine
+616. nougat de Montélimar | r_lieu>origine
+617. calisson d'Aix | r_lieu>origine
+618. macarons de Paris | r_lieu>origine
+619. berlingot de Carpentras | r_lieu>origine
+620. caramels de Bretagne | r_lieu>origine
+621. chocolat noir d'Équateur | r_lieu>origine
+622. chocolat de Madagascar | r_lieu>origine
+623. cacao de Venezuela | r_lieu>origine
+624. cacao d'Équateur | r_lieu>origine
+625. cacao de Pérou | r_lieu>origine
+626. cacao de Madagascar | r_lieu>origine
+627. fève de cacao du Ghana | r_lieu>origine
+628. fève de cacao de Côte d'Ivoire | r_lieu>origine
+629. beurre de cacao du Brésil | r_lieu>origine
+630. poudre de cacao de Hollande | r_lieu>origine
+631. statue de Grèce | r_lieu>origine
+632. vase de Chine | r_lieu>origine
+633. bronze de France | r_lieu>origine
+634. marbre de Rome | r_lieu>origine
+635. fresque d'Italie | r_lieu>origine
+636. mosaïque de Ravenne | r_lieu>origine
+637. vitrail de France | r_lieu>origine
+638. tapisserie de Flandres | r_lieu>origine
+639. miniature de Perse | r_lieu>origine
+640. laque du Japon | r_lieu>origine
+641. émail de Limoges | r_lieu>origine
+642. cloisonné de Chine | r_lieu>origine
+643. émaux de Longwy | r_lieu>origine
+644. faïence de Delft | r_lieu>origine
+645. porcelaine de Sèvres | r_lieu>origine
+646. cristal de Baccarat | r_lieu>origine
+647. cristal de Bohème | r_lieu>origine
+648. cristal de Venise | r_lieu>origine
+649. verre de Murano | r_lieu>origine
+650. bijou de l'Inde | r_lieu>origine
+651. henné du Maroc | r_lieu>origine
+652. argile du Maroc | r_lieu>origine
+653. eau de rose de Bulgarie | r_lieu>origine
+654. huile d'argan du Maroc | r_lieu>origine
+655. beurre de karité d'Afrique | r_lieu>origine
+656. aloe vera du Mexique | r_lieu>origine
+657. ginseng de Corée | r_lieu>origine
+658. gelée royale de France | r_lieu>origine
+659. propolis de Nouvelle-Zélande | r_lieu>origine
+660. miel de Provence | r_lieu>origine
+661. miel d'acacia de France | r_lieu>origine
+662. miel de châtaignier de France | r_lieu>origine
+663. miel de lavande de Provence | r_lieu>origine
+664. miel de tilleul de France | r_lieu>origine
+665. miel de sapin des Vosges | r_lieu>origine
+666. miel de bruyère d'Écosse | r_lieu>origine
+667. miel de manuka de Nouvelle-Zélande | r_lieu>origine
+668. pollen de France | r_lieu>origine
+669. cire d'abeille de France | r_lieu>origine
+670. lait d'ânesse de France | r_lieu>origine
+671. artichaut de Bretagne | r_lieu>origine
+672. topinambour de France | r_lieu>origine
+673. panais de France | r_lieu>origine
+674. rutabaga de Suède | r_lieu>origine
+675. crosne du Japon | r_lieu>origine
+676. oca du Pérou | r_lieu>origine
+677. igname d'Afrique | r_lieu>origine
+678. patate douce d'Amérique | r_lieu>origine
+679. manioc d'Amérique | r_lieu>origine
+680. taro d'Asie | r_lieu>origine
+681. plantain des Antilles | r_lieu>origine
+682. banane plantain d'Afrique | r_lieu>origine
+683. fruit de l'arbre à pain de Polynésie | r_lieu>origine
+684. durian d'Asie | r_lieu>origine
+685. ramboutan de Malaisie | r_lieu>origine
+686. litchi de Chine | r_lieu>origine
+687. longane de Chine | r_lieu>origine
+688. dragon fruit du Vietnam | r_lieu>origine
+689. fruit de la passion du Brésil | r_lieu>origine
+690. grenade du Moyen-Orient | r_lieu>origine
+691. miso du Japon | r_lieu>origine
+692. tamari du Japon | r_lieu>origine
+693. shoyu du Japon | r_lieu>origine
+694. mirin du Japon | r_lieu>origine
+695. sake du Japon | r_lieu>origine
+696. wasabi du Japon | r_lieu>origine
+697. nori du Japon | r_lieu>origine
+698. kombu du Japon | r_lieu>origine
+699. bonito du Japon | r_lieu>origine
+700. yuzu du Japon | r_lieu>origine
+701. shiso du Japon | r_lieu>origine
+702. mochi du Japon | r_lieu>origine
+703. tofu de Chine | r_lieu>origine
+704. tempeh d'Indonésie | r_lieu>origine
+705. kimchi de Corée | r_lieu>origine
+706. gochujang de Corée | r_lieu>origine
+707. nam pla de Thaïlande | r_lieu>origine
+708. sriracha de Thaïlande | r_lieu>origine
+709. sambal d'Indonésie | r_lieu>origine
+710. rendang d'Indonésie | r_lieu>origine
+711. beurre de Normandie | r_lieu>origine
+712. crème de Normandie | r_lieu>origine
+713. lait de Normandie | r_lieu>origine
+714. yaourt de Bulgarie | r_lieu>origine
+715. kéfir du Caucase | r_lieu>origine
+716. ayran de Turquie | r_lieu>origine
+717. lassi d'Inde | r_lieu>origine
+718. ghee d'Inde | r_lieu>origine
+719. paneer d'Inde | r_lieu>origine
+720. ricotta d'Italie | r_lieu>origine
+721. mascarpone d'Italie | r_lieu>origine
+722. burrata d'Italie | r_lieu>origine
+723. stracciatella d'Italie | r_lieu>origine
+724. pecorino d'Italie | r_lieu>origine
+725. asiago d'Italie | r_lieu>origine
+726. taleggio d'Italie | r_lieu>origine
+727. fontina d'Italie | r_lieu>origine
+728. provolone d'Italie | r_lieu>origine
+729. scamorza d'Italie | r_lieu>origine
+730. caciocavallo d'Italie | r_lieu>origine
+731. olive de Provence | r_lieu>origine
+732. tournesol de France | r_lieu>origine
+733. colza de France | r_lieu>origine
+734. noix de Grenoble | r_lieu>origine
+735. noisette du Piémont | r_lieu>origine
+736. amande de Provence | r_lieu>origine
+737. sésame d'Asie | r_lieu>origine
+738. lin du Canada | r_lieu>origine
+739. chanvre de France | r_lieu>origine
+740. argan du Maroc | r_lieu>origine
+741. coco des Philippines | r_lieu>origine
+742. palme d'Afrique | r_lieu>origine
+743. karité d'Afrique | r_lieu>origine
+744. baobab d'Afrique | r_lieu>origine
+745. moringa d'Inde | r_lieu>origine
+746. nigelle d'Égypte | r_lieu>origine
+747. onagre d'Amérique | r_lieu>origine
+748. bourrache d'Europe | r_lieu>origine
+749. rose musquée du Chili | r_lieu>origine
+750. jojoba du Mexique | r_lieu>origine
+751. kirsch d'Alsace | r_lieu>origine
+752. mirabelle de Lorraine | r_lieu>origine
+753. quetsche d'Alsace | r_lieu>origine
+754. poire williams de Suisse | r_lieu>origine
+755. framboise des Vosges | r_lieu>origine
+756. myrtille des Vosges | r_lieu>origine
+757. gentiane d'Auvergne | r_lieu>origine
+758. génépi des Alpes | r_lieu>origine
+759. marc de Bourgogne | r_lieu>origine
+760. fine de Cognac | r_lieu>origine
+761. eau-de-vie de prune de Souillac | r_lieu>origine
+762. lambig de Bretagne | r_lieu>origine
+763. ratafia de Champagne | r_lieu>origine
+764. hypocras du Languedoc | r_lieu>origine
+765. carthagène du Languedoc | r_lieu>origine
+766. pineau des Charentes | r_lieu>origine
+767. floc de Gascogne | r_lieu>origine
+768. macvin du Jura | r_lieu>origine
+769. trousseau du Jura | r_lieu>origine
+770. vin jaune du Jura | r_lieu>origine
+771. nougat de Montélimar | r_lieu>origine
+772. calisson d'Aix-en-Provence | r_lieu>origine
+773. canelé de Bordeaux | r_lieu>origine
+774. kouign-amann de Bretagne | r_lieu>origine
+775. tarte tatin de Sologne | r_lieu>origine
+776. madeleine de Commercy | r_lieu>origine
+777. macaron de Nancy | r_lieu>origine
+778. bergamote de Nancy | r_lieu>origine
+779. bêtise de Cambrai | r_lieu>origine
+780. violette de Toulouse | r_lieu>origine
+781. anis de Flavigny | r_lieu>origine
+782. praline de Lyon | r_lieu>origine
+783. papillote de Lyon | r_lieu>origine
+784. sucre d'orge des Vosges | r_lieu>origine
+785. berlingot de Carpentras | r_lieu>origine
+786. croquant de Cordes | r_lieu>origine
+787. gimblette d'Albi | r_lieu>origine
+788. navette de Marseille | r_lieu>origine
+789. canistrelli de Corse | r_lieu>origine
+790. pastis landais des Landes | r_lieu>origine
+791. dentelle de Calais | r_lieu>origine
+792. dentelle de Chantilly | r_lieu>origine
+793. dentelle du Puy | r_lieu>origine
+794. dentelle d'Alençon | r_lieu>origine
+795. dentelle de Bruges | r_lieu>origine
+796. tapisserie d'Aubusson | r_lieu>origine
+797. tapisserie des Gobelins | r_lieu>origine
+798. passementerie de Lyon | r_lieu>origine
+799. soierie de Lyon | r_lieu>origine
+800. broderie de Lunéville | r_lieu>origine
+801. broderie de Lyon | r_lieu>origine
+802. broderie de Cilaos | r_lieu>origine
+803. batik d'Indonésie | r_lieu>origine
+804. ikat d'Asie centrale | r_lieu>origine
+805. sari d'Inde | r_lieu>origine
+806. kimono du Japon | r_lieu>origine
+807. poncho du Pérou | r_lieu>origine
+808. serape du Mexique | r_lieu>origine
+809. kente du Ghana | r_lieu>origine
+810. bogolan du Mali | r_lieu>origine
+811. didgeridoo d'Australie | r_lieu>origine
+812. djembé d'Afrique de l'Ouest | r_lieu>origine
+813. tabla d'Inde | r_lieu>origine
+814. sitar d'Inde | r_lieu>origine
+815. erhu de Chine | r_lieu>origine
+816. guqin de Chine | r_lieu>origine
+817. shamisen du Japon | r_lieu>origine
+818. koto du Japon | r_lieu>origine
+819. balalaïka de Russie | r_lieu>origine
+820. bandura d'Ukraine | r_lieu>origine
+821. bouzouki de Grèce | r_lieu>origine
+822. oud du Moyen-Orient | r_lieu>origine
+823. qanun du Moyen-Orient | r_lieu>origine
+824. ney du Moyen-Orient | r_lieu>origine
+825. zurna de Turquie | r_lieu>origine
+826. duduk d'Arménie | r_lieu>origine
+827. tin whistle d'Irlande | r_lieu>origine
+828. bodhrán d'Irlande | r_lieu>origine
+829. gaïda de Bulgarie | r_lieu>origine
+830. kaval des Balkans | r_lieu>origine
+831. pur-sang anglais d'Angleterre | r_lieu>origine
+832. arabe d'Arabie | r_lieu>origine
+833. barbe du Maghreb | r_lieu>origine
+834. frison des Pays-Bas | r_lieu>origine
+835. percheron de France | r_lieu>origine
+836. boulonnais de France | r_lieu>origine
+837. breton de Bretagne | r_lieu>origine
+838. comtois de Franche-Comté | r_lieu>origine
+839. ardennais des Ardennes | r_lieu>origine
+840. clydesdale d'Écosse | r_lieu>origine
+841. shire d'Angleterre | r_lieu>origine
+842. fjord de Norvège | r_lieu>origine
+843. islandais d'Islande | r_lieu>origine
+844. lipizzan d'Autriche | r_lieu>origine
+845. andalou d'Espagne | r_lieu>origine
+846. lusitanien du Portugal | r_lieu>origine
+847. mustang d'Amérique | r_lieu>origine
+848. quarter horse d'Amérique | r_lieu>origine
+849. appaloosa d'Amérique | r_lieu>origine
+850. paint horse d'Amérique | r_lieu>origine
+851. truite de montagne | r_lieu>origine
+852. truite des Pyrénées | r_lieu>origine
+853. saumon de Loire | r_lieu>origine
+854. sandre de Savoie | r_lieu>origine
+855. brochet du Nord | r_lieu>origine
+856. perche des lacs | r_lieu>origine
+857. carpe de Dombes | r_lieu>origine
+858. tanche de Sologne | r_lieu>origine
+859. gardon de rivière | r_lieu>origine
+860. chevesne de France | r_lieu>origine
+861. barbeau du Rhône | r_lieu>origine
+862. ombre de Savoie | r_lieu>origine
+863. cristivomer du Canada | r_lieu>origine
+864. omble chevalier des Alpes | r_lieu>origine
+865. corégone du Léman | r_lieu>origine
+866. féra du Léman | r_lieu>origine
+867. lavaret du Bourget | r_lieu>origine
+868. écrevisse de Bourgogne | r_lieu>origine
+869. écrevisse d'Auvergne | r_lieu>origine
+870. grenouille de Dombes | r_lieu>origine
+871. basilic de Ligurie | r_lieu>origine
+872. basilic thaï de Thaïlande | r_lieu>origine
+873. coriandre du Maroc | r_lieu>origine
+874. persil de Hambourg | r_lieu>origine
+875. ciboulette de France | r_lieu>origine
+876. estragon de France | r_lieu>origine
+877. aneth de Scandinavie | r_lieu>origine
+878. fenouil de Provence | r_lieu>origine
+879. sauge de Provence | r_lieu>origine
+880. sarriette de Provence | r_lieu>origine
+881. origan de Grèce | r_lieu>origine
+882. marjolaine de Grèce | r_lieu>origine
+883. menthe du Maroc | r_lieu>origine
+884. menthe de Provence | r_lieu>origine
+885. mélisse de France | r_lieu>origine
+886. verveine du Velay | r_lieu>origine
+887. camomille d'Allemagne | r_lieu>origine
+888. tilleul de France | r_lieu>origine
+889. sureau de France | r_lieu>origine
+890. aubépine de France | r_lieu>origine
+891. truffe du Périgord | r_lieu>origine
+892. truffe de Provence | r_lieu>origine
+893. cèpe de Bordeaux | r_lieu>origine
+894. morille de Franche-Comté | r_lieu>origine
+895. chanterelle des Vosges | r_lieu>origine
+896. girolles de France | r_lieu>origine
+897. pleurote d'Allemagne | r_lieu>origine
+898. shiitaké du Japon | r_lieu>origine
+899. matsutake du Japon | r_lieu>origine
+900. enoki du Japon | r_lieu>origine
+901. porcini d'Italie | r_lieu>origine
+902. bolet de France | r_lieu>origine
+903. lactaire de France | r_lieu>origine
+904. russule de France | r_lieu>origine
+905. amanite de France | r_lieu>origine
+906. coprin de France | r_lieu>origine
+907. vesse-de-loup de France | r_lieu>origine
+908. hydne de France | r_lieu>origine
+909. polypore de France | r_lieu>origine
+910. tramète de France | r_lieu>origine
+911. miel d'acacia de France | r_lieu>origine
+912. miel de châtaignier d'Ardèche | r_lieu>origine
+913. miel de lavande de Provence | r_lieu>origine
+914. miel de romarin de Provence | r_lieu>origine
+915. miel de thym de Provence | r_lieu>origine
+916. miel de sarrasin de Bretagne | r_lieu>origine
+917. miel de bruyère de Sologne | r_lieu>origine
+918. miel de tilleul de France | r_lieu>origine
+919. miel de tournesol de France | r_lieu>origine
+920. miel de colza de France | r_lieu>origine
+921. miel de luzerne de France | r_lieu>origine
+922. miel de sainfoin de France | r_lieu>origine
+923. miel de ronce de France | r_lieu>origine
+924. miel de pissenlit de France | r_lieu>origine
+925. miel de lierre de France | r_lieu>origine
+926. miel de callune d'Écosse | r_lieu>origine
+927. miel d'eucalyptus d'Australie | r_lieu>origine
+928. miel de manuka de Nouvelle-Zélande | r_lieu>origine
+929. miel de tupelo d'Amérique | r_lieu>origine
+930. miel de trèfle du Canada | r_lieu>origine
+931. Évian de France | r_lieu>origine
+932. Volvic de France | r_lieu>origine
+933. Vittel de France | r_lieu>origine
+934. Contrex de France | r_lieu>origine
+935. Badoit de France | r_lieu>origine
+936. Perrier de France | r_lieu>origine
+937. San Pellegrino d'Italie | r_lieu>origine
+938. Acqua Panna d'Italie | r_lieu>origine
+939. Gerolsteiner d'Allemagne | r_lieu>origine
+940. Spa de Belgique | r_lieu>origine
+941. Fiji des îles Fidji | r_lieu>origine
+942. Iceland d'Islande | r_lieu>origine
+943. Voss de Norvège | r_lieu>origine
+944. Hildon d'Angleterre | r_lieu>origine
+945. Ty Nant du pays de Galles | r_lieu>origine
+946. Antipodes de Nouvelle-Zélande | r_lieu>origine
+947. Berg d'Afrique du Sud | r_lieu>origine
+948. Tasmanian Rain de Tasmanie | r_lieu>origine
+949. Isklar de Norvège | r_lieu>origine
+950. Lauretana d'Italie | r_lieu>origine
+951. sel de Guérande | r_lieu>origine
+952. sel de Camargue | r_lieu>origine
+953. sel de l'île de Ré | r_lieu>origine
+954. sel de Noirmoutier | r_lieu>origine
+955. fleur de sel de Guérande | r_lieu>origine
+956. gros sel de Guérande | r_lieu>origine
+957. sel rose de l'Himalaya | r_lieu>origine
+958. sel noir d'Hawaï | r_lieu>origine
+959. sel rouge d'Alaea | r_lieu>origine
+960. sel de Maldon d'Angleterre | r_lieu>origine
+961. sel de Murray River d'Australie | r_lieu>origine
+962. sel d'Atacama du Chili | r_lieu>origine
+963. sel d'Uyuni de Bolivie | r_lieu>origine
+964. sel de Kala Namak d'Inde | r_lieu>origine
+965. sel fumé du Danemark | r_lieu>origine
+966. sel aux algues de Bretagne | r_lieu>origine
+967. sel au goémon de Bretagne | r_lieu>origine
+968. sel à la truffe d'Italie | r_lieu>origine
+969. sel aux herbes de Provence | r_lieu>origine
+970. sel de céleri d'Amérique | r_lieu>origine
+971. poivre noir de Malabar | r_lieu>origine
+972. poivre blanc de Penja | r_lieu>origine
+973. poivre rouge de Cambodge | r_lieu>origine
+974. poivre vert de Madagascar | r_lieu>origine
+975. poivre de Sarawak | r_lieu>origine
+976. poivre de Tellicherry | r_lieu>origine
+977. poivre de Lampong | r_lieu>origine
+978. poivre du Kérala | r_lieu>origine
+979. poivre de Muntok | r_lieu>origine
+980. poivre de Singapour | r_lieu>origine
+981. poivre long d'Inde | r_lieu>origine
+982. poivre cubèbe d'Indonésie | r_lieu>origine
+983. poivre de Sichuan de Chine | r_lieu>origine
+984. poivre rose du Pérou | r_lieu>origine
+985. poivre de Tasmanie | r_lieu>origine
+986. poivre des dunes d'Australie | r_lieu>origine
+987. poivre de Guinée d'Afrique | r_lieu>origine
+988. poivre de Selim d'Afrique | r_lieu>origine
+989. baies roses de La Réunion | r_lieu>origine
+990. poivre Voatsiperifery de Madagascar | r_lieu>origine
+991. olives de Kalamata de Grèce | r_lieu>origine
+992. olives de Nyons de France | r_lieu>origine
+993. olives de Lucques de France | r_lieu>origine
+994. olives Taggiasca d'Italie | r_lieu>origine
+995. olives Arbequina d'Espagne | r_lieu>origine
+996. olives Picual d'Espagne | r_lieu>origine
+997. anchois de Collioure | r_lieu>origine
+998. poutargue de Martigues | r_lieu>origine
+999. bottarga de Sardaigne | r_lieu>origine
+1000. caviar d'Aquitaine | r_lieu>origine
